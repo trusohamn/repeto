@@ -277,5 +277,14 @@
     "ru": "Зима уже здесь!",
     "de": "Der Winter ist da!",
     "fr": "L’hiver est là !"
+  },
+  "At the Christmas Market": {
+    "es": "En el mercado de Navidad",
+    "se": "På julmarknaden",
+    "pl": "Na jarmarku bożonarodzeniowym",
+    "en": "At the Christmas Market",
+    "ru": "На рождественской ярмарке",
+    "de": "Auf dem Weihnachtsmarkt",
+    "fr": "Au marché de Noël"
   }
 }

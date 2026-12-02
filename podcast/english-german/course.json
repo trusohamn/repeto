@@ -520,6 +520,18 @@
       "episode": 31,
       "bytes": 2102248,
       "sha256": "34625300c788a8f62925a25e3c75282259131d081fb35de335795d61c96a83b7"
+    },
+    {
+      "id": "repeto:english-german:topic-32",
+      "title": "At the Christmas Market — Auf dem Weihnachtsmarkt",
+      "file": "practice/32_at_the_christmas_market_en_de_double_2026-12-02_21-44-55.mp3",
+      "duration_ms": 293418,
+      "published": "2026-12-02T21:34:20+00:00",
+      "description": "Topic 32 of 32: At the Christmas Market (Auf dem Weihnachtsmarkt) – 23 phrases.\n\nYou hear a word or sentence in English. Say it in German during the pause, before you hear the answer. Each German phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• A Christmas market → Ein Weihnachtsmarkt\n• We're going to the Christmas market. → Wir gehen zum Weihnachtsmarkt.\n• Look at the lights! → Schau dir die Lichter an!\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 32,
+      "bytes": 2016749,
+      "sha256": "9e93a7942954215d62a29db0528f93a748c5c4f3d1785fb6c3c5d4181dc9a66f"
     }
   ],
   "seasons": {

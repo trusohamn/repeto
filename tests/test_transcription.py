@@ -80,7 +80,7 @@ class RendererTests(unittest.TestCase):
         topics = renderer.load_topics(
             renderer.ROOT / "courses" / "practice" / "transcript.json"
         )
-        self.assertEqual(len(topics), 31)
+        self.assertEqual(len(topics), 32)
         self.assertGreater(sum(map(len, topics.values())), 0)
         self.assertTrue(all(
             item.get("es") for items in topics.values() for item in items
@@ -115,6 +115,33 @@ class RendererTests(unittest.TestCase):
         )
         self.assertEqual(
             set(topic_titles["Winter Is Here!"]), set(renderer.LANGUAGES)
+        )
+        market = topics["At the Christmas Market"]
+        self.assertEqual(len(market), 23)
+        self.assertTrue(all(
+            item.get(language) for item in market for language in renderer.LANGUAGES
+        ))
+        self.assertEqual(
+            set(topic_titles["At the Christmas Market"]), set(renderer.LANGUAGES)
+        )
+        self.assertEqual(market[0]["pl"], "Jarmark bożonarodzeniowy")
+        market_entries = {item["id"]: item for item in market}
+        self.assertEqual(
+            market_entries["phrase_000927"]["pl"], "Posłuchaj, ktoś śpiewa kolędy."
+        )
+        self.assertEqual(
+            market_entries["phrase_000928"]["pl"], "Czy można to zapakować na prezent?"
+        )
+        self.assertNotIn("phrase_000925", market_entries)
+        self.assertNotIn("phrase_000926", market_entries)
+        self.assertNotIn("phrase_000913", market_entries)
+        self.assertNotIn("phrase_000914", market_entries)
+        self.assertNotIn("phrase_000919", market_entries)
+        self.assertEqual(
+            market_entries["phrase_000923"]["en"], "It smells of roasted chestnuts here."
+        )
+        self.assertEqual(
+            market_entries["phrase_000916"]["en"], "I'd like a hot chocolate, please."
         )
         recap = next(
             item for item in topics["Review and Recap"] if item["id"] == "phrase_000681"

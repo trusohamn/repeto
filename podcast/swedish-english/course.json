@@ -522,6 +522,18 @@
       "episode": 31,
       "bytes": 2002734,
       "sha256": "53f0017acb23058fdb9ce19ca0dd46e24885d73003e8c36044a1ffe10e9dd9a9"
+    },
+    {
+      "id": "repeto:swedish-english:topic-32",
+      "title": "På julmarknaden — At the Christmas Market",
+      "file": "practice/32_at_the_christmas_market_se_en_double_2026-12-02_21-49-23.mp3",
+      "duration_ms": 281535,
+      "published": "2026-12-02T21:34:20+00:00",
+      "description": "Ämne 32 av 32: På julmarknaden (At the Christmas Market) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på engelska i pausen innan svaret kommer. Varje engelsk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• En julmarknad → A Christmas market\n• Vi går till julmarknaden. → We're going to the Christmas market.\n• Titta på ljusen! → Look at the lights!\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 32,
+      "bytes": 1900332,
+      "sha256": "5eabd788ff164fe9a6d9d697341002d70893a7e0c86e54168c466439f5108d20"
     }
   ],
   "source_language": "sv",

@@ -522,6 +522,18 @@
       "episode": 31,
       "bytes": 2125509,
       "sha256": "cd146d4e44befb11cccd7d74912776285f653e171ccc7c1b5b3dc9f4eebbe6c7"
+    },
+    {
+      "id": "repeto:polish-german:topic-32",
+      "title": "Na jarmarku bożonarodzeniowym — Auf dem Weihnachtsmarkt",
+      "file": "practice/32_at_the_christmas_market_pl_de_double_2026-12-02_21-48-04.mp3",
+      "duration_ms": 294514,
+      "published": "2026-12-02T21:34:20+00:00",
+      "description": "Temat 32 z 32: Na jarmarku bożonarodzeniowym (Auf dem Weihnachtsmarkt) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po niemiecku w przerwie, zanim usłyszysz odpowiedź. Każdy niemiecki zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Jarmark bożonarodzeniowy → Ein Weihnachtsmarkt\n• Idziemy na jarmark bożonarodzeniowy. → Wir gehen zum Weihnachtsmarkt.\n• Spójrz na światełka! → Schau dir die Lichter an!\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 32,
+      "bytes": 2027083,
+      "sha256": "d4f1c6accba53d1cc622dc1ad540049dcf90a632f101842c6d0ce02e1d385c70"
     }
   ],
   "seasons": {

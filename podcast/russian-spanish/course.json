@@ -524,6 +524,18 @@
       "episode": 31,
       "bytes": 2201560,
       "sha256": "ed00b5e8044c46e9a3e181cd559310e39426833d5cef2d9f8a70f5822097bf77"
+    },
+    {
+      "id": "repeto:russian-spanish:topic-32",
+      "title": "На рождественской ярмарке — En el mercado de Navidad",
+      "file": "practice/32_at_the_christmas_market_ru_es_double_2026-12-02_21-49-06.mp3",
+      "duration_ms": 299574,
+      "published": "2026-12-02T21:34:20+00:00",
+      "description": "Тема 32 из 32: На рождественской ярмарке (En el mercado de Navidad) — 23 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-испански во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Рождественская ярмарка → El mercado de Navidad\n• Мы идём на рождественскую ярмарку. → Vamos al mercado de Navidad.\n• Посмотри на огоньки! → ¡Mira las luces!\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
+      "season": 1,
+      "episode": 32,
+      "bytes": 2085561,
+      "sha256": "e49c2b80d71275ad3ec95db3d54999817afe4a075151815b371f87fabcf45b9a"
     }
   ],
   "seasons": {

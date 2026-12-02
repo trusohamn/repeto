@@ -520,6 +520,18 @@
       "episode": 31,
       "bytes": 2001188,
       "sha256": "3a6a4da78f68b314ce17ead3c3fdeea0c5eb8eb01a72d6e474d5ec551d88a464"
+    },
+    {
+      "id": "repeto:english-french:topic-32",
+      "title": "At the Christmas Market — Au marché de Noël",
+      "file": "practice/32_at_the_christmas_market_en_fr_double_2026-12-02_21-43-20.mp3",
+      "duration_ms": 283868,
+      "published": "2026-12-02T21:34:20+00:00",
+      "description": "Topic 32 of 32: At the Christmas Market (Au marché de Noël) – 23 phrases.\n\nYou hear a word or sentence in English. Say it in French during the pause, before you hear the answer. Each French phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• A Christmas market → Un marché de Noël\n• We're going to the Christmas market. → Nous allons au marché de Noël.\n• Look at the lights! → Regarde les lumières !\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 32,
+      "bytes": 1924344,
+      "sha256": "99749038adad1ffc9ecd0d09adc384608423cb99df94940d37100f8be7cb4cd9"
     }
   ],
   "seasons": {
