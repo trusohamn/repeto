@@ -1026,7 +1026,9 @@ Transkrypcja: https://repeto.stream/polish-german/transcripts/season-1-episode-3
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>295</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/polish-german/audio/practice/32_at_the_christmas_market_pl_de_double_2026-12-02_21-48-04.mp3" length="2027083" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

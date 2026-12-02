@@ -526,11 +526,14 @@
     {
       "id": "repeto:swedish-polish:topic-32",
       "title": "På julmarknaden — Na jarmarku bożonarodzeniowym",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_se_pl_double_2026-12-02_21-49-28.mp3",
+      "duration_ms": 283727,
       "published": "2026-12-02T21:34:20+00:00",
       "description": "Ämne 32 av 32: På julmarknaden (Na jarmarku bożonarodzeniowym) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på polska i pausen innan svaret kommer. Varje polsk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• En julmarknad → Jarmark bożonarodzeniowy\n• Vi går till julmarknaden. → Idziemy na jarmark bożonarodzeniowy.\n• Titta på ljusen! → Spójrz na światełka!\n\nTips: lyssna igen tills du hinner svara före rösten.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 1931701,
+      "sha256": "261d3689752d1cb9662d79665693e6d39572940b1a954015022af2bae291db96"
     }
   ],
   "source_language": "sv",

@@ -1026,7 +1026,9 @@
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>306</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-german/audio/practice/32_at_the_christmas_market_ru_de_double_2026-12-02_21-48-21.mp3" length="2119561" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

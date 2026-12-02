@@ -526,11 +526,14 @@
     {
       "id": "repeto:russian-german:topic-32",
       "title": "На рождественской ярмарке — Auf dem Weihnachtsmarkt",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_ru_de_double_2026-12-02_21-48-21.mp3",
+      "duration_ms": 305556,
       "published": "2026-12-02T21:34:20+00:00",
       "description": "Тема 32 из 32: На рождественской ярмарке (Auf dem Weihnachtsmarkt) — 23 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-немецки во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Рождественская ярмарка → Ein Weihnachtsmarkt\n• Мы идём на рождественскую ярмарку. → Wir gehen zum Weihnachtsmarkt.\n• Посмотри на огоньки! → Schau dir die Lichter an!\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 2119561,
+      "sha256": "1ac147d2f83970b5170e8906029a56069cf919d1f6e32c8289acde879ecb462b"
     }
   ],
   "seasons": {

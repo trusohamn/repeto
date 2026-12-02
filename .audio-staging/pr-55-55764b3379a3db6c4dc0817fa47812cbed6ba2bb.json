@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "pull_request": 55,
+  "approved_sha": "55764b3379a3db6c4dc0817fa47812cbed6ba2bb",
+  "input_sha256": "58e4157b7e3cb53b001dd2dc5753ca0a857cf59d2eb0d361d4d4a350076f17d0",
+  "targets": [
+    {
+      "kind": "practice",
+      "course": "english-french",
+      "source": "en",
+      "target": "fr",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "english-german",
+      "source": "en",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "english-polish",
+      "source": "en",
+      "target": "pl",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "english-spanish",
+      "source": "en",
+      "target": "es",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "english-swedish",
+      "source": "en",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "polish-english",
+      "source": "pl",
+      "target": "en",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "polish-german",
+      "source": "pl",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "polish-spanish",
+      "source": "pl",
+      "target": "es",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "polish-swedish",
+      "source": "pl",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "russian-german",
+      "source": "ru",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "russian-spanish",
+      "source": "ru",
+      "target": "es",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "russian-swedish",
+      "source": "ru",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "spanish-english",
+      "source": "es",
+      "target": "en",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-english",
+      "source": "se",
+      "target": "en",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-polish",
+      "source": "se",
+      "target": "pl",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-russian",
+      "source": "se",
+      "target": "ru",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-spanish",
+      "source": "se",
+      "target": "es",
+      "story_id": null
+    }
+  ],
+  "items": [
+    {
+      "course": "english-french",
+      "episode_id": "repeto:english-french:topic-32",
+      "file": "practice/32_at_the_christmas_market_en_fr_double_2026-12-02_21-43-20.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/english-french/audio/practice/32_at_the_christmas_market_en_fr_double_2026-12-02_21-43-20.mp3",
+      "size": 1924344,
+      "sha256": "99749038adad1ffc9ecd0d09adc384608423cb99df94940d37100f8be7cb4cd9"
+    },
+    {
+      "course": "english-german",
+      "episode_id": "repeto:english-german:topic-32",
+      "file": "practice/32_at_the_christmas_market_en_de_double_2026-12-02_21-44-55.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/english-german/audio/practice/32_at_the_christmas_market_en_de_double_2026-12-02_21-44-55.mp3",
+      "size": 2016749,
+      "sha256": "9e93a7942954215d62a29db0528f93a748c5c4f3d1785fb6c3c5d4181dc9a66f"
+    },
+    {
+      "course": "english-polish",
+      "episode_id": "repeto:english-polish:topic-32",
+      "file": "practice/32_at_the_christmas_market_en_pl_double_2026-12-02_21-45-38.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/english-polish/audio/practice/32_at_the_christmas_market_en_pl_double_2026-12-02_21-45-38.mp3",
+      "size": 1938573,
+      "sha256": "3828d232514efaa79ae114e4a4d07f8701832610a17746a32c052120e02ba36e"
+    },
+    {
+      "course": "english-spanish",
+      "episode_id": "repeto:english-spanish:topic-32",
+      "file": "practice/32_at_the_christmas_market_en_es_double_2026-12-02_21-46-27.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/english-spanish/audio/practice/32_at_the_christmas_market_en_es_double_2026-12-02_21-46-27.mp3",
+      "size": 1990157,
+      "sha256": "21aa66b90a8a1b5061598832ce83dbf0c64cf98c63172402ad98a2b8d4ce0ad3"
+    },
+    {
+      "course": "english-swedish",
+      "episode_id": "repeto:english-swedish:topic-32",
+      "file": "practice/32_at_the_christmas_market_en_se_double_2026-12-02_21-47-13.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/english-swedish/audio/practice/32_at_the_christmas_market_en_se_double_2026-12-02_21-47-13.mp3",
+      "size": 1894465,
+      "sha256": "a9b431d6f242320527f7525afd5ec394f2c1bce6bae89e4610d7d04d1e13e2aa"
+    },
+    {
+      "course": "polish-english",
+      "episode_id": "repeto:polish-english:topic-32",
+      "file": "practice/32_at_the_christmas_market_pl_en_double_2026-12-02_21-47-59.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/polish-english/audio/practice/32_at_the_christmas_market_pl_en_double_2026-12-02_21-47-59.mp3",
+      "size": 1921648,
+      "sha256": "dcb6e7544f2013b3721a3d2b344cb1b5f3ac41e4d46f129c0882cd75fb102f57"
+    },
+    {
+      "course": "polish-german",
+      "episode_id": "repeto:polish-german:topic-32",
+      "file": "practice/32_at_the_christmas_market_pl_de_double_2026-12-02_21-48-04.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/polish-german/audio/practice/32_at_the_christmas_market_pl_de_double_2026-12-02_21-48-04.mp3",
+      "size": 2027083,
+      "sha256": "d4f1c6accba53d1cc622dc1ad540049dcf90a632f101842c6d0ce02e1d385c70"
+    },
+    {
+      "course": "polish-spanish",
+      "episode_id": "repeto:polish-spanish:topic-32",
+      "file": "practice/32_at_the_christmas_market_pl_es_double_2026-12-02_21-48-10.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/polish-spanish/audio/practice/32_at_the_christmas_market_pl_es_double_2026-12-02_21-48-10.mp3",
+      "size": 2002455,
+      "sha256": "b508541f60bb7c6bb6b31e1c1c34e0bec3a83e8e63cf17997b0bde0bc9d38eb0"
+    },
+    {
+      "course": "polish-swedish",
+      "episode_id": "repeto:polish-swedish:topic-32",
+      "file": "practice/32_at_the_christmas_market_pl_se_double_2026-12-02_21-48-15.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/polish-swedish/audio/practice/32_at_the_christmas_market_pl_se_double_2026-12-02_21-48-15.mp3",
+      "size": 1910722,
+      "sha256": "da977c60c1881cdaafdcf5e8e470a913a6f192183b38d046de36cb94ed4cf902"
+    },
+    {
+      "course": "russian-german",
+      "episode_id": "repeto:russian-german:topic-32",
+      "file": "practice/32_at_the_christmas_market_ru_de_double_2026-12-02_21-48-21.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/russian-german/audio/practice/32_at_the_christmas_market_ru_de_double_2026-12-02_21-48-21.mp3",
+      "size": 2119561,
+      "sha256": "1ac147d2f83970b5170e8906029a56069cf919d1f6e32c8289acde879ecb462b"
+    },
+    {
+      "course": "russian-spanish",
+      "episode_id": "repeto:russian-spanish:topic-32",
+      "file": "practice/32_at_the_christmas_market_ru_es_double_2026-12-02_21-49-06.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/russian-spanish/audio/practice/32_at_the_christmas_market_ru_es_double_2026-12-02_21-49-06.mp3",
+      "size": 2085561,
+      "sha256": "e49c2b80d71275ad3ec95db3d54999817afe4a075151815b371f87fabcf45b9a"
+    },
+    {
+      "course": "russian-swedish",
+      "episode_id": "repeto:russian-swedish:topic-32",
+      "file": "practice/32_at_the_christmas_market_ru_se_double_2026-12-02_21-49-12.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/russian-swedish/audio/practice/32_at_the_christmas_market_ru_se_double_2026-12-02_21-49-12.mp3",
+      "size": 1998415,
+      "sha256": "d44433aa8f840015fda63cc45fb310cbaaa0074ff0c20126497b146877c9c719"
+    },
+    {
+      "course": "spanish-english",
+      "episode_id": "repeto:spanish-english:topic-32",
+      "file": "practice/32_at_the_christmas_market_es_en_double_2026-12-02_21-49-17.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/spanish-english/audio/practice/32_at_the_christmas_market_es_en_double_2026-12-02_21-49-17.mp3",
+      "size": 1945990,
+      "sha256": "35a2d259e50d8254d7e3aa364bbecf6f1e28756e1bbdb8d58fab5c4b877f3c03"
+    },
+    {
+      "course": "swedish-english",
+      "episode_id": "repeto:swedish-english:topic-32",
+      "file": "practice/32_at_the_christmas_market_se_en_double_2026-12-02_21-49-23.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/swedish-english/audio/practice/32_at_the_christmas_market_se_en_double_2026-12-02_21-49-23.mp3",
+      "size": 1900332,
+      "sha256": "5eabd788ff164fe9a6d9d697341002d70893a7e0c86e54168c466439f5108d20"
+    },
+    {
+      "course": "swedish-polish",
+      "episode_id": "repeto:swedish-polish:topic-32",
+      "file": "practice/32_at_the_christmas_market_se_pl_double_2026-12-02_21-49-28.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/swedish-polish/audio/practice/32_at_the_christmas_market_se_pl_double_2026-12-02_21-49-28.mp3",
+      "size": 1931701,
+      "sha256": "261d3689752d1cb9662d79665693e6d39572940b1a954015022af2bae291db96"
+    },
+    {
+      "course": "swedish-russian",
+      "episode_id": "repeto:swedish-russian:topic-32",
+      "file": "practice/32_at_the_christmas_market_se_ru_double_2026-12-02_21-49-34.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/swedish-russian/audio/practice/32_at_the_christmas_market_se_ru_double_2026-12-02_21-49-34.mp3",
+      "size": 2102456,
+      "sha256": "a6c6074fda706dfde05a8212b05f79e9d8d927fdf4a7b337583a4d7fa1e66903"
+    },
+    {
+      "course": "swedish-spanish",
+      "episode_id": "repeto:swedish-spanish:topic-32",
+      "file": "practice/32_at_the_christmas_market_se_es_double_2026-12-02_21-49-39.mp3",
+      "staging_key": "staging/pr-55/55764b3379a3db6c4dc0817fa47812cbed6ba2bb/swedish-spanish/audio/practice/32_at_the_christmas_market_se_es_double_2026-12-02_21-49-39.mp3",
+      "size": 1981971,
+      "sha256": "133358f18b38abda539a0b8a26e6645ebf4a5267c0619f2c126492a17849f253"
+    }
+  ]
+}

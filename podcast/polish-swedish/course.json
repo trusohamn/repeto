@@ -528,11 +528,14 @@
     {
       "id": "repeto:polish-swedish:topic-32",
       "title": "Na jarmarku bożonarodzeniowym — På julmarknaden",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_pl_se_double_2026-12-02_21-48-15.mp3",
+      "duration_ms": 284432,
       "published": "2026-12-02T21:34:20+00:00",
       "description": "Temat 32 z 32: Na jarmarku bożonarodzeniowym (På julmarknaden) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po szwedzku w przerwie, zanim usłyszysz odpowiedź. Każdy szwedzki zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Jarmark bożonarodzeniowy → En julmarknad\n• Idziemy na jarmark bożonarodzeniowy. → Vi går till julmarknaden.\n• Spójrz na światełka! → Titta på ljusen!\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 1910722,
+      "sha256": "da977c60c1881cdaafdcf5e8e470a913a6f192183b38d046de36cb94ed4cf902"
     }
   ],
   "seasons": {

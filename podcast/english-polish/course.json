@@ -524,11 +524,14 @@
     {
       "id": "repeto:english-polish:topic-32",
       "title": "At the Christmas Market — Na jarmarku bożonarodzeniowym",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_en_pl_double_2026-12-02_21-45-38.mp3",
+      "duration_ms": 281926,
       "published": "2026-12-02T21:34:20+00:00",
       "description": "Topic 32 of 32: At the Christmas Market (Na jarmarku bożonarodzeniowym) – 23 phrases.\n\nYou hear a word or sentence in English. Say it in Polish during the pause, before you hear the answer. Each Polish phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• A Christmas market → Jarmark bożonarodzeniowy\n• We're going to the Christmas market. → Idziemy na jarmark bożonarodzeniowy.\n• Look at the lights! → Spójrz na światełka!\n\nTip: listen again until you can answer before the recorded voice.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 1938573,
+      "sha256": "3828d232514efaa79ae114e4a4d07f8701832610a17746a32c052120e02ba36e"
     }
   ],
   "seasons": {

@@ -524,11 +524,14 @@
     {
       "id": "repeto:swedish-spanish:topic-32",
       "title": "På julmarknaden — En el mercado de Navidad",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_se_es_double_2026-12-02_21-49-39.mp3",
+      "duration_ms": 289237,
       "published": "2026-12-02T21:34:20+00:00",
       "description": "Ämne 32 av 32: På julmarknaden (En el mercado de Navidad) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på spanska i pausen innan svaret kommer. Varje spansk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• En julmarknad → El mercado de Navidad\n• Vi går till julmarknaden. → Vamos al mercado de Navidad.\n• Titta på ljusen! → ¡Mira las luces!\n\nTips: lyssna igen tills du hinner svara före rösten.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 1981971,
+      "sha256": "133358f18b38abda539a0b8a26e6645ebf4a5267c0619f2c126492a17849f253"
     }
   ],
   "seasons": {

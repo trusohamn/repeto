@@ -1026,7 +1026,9 @@ Transcript: https://repeto.stream/english-german/transcripts/season-1-episode-32
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>293</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/english-german/audio/practice/32_at_the_christmas_market_en_de_double_2026-12-02_21-44-55.mp3" length="2016749" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

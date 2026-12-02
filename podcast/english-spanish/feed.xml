@@ -1026,7 +1026,9 @@ Transcript: https://repeto.stream/english-spanish/transcripts/season-1-episode-3
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>287</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/english-spanish/audio/practice/32_at_the_christmas_market_en_es_double_2026-12-02_21-46-27.mp3" length="1990157" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

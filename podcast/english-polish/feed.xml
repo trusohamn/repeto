@@ -1026,7 +1026,9 @@ Transcript: https://repeto.stream/english-polish/transcripts/season-1-episode-32
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>282</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/english-polish/audio/practice/32_at_the_christmas_market_en_pl_double_2026-12-02_21-45-38.mp3" length="1938573" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

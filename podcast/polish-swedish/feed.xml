@@ -1026,7 +1026,9 @@ Transkrypcja: https://repeto.stream/polish-swedish/transcripts/season-1-episode-
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>284</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/polish-swedish/audio/practice/32_at_the_christmas_market_pl_se_double_2026-12-02_21-48-15.mp3" length="1910722" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

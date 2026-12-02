@@ -1026,7 +1026,9 @@
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>295</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-swedish/audio/practice/32_at_the_christmas_market_ru_se_double_2026-12-02_21-49-12.mp3" length="1998415" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

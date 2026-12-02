@@ -1026,7 +1026,9 @@ Transkript: https://repeto.stream/swedish-english/transcripts/season-1-episode-3
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>282</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/swedish-english/audio/practice/32_at_the_christmas_market_se_en_double_2026-12-02_21-49-23.mp3" length="1900332" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
