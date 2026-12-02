@@ -520,6 +520,15 @@
       "episode": 31,
       "bytes": 2048734,
       "sha256": "de4452f2e5581cc552672e1b7d69d9699299458a0d325130e62223d23c2b8a87"
+    },
+    {
+      "id": "repeto:spanish-english:topic-32",
+      "title": "En el mercado de Navidad — At the Christmas Market",
+      "pending_audio": true,
+      "published": "2026-12-02T21:34:20+00:00",
+      "description": "Tema 32 de 32: En el mercado de Navidad (At the Christmas Market) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en inglés durante la pausa, antes de oír la respuesta. Cada frase en inglés suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• El mercado de Navidad → A Christmas market\n• Vamos al mercado de Navidad. → We're going to the Christmas market.\n• ¡Mira las luces! → Look at the lights!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 32
     }
   ],
   "seasons": {

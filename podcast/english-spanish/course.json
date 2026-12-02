@@ -520,6 +520,15 @@
       "episode": 31,
       "bytes": 2118079,
       "sha256": "ebec9a430835cf690ee0426bf659a919f91ae062f8fcf2d0eea1cabf60cca675"
+    },
+    {
+      "id": "repeto:english-spanish:topic-32",
+      "title": "At the Christmas Market — En el mercado de Navidad",
+      "pending_audio": true,
+      "published": "2026-12-02T21:34:20+00:00",
+      "description": "Topic 32 of 32: At the Christmas Market (En el mercado de Navidad) – 23 phrases.\n\nYou hear a word or sentence in English. Say it in Spanish during the pause, before you hear the answer. Each Spanish phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• A Christmas market → El mercado de Navidad\n• We're going to the Christmas market. → Vamos al mercado de Navidad.\n• Look at the lights! → ¡Mira las luces!\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 32
     }
   ],
   "seasons": {

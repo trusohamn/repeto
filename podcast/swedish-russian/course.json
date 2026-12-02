@@ -524,6 +524,15 @@
       "episode": 31,
       "bytes": 2165509,
       "sha256": "e7695d48340b5e7a4d38f7c394309e4956aad3f3a760be8d00dc82cee0767aab"
+    },
+    {
+      "id": "repeto:swedish-russian:topic-32",
+      "title": "På julmarknaden — На рождественской ярмарке",
+      "pending_audio": true,
+      "published": "2026-12-02T21:34:20+00:00",
+      "description": "Ämne 32 av 32: På julmarknaden (На рождественской ярмарке) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på ryska i pausen innan svaret kommer. Varje rysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• En julmarknad → Рождественская ярмарка\n• Vi går till julmarknaden. → Мы идём на рождественскую ярмарку.\n• Titta på ljusen! → Посмотри на огоньки!\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 32
     }
   ],
   "seasons": {

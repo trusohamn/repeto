@@ -1005,5 +1005,28 @@ Transkript: https://repeto.stream/swedish-spanish/transcripts/season-1-episode-3
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.repeto.stream/swedish-spanish/audio/practice/31_winter_is_here_se_es_double_2026-11-19_11-42-40.mp3" length="2121572" type="audio/mpeg" />
     </item>
+    <item>
+      <title>32 På julmarknaden — En el mercado de Navidad</title>
+      <link>https://repeto.stream/swedish-spanish/transcripts/season-1-episode-32.html</link>
+      <description>Ämne 32 av 32: På julmarknaden (En el mercado de Navidad) – 23 fraser.
+
+Du hör ett ord eller en mening på svenska. Säg det på spanska i pausen innan svaret kommer. Varje spansk fras spelas två gånger: lyssna och härma.
+
+Exempel ur avsnittet:
+• En julmarknad → El mercado de Navidad
+• Vi går till julmarknaden. → Vamos al mercado de Navidad.
+• Titta på ljusen! → ¡Mira las luces!
+
+Tips: lyssna igen tills du hinner svara före rösten.
+
+Transkript: https://repeto.stream/swedish-spanish/transcripts/season-1-episode-32.html</description>
+      <content:encoded>&lt;p&gt;Ämne 32 av 32: På julmarknaden (En el mercado de Navidad) – 23 fraser.&lt;/p&gt;&lt;p&gt;Du hör ett ord eller en mening på svenska. Säg det på spanska i pausen innan svaret kommer. Varje spansk fras spelas två gånger: lyssna och härma.&lt;/p&gt;&lt;p&gt;Exempel ur avsnittet:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;En julmarknad → El mercado de Navidad&lt;/li&gt;&lt;li&gt;Vi går till julmarknaden. → Vamos al mercado de Navidad.&lt;/li&gt;&lt;li&gt;Titta på ljusen! → ¡Mira las luces!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Tips: lyssna igen tills du hinner svara före rösten.&lt;/p&gt;&lt;p&gt;Transkript: &lt;a href="https://repeto.stream/swedish-spanish/transcripts/season-1-episode-32.html"&gt;https://repeto.stream/swedish-spanish/transcripts/season-1-episode-32.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:swedish-spanish:topic-32</guid>
+      <pubDate>Wed, 02 Dec 2026 21:34:20 +0000</pubDate>
+      <itunes:episode>32</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
