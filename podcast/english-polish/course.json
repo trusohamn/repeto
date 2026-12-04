@@ -519,7 +519,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2035536,
-      "sha256": "ea7f81fcf31cab6beef4eea459dc5cb1dcbf93c6abbc9ef0e1829be33bde0094"
+      "sha256": "ea7f81fcf31cab6beef4eea459dc5cb1dcbf93c6abbc9ef0e1829be33bde0094",
+      "spotify_episode_id": "6qTh7mu4EWaU2DrKbr2TOn"
     },
     {
       "id": "repeto:english-polish:topic-32",
@@ -531,7 +532,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 1938573,
-      "sha256": "3828d232514efaa79ae114e4a4d07f8701832610a17746a32c052120e02ba36e"
+      "sha256": "3828d232514efaa79ae114e4a4d07f8701832610a17746a32c052120e02ba36e",
+      "spotify_episode_id": "24T9Jqz66krRLGVRDWPM3E"
     }
   ],
   "seasons": {

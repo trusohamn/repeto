@@ -519,7 +519,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2048734,
-      "sha256": "de4452f2e5581cc552672e1b7d69d9699299458a0d325130e62223d23c2b8a87"
+      "sha256": "de4452f2e5581cc552672e1b7d69d9699299458a0d325130e62223d23c2b8a87",
+      "spotify_episode_id": "0KneuNjETlDpmgslQpHUXm"
     },
     {
       "id": "repeto:spanish-english:topic-32",
@@ -531,7 +532,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 1945990,
-      "sha256": "35a2d259e50d8254d7e3aa364bbecf6f1e28756e1bbdb8d58fab5c4b877f3c03"
+      "sha256": "35a2d259e50d8254d7e3aa364bbecf6f1e28756e1bbdb8d58fab5c4b877f3c03",
+      "spotify_episode_id": "4bNSMxoCuXRSNqSQT0h9Nq"
     }
   ],
   "seasons": {

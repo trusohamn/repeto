@@ -523,7 +523,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2201560,
-      "sha256": "ed00b5e8044c46e9a3e181cd559310e39426833d5cef2d9f8a70f5822097bf77"
+      "sha256": "ed00b5e8044c46e9a3e181cd559310e39426833d5cef2d9f8a70f5822097bf77",
+      "spotify_episode_id": "5uFXByxQYLfTQB6TaGmhBy"
     },
     {
       "id": "repeto:russian-spanish:topic-32",
@@ -535,7 +536,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 2085561,
-      "sha256": "e49c2b80d71275ad3ec95db3d54999817afe4a075151815b371f87fabcf45b9a"
+      "sha256": "e49c2b80d71275ad3ec95db3d54999817afe4a075151815b371f87fabcf45b9a",
+      "spotify_episode_id": "417FgOYivDQI4GBxV9s5bI"
     }
   ],
   "seasons": {
