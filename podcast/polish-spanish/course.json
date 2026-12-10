@@ -542,11 +542,14 @@
     {
       "id": "repeto:polish-spanish:topic-33",
       "title": "Na stoku — En las pistas de esquí",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_pl_es_double_2026-12-10_11-50-17.mp3",
+      "duration_ms": 492251,
       "published": "2026-12-10T11:25:20+00:00",
       "description": "Temat 33 z 33: Na stoku (En las pistas de esquí) – 34 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po hiszpańsku w przerwie, zanim usłyszysz odpowiedź. Każdy hiszpański zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Moje narty trzeba nasmarować. → Hay que encerar mis esquís.\n• Czy można też naostrzyć krawędzie? → ¿Me puede afilar los cantos también?\n• Chciałbym wypożyczyć buty narciarskie. → Me gustaría alquilar unas botas de esquí.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3687843,
+      "sha256": "028977ce7c368d62b2797f890d7bd6ccaabbbcedd48a7ed952d05d20188b9b74"
     }
   ],
   "seasons": {

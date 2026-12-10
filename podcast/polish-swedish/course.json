@@ -542,11 +542,14 @@
     {
       "id": "repeto:polish-swedish:topic-33",
       "title": "Na stoku — I skidbacken",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_pl_se_double_2026-12-10_11-50-27.mp3",
+      "duration_ms": 469645,
       "published": "2026-12-10T11:25:20+00:00",
       "description": "Temat 33 z 33: Na stoku (I skidbacken) – 34 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po szwedzku w przerwie, zanim usłyszysz odpowiedź. Każdy szwedzki zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Moje narty trzeba nasmarować. → Mina skidor behöver vallas.\n• Czy można też naostrzyć krawędzie? → Kan du slipa kanterna också?\n• Chciałbym wypożyczyć buty narciarskie. → Jag skulle vilja hyra pjäxor.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3352789,
+      "sha256": "1fd5099b7132a4ce39e142eb2b8058a8d8219b72924138586910ca89afd51e34"
     }
   ],
   "seasons": {

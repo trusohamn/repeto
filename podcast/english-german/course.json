@@ -538,11 +538,14 @@
     {
       "id": "repeto:english-german:topic-33",
       "title": "On the Slopes — Auf der Skipiste",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_en_de_double_2026-12-10_11-45-26.mp3",
+      "duration_ms": 479006,
       "published": "2026-12-10T11:25:20+00:00",
       "description": "Topic 33 of 33: On the Slopes (Auf der Skipiste) – 34 phrases.\n\nYou hear a word or sentence in English. Say it in German during the pause, before you hear the answer. Each German phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• My skis need waxing. → Meine Skier müssen gewachst werden.\n• Can you sharpen the edges too? → Können Sie auch die Kanten schleifen?\n• I'd like to rent ski boots. → Ich würde gern Skischuhe ausleihen.\n\nTip: listen again until you can answer before the recorded voice.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3494772,
+      "sha256": "4a2be7481425a219303b64cc9edb3ed695764ef09b1f4853e93c32d494918d06"
     }
   ],
   "seasons": {

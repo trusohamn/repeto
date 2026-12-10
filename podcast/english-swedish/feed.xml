@@ -1051,7 +1051,9 @@ Transcript: https://repeto.stream/english-swedish/transcripts/season-1-episode-3
       <itunes:episode>33</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>454</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/english-swedish/audio/practice/33_on_the_slopes_en_se_double_2026-12-10_11-48-46.mp3" length="3185662" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

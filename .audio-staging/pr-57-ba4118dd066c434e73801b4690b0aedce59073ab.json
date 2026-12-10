@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "pull_request": 57,
+  "approved_sha": "ba4118dd066c434e73801b4690b0aedce59073ab",
+  "input_sha256": "895a229cca3d0837c897f6d60118f28737e23e3ac5bd1efb5c2ad05db3f5da87",
+  "targets": [
+    {
+      "kind": "practice",
+      "course": "english-french",
+      "source": "en",
+      "target": "fr",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "english-german",
+      "source": "en",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "english-polish",
+      "source": "en",
+      "target": "pl",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "english-spanish",
+      "source": "en",
+      "target": "es",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "english-swedish",
+      "source": "en",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "polish-english",
+      "source": "pl",
+      "target": "en",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "polish-german",
+      "source": "pl",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "polish-spanish",
+      "source": "pl",
+      "target": "es",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "polish-swedish",
+      "source": "pl",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "russian-german",
+      "source": "ru",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "russian-spanish",
+      "source": "ru",
+      "target": "es",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "russian-swedish",
+      "source": "ru",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "spanish-english",
+      "source": "es",
+      "target": "en",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-english",
+      "source": "se",
+      "target": "en",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-polish",
+      "source": "se",
+      "target": "pl",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-russian",
+      "source": "se",
+      "target": "ru",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-spanish",
+      "source": "se",
+      "target": "es",
+      "story_id": null
+    }
+  ],
+  "items": [
+    {
+      "course": "english-french",
+      "episode_id": "repeto:english-french:topic-33",
+      "file": "practice/33_on_the_slopes_en_fr_double_2026-12-10_11-43-15.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/english-french/audio/practice/33_on_the_slopes_en_fr_double_2026-12-10_11-43-15.mp3",
+      "size": 3358103,
+      "sha256": "5bd269bc050b12c1de831b6a8a1f1e55e5e4ffae5857b7eb4ed9ed1980792e76"
+    },
+    {
+      "course": "english-german",
+      "episode_id": "repeto:english-german:topic-33",
+      "file": "practice/33_on_the_slopes_en_de_double_2026-12-10_11-45-26.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/english-german/audio/practice/33_on_the_slopes_en_de_double_2026-12-10_11-45-26.mp3",
+      "size": 3494772,
+      "sha256": "4a2be7481425a219303b64cc9edb3ed695764ef09b1f4853e93c32d494918d06"
+    },
+    {
+      "course": "english-polish",
+      "episode_id": "repeto:english-polish:topic-33",
+      "file": "practice/33_on_the_slopes_en_pl_double_2026-12-10_11-46-33.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/english-polish/audio/practice/33_on_the_slopes_en_pl_double_2026-12-10_11-46-33.mp3",
+      "size": 3549403,
+      "sha256": "7eafdcbf68167bcd38a4cf2198e75c50286d6472dc78b5e9b0ffa4e2eebc9e1c"
+    },
+    {
+      "course": "english-spanish",
+      "episode_id": "repeto:english-spanish:topic-33",
+      "file": "practice/33_on_the_slopes_en_es_double_2026-12-10_11-47-42.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/english-spanish/audio/practice/33_on_the_slopes_en_es_double_2026-12-10_11-47-42.mp3",
+      "size": 3526648,
+      "sha256": "3755b9b2ee8098da7eb6e0fc6e804d6ca421244ed9ad9f3a59c99325ee7efdfe"
+    },
+    {
+      "course": "english-swedish",
+      "episode_id": "repeto:english-swedish:topic-33",
+      "file": "practice/33_on_the_slopes_en_se_double_2026-12-10_11-48-46.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/english-swedish/audio/practice/33_on_the_slopes_en_se_double_2026-12-10_11-48-46.mp3",
+      "size": 3185662,
+      "sha256": "d34e61577024fe7d710fdb9364d21a2f830cfd66d627ebde56d358fa05e0f52f"
+    },
+    {
+      "course": "polish-english",
+      "episode_id": "repeto:polish-english:topic-33",
+      "file": "practice/33_on_the_slopes_pl_en_double_2026-12-10_11-49-57.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/polish-english/audio/practice/33_on_the_slopes_pl_en_double_2026-12-10_11-49-57.mp3",
+      "size": 3386063,
+      "sha256": "d34dfcbbb5c5b48b7317a01c9b3f2677eb8cd4e49a257fa3fcd9372bc8127f9c"
+    },
+    {
+      "course": "polish-german",
+      "episode_id": "repeto:polish-german:topic-33",
+      "file": "practice/33_on_the_slopes_pl_de_double_2026-12-10_11-50-07.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/polish-german/audio/practice/33_on_the_slopes_pl_de_double_2026-12-10_11-50-07.mp3",
+      "size": 3662579,
+      "sha256": "a7b259983aa54f9bbb579de551ed199b2571d0ae97be4bf7b8fe5e8c38ee6040"
+    },
+    {
+      "course": "polish-spanish",
+      "episode_id": "repeto:polish-spanish:topic-33",
+      "file": "practice/33_on_the_slopes_pl_es_double_2026-12-10_11-50-17.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/polish-spanish/audio/practice/33_on_the_slopes_pl_es_double_2026-12-10_11-50-17.mp3",
+      "size": 3687843,
+      "sha256": "028977ce7c368d62b2797f890d7bd6ccaabbbcedd48a7ed952d05d20188b9b74"
+    },
+    {
+      "course": "polish-swedish",
+      "episode_id": "repeto:polish-swedish:topic-33",
+      "file": "practice/33_on_the_slopes_pl_se_double_2026-12-10_11-50-27.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/polish-swedish/audio/practice/33_on_the_slopes_pl_se_double_2026-12-10_11-50-27.mp3",
+      "size": 3352789,
+      "sha256": "1fd5099b7132a4ce39e142eb2b8058a8d8219b72924138586910ca89afd51e34"
+    },
+    {
+      "course": "russian-german",
+      "episode_id": "repeto:russian-german:topic-33",
+      "file": "practice/33_on_the_slopes_ru_de_double_2026-12-10_11-50-37.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/russian-german/audio/practice/33_on_the_slopes_ru_de_double_2026-12-10_11-50-37.mp3",
+      "size": 3694501,
+      "sha256": "506bf94f551956537b510536d2191e868ed92ee15a94040c1d4d898d19cfe4e6"
+    },
+    {
+      "course": "russian-spanish",
+      "episode_id": "repeto:russian-spanish:topic-33",
+      "file": "practice/33_on_the_slopes_ru_es_double_2026-12-10_11-51-46.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/russian-spanish/audio/practice/33_on_the_slopes_ru_es_double_2026-12-10_11-51-46.mp3",
+      "size": 3724742,
+      "sha256": "d5df4a05c12b28dba3e8d0f9d94dd06e8e1649087599fa23b47d5c9897ae22fd"
+    },
+    {
+      "course": "russian-swedish",
+      "episode_id": "repeto:russian-swedish:topic-33",
+      "file": "practice/33_on_the_slopes_ru_se_double_2026-12-10_11-51-55.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/russian-swedish/audio/practice/33_on_the_slopes_ru_se_double_2026-12-10_11-51-55.mp3",
+      "size": 3380440,
+      "sha256": "7b66ae62214b1e8b2c697f0ac4ebe882e86f53d714e41eb56b1fc42d89eed0e5"
+    },
+    {
+      "course": "spanish-english",
+      "episode_id": "repeto:spanish-english:topic-33",
+      "file": "practice/33_on_the_slopes_es_en_double_2026-12-10_11-52-05.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/spanish-english/audio/practice/33_on_the_slopes_es_en_double_2026-12-10_11-52-05.mp3",
+      "size": 3375902,
+      "sha256": "53183614645d01a3a9771a9ec639814ca0060c622ed64ab6b7e4c26d8e5eb978"
+    },
+    {
+      "course": "swedish-english",
+      "episode_id": "repeto:swedish-english:topic-33",
+      "file": "practice/33_on_the_slopes_se_en_double_2026-12-10_11-52-14.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/swedish-english/audio/practice/33_on_the_slopes_se_en_double_2026-12-10_11-52-14.mp3",
+      "size": 3197200,
+      "sha256": "355815379859ac81ba624092f7fb2d977bd165acc91b5c3f37605ebb8c13aa2e"
+    },
+    {
+      "course": "swedish-polish",
+      "episode_id": "repeto:swedish-polish:topic-33",
+      "file": "practice/33_on_the_slopes_se_pl_double_2026-12-10_11-52-22.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/swedish-polish/audio/practice/33_on_the_slopes_se_pl_double_2026-12-10_11-52-22.mp3",
+      "size": 3533853,
+      "sha256": "a4a720b7a574a0209c33df79e4e1687cba2e683291d2378955da9ad979e0092c"
+    },
+    {
+      "course": "swedish-russian",
+      "episode_id": "repeto:swedish-russian:topic-33",
+      "file": "practice/33_on_the_slopes_se_ru_double_2026-12-10_11-52-32.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/swedish-russian/audio/practice/33_on_the_slopes_se_ru_double_2026-12-10_11-52-32.mp3",
+      "size": 3583123,
+      "sha256": "c10de594d822fa9cd5e2d8e945370a30664becbabd1da0d88023deeee7985389"
+    },
+    {
+      "course": "swedish-spanish",
+      "episode_id": "repeto:swedish-spanish:topic-33",
+      "file": "practice/33_on_the_slopes_se_es_double_2026-12-10_11-52-42.mp3",
+      "staging_key": "staging/pr-57/ba4118dd066c434e73801b4690b0aedce59073ab/swedish-spanish/audio/practice/33_on_the_slopes_se_es_double_2026-12-10_11-52-42.mp3",
+      "size": 3514442,
+      "sha256": "6a9921e01e3b19a4728b6bf5ac8593bfeffbf2a122eea4e05163e338a9285b29"
+    }
+  ]
+}

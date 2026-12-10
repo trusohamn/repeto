@@ -538,11 +538,14 @@
     {
       "id": "repeto:english-spanish:topic-33",
       "title": "On the Slopes — En las pistas de esquí",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_en_es_double_2026-12-10_11-47-42.mp3",
+      "duration_ms": 476706,
       "published": "2026-12-10T11:25:20+00:00",
       "description": "Topic 33 of 33: On the Slopes (En las pistas de esquí) – 34 phrases.\n\nYou hear a word or sentence in English. Say it in Spanish during the pause, before you hear the answer. Each Spanish phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• My skis need waxing. → Hay que encerar mis esquís.\n• Can you sharpen the edges too? → ¿Me puede afilar los cantos también?\n• I'd like to rent ski boots. → Me gustaría alquilar unas botas de esquí.\n\nTip: listen again until you can answer before the recorded voice.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3526648,
+      "sha256": "3755b9b2ee8098da7eb6e0fc6e804d6ca421244ed9ad9f3a59c99325ee7efdfe"
     }
   ],
   "seasons": {

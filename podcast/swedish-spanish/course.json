@@ -538,11 +538,14 @@
     {
       "id": "repeto:swedish-spanish:topic-33",
       "title": "I skidbacken — En las pistas de esquí",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_se_es_double_2026-12-10_11-52-42.mp3",
+      "duration_ms": 479813,
       "published": "2026-12-10T11:25:20+00:00",
       "description": "Ämne 33 av 33: I skidbacken (En las pistas de esquí) – 34 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på spanska i pausen innan svaret kommer. Varje spansk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Mina skidor behöver vallas. → Hay que encerar mis esquís.\n• Kan du slipa kanterna också? → ¿Me puede afilar los cantos también?\n• Jag skulle vilja hyra pjäxor. → Me gustaría alquilar unas botas de esquí.\n\nTips: lyssna igen tills du hinner svara före rösten.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3514442,
+      "sha256": "6a9921e01e3b19a4728b6bf5ac8593bfeffbf2a122eea4e05163e338a9285b29"
     }
   ],
   "seasons": {

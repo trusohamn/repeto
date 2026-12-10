@@ -1051,7 +1051,9 @@ Transkrypcja: https://repeto.stream/polish-english/transcripts/season-1-episode-
       <itunes:episode>33</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>463</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/polish-english/audio/practice/33_on_the_slopes_pl_en_double_2026-12-10_11-49-57.mp3" length="3386063" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

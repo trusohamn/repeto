@@ -1051,7 +1051,9 @@
       <itunes:episode>33</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>478</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-swedish/audio/practice/33_on_the_slopes_ru_se_double_2026-12-10_11-51-55.mp3" length="3380440" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
