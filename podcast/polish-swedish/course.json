@@ -538,6 +538,18 @@
       "bytes": 1910722,
       "sha256": "da977c60c1881cdaafdcf5e8e470a913a6f192183b38d046de36cb94ed4cf902",
       "spotify_episode_id": "1LR1E2HMAaX6scFdDBomn6"
+    },
+    {
+      "id": "repeto:polish-swedish:topic-33",
+      "title": "Na stoku — I skidbacken",
+      "file": "practice/33_on_the_slopes_pl_se_double_2026-12-10_12-46-54.mp3",
+      "duration_ms": 479831,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Temat 33 z 33: Na stoku (I skidbacken) – 35 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po szwedzku w przerwie, zanim usłyszysz odpowiedź. Każdy szwedzki zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Na stoku → I skidbacken\n• Moje narty trzeba nasmarować. → Mina skidor behöver vallas.\n• Czy można też naostrzyć krawędzie? → Kan du slipa kanterna också?\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 33,
+      "bytes": 3415794,
+      "sha256": "7b806500c4a023c75865693e88d0e89cd0d5cee43ad364c3916efbe59c45357c"
     }
   ],
   "seasons": {

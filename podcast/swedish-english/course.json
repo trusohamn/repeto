@@ -536,6 +536,18 @@
       "bytes": 1900332,
       "sha256": "5eabd788ff164fe9a6d9d697341002d70893a7e0c86e54168c466439f5108d20",
       "spotify_episode_id": "0XsIOZpqIr7ZF2A9e0JeF2"
+    },
+    {
+      "id": "repeto:swedish-english:topic-33",
+      "title": "I skidbacken — On the Slopes",
+      "file": "practice/33_on_the_slopes_se_en_double_2026-12-10_12-47-55.mp3",
+      "duration_ms": 461242,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Ämne 33 av 33: I skidbacken (On the Slopes) – 35 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på engelska i pausen innan svaret kommer. Varje engelsk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• I skidbacken → On the Slopes\n• Mina skidor behöver vallas. → My skis need waxing.\n• Kan du slipa kanterna också? → Can you sharpen the edges too?\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 33,
+      "bytes": 3263371,
+      "sha256": "2e3b788dcf6f77dd6145f2ffce11f467d8b9e1d5aa406c5610fe6f0643595676"
     }
   ],
   "source_language": "sv",

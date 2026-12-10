@@ -117,6 +117,10 @@ asks for corrections.
   teach that meaning; not every language mention is an instruction.
 - Review topic names, source-language summaries, show descriptions and UI labels
   as well as spoken text.
+- For a newly authored practice topic, start the transcript with the topic
+  title or a natural, equivalent key phrase translated in every language;
+  for example, “On the Slopes” / “Na stoku”. Catalog titles alone are not
+  spoken practice. Preserve existing published IDs and ordering.
 
 ## Review before spending on speech
 

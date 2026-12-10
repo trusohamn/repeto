@@ -80,7 +80,7 @@ class RendererTests(unittest.TestCase):
         topics = renderer.load_topics(
             renderer.ROOT / "courses" / "practice" / "transcript.json"
         )
-        self.assertEqual(len(topics), 32)
+        self.assertEqual(len(topics), 33)
         self.assertGreater(sum(map(len, topics.values())), 0)
         self.assertTrue(all(
             item.get("es") for items in topics.values() for item in items
@@ -143,6 +143,88 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(
             market_entries["phrase_000916"]["en"], "I'd like a hot chocolate, please."
         )
+        slopes = topics["On the Slopes"]
+        self.assertEqual(len(slopes), 35)
+        self.assertEqual(set(topic_titles["On the Slopes"]), set(renderer.LANGUAGES))
+        self.assertTrue(all(
+            item.get(language) for item in slopes for language in renderer.LANGUAGES
+        ))
+        self.assertEqual(slopes[0]["id"], "phrase_000978")
+        for language in renderer.LANGUAGES:
+            self.assertEqual(slopes[0][language], topic_titles["On the Slopes"][language])
+        slopes_entries = {item["id"]: item for item in slopes}
+        self.assertEqual(slopes_entries["phrase_000977"]["en"], "Do I need ski poles?")
+        self.assertEqual(
+            slopes_entries["phrase_000977"]["pl"], "Czy potrzebuję kijków narciarskich?"
+        )
+        self.assertEqual(slopes_entries["phrase_000929"]["en"], "My skis need waxing.")
+        self.assertEqual(slopes_entries["phrase_000930"]["pl"], "Czy można też naostrzyć krawędzie?")
+        self.assertEqual(
+            slopes_entries["phrase_000942"]["en"], "Ski edges help you turn and stop."
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000942"]["pl"],
+            "Krawędzie nart pomagają skręcać i się zatrzymywać.",
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000946"]["en"], "Make a snowplough to slow down."
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000946"]["pl"], "Zrób pług, żeby zwolnić."
+        )
+        self.assertEqual(slopes_entries["phrase_000957"]["pl"], "Czy mogę wypożyczyć deskę snowboardową?")
+        self.assertEqual(
+            slopes_entries["phrase_000961"]["en"],
+            "I want to learn to ski with my skis parallel.",
+        )
+        self.assertEqual(slopes_entries["phrase_000964"]["se"], "Var är bygelliften?")
+        self.assertEqual(slopes_entries["phrase_000965"]["en"], "Plant your pole in the snow.")
+        self.assertEqual(slopes_entries["phrase_000965"]["pl"], "Wbij kijek w śnieg.")
+        self.assertEqual(
+            slopes_entries["phrase_000966"]["pl"],
+            "Na płaskim mogę poruszać się krokiem łyżwowym!",
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000967"]["en"],
+            "And with my snowboard, I get to practise walking!",
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000933"]["es"],
+            "Estas botas me quedan demasiado ajustadas.",
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000972"]["en"],
+            "My ski came off.",
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000975"]["en"], "Can I try a larger pair of ski boots?"
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000976"]["pl"], "Pomożesz mi z powrotem założyć nartę?"
+        )
+        self.assertEqual(slopes_entries["phrase_000964"]["en"], "Where is the T-bar lift?")
+        self.assertEqual(
+            slopes_entries["phrase_000968"]["en"], "Wearing a helmet is required here."
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000968"]["pl"], "Tutaj noszenie kasku jest obowiązkowe."
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000969"]["en"],
+            "This slope is easy, but it can get icy towards the end of the day.",
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000970"]["pl"],
+            "Czasami na trasie tworzą się muldy.",
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000971"]["en"],
+            "There's fresh snow on the slope today.",
+        )
+        self.assertEqual(
+            slopes_entries["phrase_000973"]["en"], "Skiing off-piste can be dangerous."
+        )
+        self.assertEqual(slopes_entries["phrase_000974"]["pl"], "Ratrak przygotowuje trasę.")
         recap = next(
             item for item in topics["Review and Recap"] if item["id"] == "phrase_000681"
         )

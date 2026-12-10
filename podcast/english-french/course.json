@@ -534,6 +534,18 @@
       "bytes": 1924344,
       "sha256": "99749038adad1ffc9ecd0d09adc384608423cb99df94940d37100f8be7cb4cd9",
       "spotify_episode_id": "1xQO8AYkQVIyfcpf9kLGSv"
+    },
+    {
+      "id": "repeto:english-french:topic-33",
+      "title": "On the Slopes — Sur les pistes de ski",
+      "file": "practice/33_on_the_slopes_en_fr_double_2026-12-10_12-44-28.mp3",
+      "duration_ms": 476483,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Topic 33 of 33: On the Slopes (Sur les pistes de ski) – 35 phrases.\n\nYou hear a word or sentence in English. Say it in French during the pause, before you hear the answer. Each French phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• On the Slopes → Sur les pistes de ski\n• My skis need waxing. → Mes skis ont besoin d’être fartés.\n• Can you sharpen the edges too? → Vous pouvez aussi affûter les carres ?\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 33,
+      "bytes": 3429966,
+      "sha256": "00c1cbbc0b8b5c763b9cfdd79cb9b23a332cfd3c4846513458206e8410d5e39d"
     }
   ],
   "seasons": {

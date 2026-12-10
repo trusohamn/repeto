@@ -538,6 +538,18 @@
       "bytes": 1921648,
       "sha256": "dcb6e7544f2013b3721a3d2b344cb1b5f3ac41e4d46f129c0882cd75fb102f57",
       "spotify_episode_id": "2oBEfjGtgDukfgrVvJJTpy"
+    },
+    {
+      "id": "repeto:polish-english:topic-33",
+      "title": "Na stoku — On the Slopes",
+      "file": "practice/33_on_the_slopes_pl_en_double_2026-12-10_12-46-26.mp3",
+      "duration_ms": 473413,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Temat 33 z 33: Na stoku (On the Slopes) – 35 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po angielsku w przerwie, zanim usłyszysz odpowiedź. Każdy angielski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Na stoku → On the Slopes\n• Moje narty trzeba nasmarować. → My skis need waxing.\n• Czy można też naostrzyć krawędzie? → Can you sharpen the edges too?\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 33,
+      "bytes": 3446472,
+      "sha256": "d38765fe79d7f77eed87be2b541ff24d59f698b07da934dcb0ca9c1ff1df53e1"
     }
   ],
   "seasons": {
