@@ -1,0 +1,392 @@
+{
+  "language": "pl",
+  "source_language": "pl",
+  "target_language": "fr",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:polish-french:topic-01",
+      "title": "Powitania — Salutations",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 1 z 33: Powitania (Salutations) – 36 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Cześć! → Salut !\n• Dzień dobry! → Bonjour !\n• Dzień dobry! → Bonjour !\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:polish-french:topic-02",
+      "title": "Liczby — Nombres",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 2 z 33: Liczby (Nombres) – 35 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Jeden → Un\n• Dwa → Deux\n• Trzy → Trois\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:polish-french:topic-03",
+      "title": "Kolory — Couleurs",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 3 z 33: Kolory (Couleurs) – 29 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Czerwony → Rouge\n• Niebieski → Bleu\n• Żółty → Jaune\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:polish-french:topic-04",
+      "title": "Zwierzęta — Animaux",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 4 z 33: Zwierzęta (Animaux) – 42 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Pies → Un chien\n• Kot → Un chat\n• Ptak → Un oiseau\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:polish-french:topic-05",
+      "title": "Rodzina — Famille",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 5 z 33: Rodzina (Famille) – 26 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Mama → Maman\n• Tata → Papa\n• Siostra → Une sœur\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:polish-french:topic-06",
+      "title": "Jedzenie — Alimentation",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 6 z 33: Jedzenie (Alimentation) – 49 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Chleb → Du pain\n• Mleko → Du lait\n• Jajko → Un œuf\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:polish-french:topic-07",
+      "title": "Ciało — Le corps",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 7 z 33: Ciało (Le corps) – 37 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Głowa → La tête\n• Włosy → Les cheveux\n• Oko → L'œil\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:polish-french:topic-08",
+      "title": "Ubrania — Les vêtements",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 8 z 33: Ubrania (Les vêtements) – 29 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Sweter → Le pull\n• Koszulka → Le tee-shirt\n• Koszula → La chemise\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:polish-french:topic-09",
+      "title": "W domu — À la maison",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 9 z 33: W domu (À la maison) – 38 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Dom → La maison\n• Mieszkanie → L'appartement\n• Pokój → La pièce\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:polish-french:topic-10",
+      "title": "Szkoła — L'école",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 10 z 33: Szkoła (L'école) – 41 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Szkoła → L'école\n• Klasa → La salle de classe\n• Nauczyciel → Le professeur\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:polish-french:topic-11",
+      "title": "Pogoda — La météo",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 11 z 33: Pogoda (La météo) – 25 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Pogoda → La météo\n• Słońce → Le soleil\n• Deszcz → La pluie\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:polish-french:topic-12",
+      "title": "Pory roku — Les saisons",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 12 z 33: Pory roku (Les saisons) – 18 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Wiosna → Le printemps\n• Lato → L'été\n• Jesień → L'automne\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:polish-french:topic-13",
+      "title": "Dni i czas — Les jours et l'heure",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 13 z 33: Dni i czas (Les jours et l'heure) – 29 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Poniedziałek → Lundi\n• Wtorek → Mardi\n• Środa → Mercredi\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:polish-french:topic-14",
+      "title": "Zabawki i zabawa — Les jouets et les jeux",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 14 z 33: Zabawki i zabawa (Les jouets et les jeux) – 34 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Zabawka → Un jouet\n• Piłka → Un ballon\n• Lalka → Une poupée\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:polish-french:topic-15",
+      "title": "Sport i zajęcia — Les sports et les activités",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 15 z 33: Sport i zajęcia (Les sports et les activités) – 25 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Piłka nożna → Le foot\n• Pływanie → La natation\n• Jazda na rowerze → Le vélo\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:polish-french:topic-16",
+      "title": "Chcę i potrzebuję — Je veux / J'ai besoin",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 16 z 33: Chcę i potrzebuję (Je veux / J'ai besoin) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Chcę wyjść na dwór. → Je veux sortir.\n• Chcę piłkę. → Je veux un ballon.\n• Chcę jeść. → Je veux manger.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:polish-french:topic-17",
+      "title": "Gdzie jest? — Où est... ?",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 17 z 33: Gdzie jest? (Où est... ?) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Gdzie jest miś? → Où est le nounours ?\n• Gdzie jest mój telefon? → Où est mon téléphone ?\n• Gdzie jest moja torba? → Où est mon sac ?\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:polish-french:topic-18",
+      "title": "Uczucia i emocje — Les sentiments et les émotions",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 18 z 33: Uczucia i emocje (Les sentiments et les émotions) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Wesoły → Joyeux\n• Smutny → Triste\n• Zły → En colère\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:polish-french:topic-19",
+      "title": "Środki transportu — Transports",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 19 z 33: Środki transportu (Transports) – 25 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Samochód → Voiture\n• Autobus → Bus\n• Pociąg → Train\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:polish-french:topic-20",
+      "title": "Przyroda — Nature",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 20 z 33: Przyroda (Nature) – 27 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Las → Forêt\n• Morze → Mer\n• Jezioro → Lac\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:polish-french:topic-21",
+      "title": "Święta i uroczystości — Fêtes et célébrations",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 21 z 33: Święta i uroczystości (Fêtes et célébrations) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Urodziny → Anniversaire\n• Wszystkiego najlepszego z okazji urodzin! → Joyeux anniversaire !\n• Boże Narodzenie → Noël\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:polish-french:topic-22",
+      "title": "Codzienne czynności — Routine quotidienne",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 22 z 33: Codzienne czynności (Routine quotidienne) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Budzić się → Se réveiller\n• Wstawać → Se lever\n• Myć zęby → Se brosser les dents\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:polish-french:topic-23",
+      "title": "Pytania i prośby — Questions et demandes",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 23 z 33: Pytania i prośby (Questions et demandes) – 26 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Czy możesz mi pomóc? → Tu peux m'aider ?\n• Pomocy! → Au secours !\n• Proszę! → S'il te plaît !\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:polish-french:topic-24",
+      "title": "Przeciwieństwa — Contraires",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 24 z 33: Przeciwieństwa (Contraires) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Duży → Grand\n• Mały → Petit\n• Długi → Long\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:polish-french:topic-25",
+      "title": "Czynności i czasowniki — Actions et verbes",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 25 z 33: Czynności i czasowniki (Actions et verbes) – 41 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Iść → Marcher\n• Biegać → Courir\n• Skakać → Sauter\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:polish-french:topic-26",
+      "title": "Miejsca w mieście — Lieux en ville",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 26 z 33: Miejsca w mieście (Lieux en ville) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Park → Parc\n• Plac zabaw → Aire de jeux\n• Sklep → Magasin\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:polish-french:topic-27",
+      "title": "Technologia — Technologie",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 27 z 33: Technologia (Technologie) – 22 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Telefon → Téléphone\n• Telefon komórkowy → Téléphone portable\n• Komputer → Ordinateur\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:polish-french:topic-28",
+      "title": "Muzyka i sztuka — Musique et art",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 28 z 33: Muzyka i sztuka (Musique et art) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Muzyka → Musique\n• Piosenka → Chanson\n• Taniec → Danse\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:polish-french:topic-29",
+      "title": "Zwroty grzecznościowe — Formules de politesse",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 29 z 33: Zwroty grzecznościowe (Formules de politesse) – 17 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Proszę. → S’il te plaît.\n• Dziękuję! → Merci !\n• Bardzo dziękuję! → Merci beaucoup !\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:polish-french:topic-30",
+      "title": "Powtórka — Révision et récapitulatif",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 30 z 33: Powtórka (Révision et récapitulatif) – 11 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Dobra robota! → Bien joué !\n• Uczysz się nowego języka! → Tu apprends une nouvelle langue !\n• Ćwiczmy! → Entraînons-nous !\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:polish-french:topic-31",
+      "title": "Zima już tu jest! — L’hiver est là !",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 31 z 33: Zima już tu jest! (L’hiver est là !) – 24 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Zima już tu jest! → L’hiver est arrivé !\n• Na dworze jest zimno. → Il fait froid dehors.\n• Pada śnieg. → Il neige.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:polish-french:topic-32",
+      "title": "Na jarmarku bożonarodzeniowym — Au marché de Noël",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 32 z 33: Na jarmarku bożonarodzeniowym (Au marché de Noël) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Jarmark bożonarodzeniowy → Un marché de Noël\n• Idziemy na jarmark bożonarodzeniowy. → Nous allons au marché de Noël.\n• Spójrz na światełka! → Regarde les lumières !\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:polish-french:topic-33",
+      "title": "Na stoku — Sur les pistes de ski",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Temat 33 z 33: Na stoku (Sur les pistes de ski) – 35 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po francusku w przerwie, zanim usłyszysz odpowiedź. Każdy francuski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Na stoku → Sur les pistes de ski\n• Moje narty trzeba nasmarować. → Mes skis ont besoin d’être fartés.\n• Czy można też naostrzyć krawędzie? → Vous pouvez aussi affûter les carres ?\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:pl:fr:chapter-01",
+      "title": "Magiczne Radio: Stary stół — La vieille table",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Rozdział 1 z 8 opowieści „Magiczne Radio” (La radio magique). Rodzeństwo znajduje stare drewniane radio na pchlim targu. Radio nagle szumi, a złoty napis zdradza, że czekało właśnie na nich.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po francusku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po francusku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:pl:fr:chapter-02",
+      "title": "Magiczne Radio: Głos z radia — Une voix dans la radio",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Rozdział 2 z 8 opowieści „Magiczne Radio” (La radio magique). W domu dzieci naciskają niebieski przycisk. Z radia wylatuje chmurka pachnąca cynamonem, a wesoły głos opowiada o myszy z ważnym kluczem.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po francusku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po francusku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:pl:fr:chapter-03",
+      "title": "Magiczne Radio: Mysz pod drzewem — La souris sous l'arbre",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Rozdział 3 z 8 opowieści „Magiczne Radio” (La radio magique). Z latarką, serem i radiem rodzeństwo rusza pod stare drzewo. Mała mysz zgadza się na wymianę, a między korzeniami kryją się tajemnicze drzwi.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po francusku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po francusku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:pl:fr:chapter-04",
+      "title": "Magiczne Radio: Schody w dół — En descendant l'escalier",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Rozdział 4 z 8 opowieści „Magiczne Radio” (La radio magique). Srebrny klucz otwiera drzwi. Kamienne schody prowadzą do biblioteki pełnej latających książek, a na ścianach rosną świecące kwiaty.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po francusku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po francusku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:pl:fr:chapter-05",
+      "title": "Magiczne Radio: Latająca książka — Le livre volant",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Rozdział 5 z 8 opowieści „Magiczne Radio” (La radio magique). Złota książka ląduje na ramieniu, a radio zdradza zaklęcie, które naprawia zepsute rzeczy.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po francusku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po francusku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:pl:fr:chapter-06",
+      "title": "Magiczne Radio: Pierwsze zaklęcie — Le premier sort",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Rozdział 6 z 8 opowieści „Magiczne Radio” (La radio magique). Czas wypróbować zaklęcie na zepsutym kompasie. Czy zadziała? I kto czeka za zielonymi drzwiami?\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po francusku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po francusku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:pl:fr:chapter-07",
+      "title": "Magiczne Radio: Złoty ptak — L’oiseau doré",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Rozdział 7 z 8 opowieści „Magiczne Radio” (La radio magique). Za drzwiami jest podziemny ogród. Złoty ptak zamiast śpiewać tyka jak zegar. W jego skrzydle brakuje kamyka, a radio skrywa tajemnicę.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po francusku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po francusku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:pl:fr:chapter-08",
+      "title": "Magiczne Radio: Wielki koncert — Le grand concert",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Rozdział 8 z 8 opowieści „Magiczne Radio” (La radio magique). Finał! Czy rodzeństwu uda się naprawić złotego ptaka? Opowieść kończy się śpiewem, tańczącymi motylami i zapowiedzią nowej przygody.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po francusku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po francusku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Ćwiczenia",
+    "2": "Magiczne Radio"
+  },
+  "title": "Repeto.stream – Uczę się francuskiego",
+  "description": "Ucz się francuskiego, słuchając i mówiąc – z polskim jako wsparciem. Repeto.stream to kurs audio dla początkujących w każdym wieku: dzieci, rodziców, dziadków i wszystkich, którzy chcą zacząć naukę francuskiego. Nie potrzebujesz wcześniejszej wiedzy ani podręcznika.\n\nJak to działa: słyszysz słowo lub zdanie po polsku, a potem masz chwilę, by powiedzieć je po francusku. Następnie usłyszysz odpowiedź dwa razy i będziesz mieć czas, by powtórzyć wymowę.\n\nW kursie znajdziesz:\n• Frazy: 33 krótkie tematy, od powitań i liczb po jedzenie, emocje i codzienne sytuacje.\n• Opowieść „Magiczne Radio” (La radio magique): jeden rozdział w każdym odcinku. Najpierw słuchasz rozdziału po francusku, ćwiczysz słownictwo, a potem słuchasz go ponownie.\n• Kolejne opowieści są w przygotowaniu – nowe odcinki będą dodawane regularnie. Obserwuj podcast, żeby ich nie przegapić.\n\nJak korzystać z kursu:\n• Zacznij od pierwszego odcinka z frazami i słuchaj po kolei.\n• Odpowiadaj na głos w przerwie – spróbuj samodzielnie przypomnieć sobie słowa.\n• Odtwórz odcinek ponownie, aż zdążysz odpowiedzieć przed głosem lektora.\n• Słuchanie w tle może pomóc oswoić się z brzmieniem i melodią języka. Ćwicz też aktywnie, powtarzając i odpowiadając w przerwach.\n\nPodoba Ci się ten format? Repeto.stream jest dostępne także w innych językach – ten sam układ pozwoli Ci od razu poczuć się swobodnie. Wyszukaj „Repeto.stream” w swojej aplikacji do podcastów.\n\nNapisz do nas! Sugestie dotyczące nowych języków, poprawki i pomysły na opowieści są mile widziane: repeto.stream@gmail.com\n\nGłosy zostały wygenerowane przez AI (Microsoft Azure)."
+}

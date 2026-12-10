@@ -80,6 +80,14 @@ class RendererTests(unittest.TestCase):
         topics = renderer.load_topics(
             renderer.ROOT / "courses" / "practice" / "transcript.json"
         )
+        entries = {item["id"]: item for items in topics.values() for item in items}
+        self.assertEqual(entries["phrase_000123"]["de"], "Oma väterlicherseits")
+        self.assertEqual(entries["phrase_000123"]["fr"], "Grand-mère paternelle")
+        self.assertEqual(entries["phrase_000125"]["de"], "Tante mütterlicherseits")
+        self.assertEqual(entries["phrase_000126"]["fr"], "Oncle paternel")
+        self.assertEqual(entries["phrase_000313"]["fr"], "Il fait chaud.")
+        self.assertEqual(entries["phrase_000324"]["fr"], "En été, il fait chaud.")
+        self.assertEqual(entries["phrase_000565"]["fr"], "Chaud")
         self.assertEqual(len(topics), 33)
         self.assertGreater(sum(map(len, topics.values())), 0)
         self.assertTrue(all(

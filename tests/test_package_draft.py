@@ -13,6 +13,12 @@ import package_draft
 import podcast
 
 
+def expected_episode_count(args):
+    topics = package_draft.package_practice.renderer.load_topics(args.transcript)
+    story = package_draft.story_course.load_transcript(args.story_transcript, args.story_source)
+    return len(topics) + len(story["chapters"])
+
+
 class DraftPackagingTests(unittest.TestCase):
     def test_install_preserves_cover_is_idempotent_and_feed_keeps_artwork(self):
         with tempfile.TemporaryDirectory(dir=ROOT / "output") as directory:
@@ -38,7 +44,7 @@ class DraftPackagingTests(unittest.TestCase):
             self.assertEqual((destination / f"cover-{digest}.jpeg").read_bytes(), cover.read_bytes())
             feed = ET.parse(destination / "feed.xml")
             items = feed.findall("./channel/item")
-            self.assertEqual(len(items), 38)
+            self.assertEqual(len(items), expected_episode_count(args))
             self.assertTrue(all(item.find("enclosure") is None for item in items))
             catalog = json.loads((destination / "course.json").read_text())
             for episode in catalog["episodes"]:
@@ -82,7 +88,7 @@ class DraftPackagingTests(unittest.TestCase):
             ])
             first = package_draft.package(args)
             course = root / "english-russian"
-            self.assertEqual(len(first["episodes"]), 38)
+            self.assertEqual(len(first["episodes"]), expected_episode_count(args))
             self.assertEqual({ep["season"] for ep in first["episodes"]}, {1, 2})
             self.assertTrue(all(ep["pending_audio"] is True for ep in first["episodes"]))
             for episode in first["episodes"]:
@@ -90,7 +96,7 @@ class DraftPackagingTests(unittest.TestCase):
             self.assertEqual(first, package_draft.package(args))
             feed = ET.parse(course / "feed.xml")
             items = feed.findall("./channel/item")
-            self.assertEqual(len(items), 38)
+            self.assertEqual(len(items), expected_episode_count(args))
             self.assertTrue(all(item.find("enclosure") is None for item in items))
             self.assertTrue(all(item.find(f"{{{podcast.ITUNES}}}duration") is None for item in items))
             self.assertEqual(items[0].findtext("guid"), first["episodes"][0]["id"])

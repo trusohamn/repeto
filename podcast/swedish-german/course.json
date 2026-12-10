@@ -1,0 +1,392 @@
+{
+  "language": "sv",
+  "source_language": "sv",
+  "target_language": "de",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:swedish-german:topic-01",
+      "title": "Hälsningar — Begrüßungen",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 1 av 33: Hälsningar (Begrüßungen) – 36 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Hej! → Hallo!\n• God morgon! → Guten Morgen!\n• God eftermiddag! → Guten Tag!\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:swedish-german:topic-02",
+      "title": "Tal — Zahlen",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 2 av 33: Tal (Zahlen) – 35 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Ett → Eins\n• Två → Zwei\n• Tre → Drei\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:swedish-german:topic-03",
+      "title": "Färger — Farben",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 3 av 33: Färger (Farben) – 29 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Röd → Rot\n• Blå → Blau\n• Gul → Gelb\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:swedish-german:topic-04",
+      "title": "Djur — Tiere",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 4 av 33: Djur (Tiere) – 42 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Hund → Hund\n• Katt → Katze\n• Fågel → Vogel\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:swedish-german:topic-05",
+      "title": "Familj — Familie",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 5 av 33: Familj (Familie) – 26 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Mamma → Mama\n• Pappa → Papa\n• Syster → Schwester\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:swedish-german:topic-06",
+      "title": "Mat — Essen",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 6 av 33: Mat (Essen) – 49 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Bröd → Brot\n• Mjölk → Milch\n• Ägg → Ei\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:swedish-german:topic-07",
+      "title": "Kroppen — Körper",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 7 av 33: Kroppen (Körper) – 37 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Huvud → Kopf\n• Hår → Haare\n• Öga → Auge\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:swedish-german:topic-08",
+      "title": "Kläder — Kleidung",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 8 av 33: Kläder (Kleidung) – 29 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Tröja → Pullover\n• T-shirt → T-Shirt\n• Skjorta → Hemd\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:swedish-german:topic-09",
+      "title": "Hemma — Zu Hause",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 9 av 33: Hemma (Zu Hause) – 38 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Hus → Haus\n• Lägenhet → Wohnung\n• Rum → Zimmer\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:swedish-german:topic-10",
+      "title": "Skolan — Schule",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 10 av 33: Skolan (Schule) – 41 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Skola → Schule\n• Klassrum → Klassenzimmer\n• Lärare → Lehrer\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:swedish-german:topic-11",
+      "title": "Väder — Wetter",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 11 av 33: Väder (Wetter) – 25 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Väder → Wetter\n• Sol → Sonne\n• Regn → Regen\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:swedish-german:topic-12",
+      "title": "Årstider — Jahreszeiten",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 12 av 33: Årstider (Jahreszeiten) – 18 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Vår → Frühling\n• Sommar → Sommer\n• Höst → Herbst\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:swedish-german:topic-13",
+      "title": "Dagar och tid — Tage und Zeit",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 13 av 33: Dagar och tid (Tage und Zeit) – 29 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Måndag → Montag\n• Tisdag → Dienstag\n• Onsdag → Mittwoch\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:swedish-german:topic-14",
+      "title": "Leksaker och lek — Spielzeug und Spiele",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 14 av 33: Leksaker och lek (Spielzeug und Spiele) – 34 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Leksak → Spielzeug\n• Boll → Ball\n• Docka → Puppe\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:swedish-german:topic-15",
+      "title": "Sport och aktiviteter — Sport und Aktivitäten",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 15 av 33: Sport och aktiviteter (Sport und Aktivitäten) – 25 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Fotboll → Fußball\n• Simning → Schwimmen\n• Cykling → Radfahren\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:swedish-german:topic-16",
+      "title": "Jag vill ha och jag behöver — Ich will und ich brauche",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 16 av 33: Jag vill ha och jag behöver (Ich will und ich brauche) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Jag vill gå ut. → Ich will nach draußen gehen.\n• Jag vill ha en boll. → Ich will einen Ball.\n• Jag vill äta. → Ich will essen.\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:swedish-german:topic-17",
+      "title": "Var är? — Wo ist es?",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 17 av 33: Var är? (Wo ist es?) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Var är nallen? → Wo ist der Teddybär?\n• Var är min mobil? → Wo ist mein Handy?\n• Var är min väska? → Wo ist meine Tasche?\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:swedish-german:topic-18",
+      "title": "Känslor — Gefühle",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 18 av 33: Känslor (Gefühle) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Glad → fröhlich\n• Ledsen → traurig\n• Arg → wütend\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:swedish-german:topic-19",
+      "title": "Färdmedel — Verkehrsmittel",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 19 av 33: Färdmedel (Verkehrsmittel) – 25 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Bil → Auto\n• Buss → Bus\n• Tåg → Zug\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:swedish-german:topic-20",
+      "title": "Naturen — Natur",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 20 av 33: Naturen (Natur) – 27 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Skog → Wald\n• Hav → Meer\n• Sjö → See\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:swedish-german:topic-21",
+      "title": "Högtider och firande — Feiertage und Feste",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 21 av 33: Högtider och firande (Feiertage und Feste) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Födelsedag → Geburtstag\n• Grattis på födelsedagen! → Alles Gute zum Geburtstag!\n• Jul → Weihnachten\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:swedish-german:topic-22",
+      "title": "Vardagsrutiner — Tagesablauf",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 22 av 33: Vardagsrutiner (Tagesablauf) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Vakna → aufwachen\n• Stiga upp → aufstehen\n• Borsta tänderna → sich die Zähne putzen\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:swedish-german:topic-23",
+      "title": "Fråga och be om hjälp — Fragen und Bitten",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 23 av 33: Fråga och be om hjälp (Fragen und Bitten) – 26 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Kan du hjälpa mig? → Kannst du mir helfen?\n• Hjälp! → Hilfe!\n• Snälla! → Bitte!\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:swedish-german:topic-24",
+      "title": "Motsatser — Gegensätze",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 24 av 33: Motsatser (Gegensätze) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Stor → groß\n• Liten → klein\n• Lång → lang\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:swedish-german:topic-25",
+      "title": "Handlingar och verb — Handlungen und Verben",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 25 av 33: Handlingar och verb (Handlungen und Verben) – 41 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Gå → gehen\n• Springa → laufen\n• Hoppa → springen\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:swedish-german:topic-26",
+      "title": "Platser i staden — Orte in der Stadt",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 26 av 33: Platser i staden (Orte in der Stadt) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Park → der Park\n• Lekplats → der Spielplatz\n• Affär → der Laden\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:swedish-german:topic-27",
+      "title": "Teknik — Technik",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 27 av 33: Teknik (Technik) – 22 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Telefon → das Telefon\n• Mobiltelefon → das Handy\n• Dator → der Computer\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:swedish-german:topic-28",
+      "title": "Musik och konst — Musik und Kunst",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 28 av 33: Musik och konst (Musik und Kunst) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Musik → die Musik\n• Sång → das Lied\n• Dans → das Tanzen\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:swedish-german:topic-29",
+      "title": "Artiga fraser — Höfliche Ausdrücke",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 29 av 33: Artiga fraser (Höfliche Ausdrücke) – 17 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Snälla. → Bitte.\n• Tack! → Danke!\n• Tack så mycket! → Vielen Dank!\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:swedish-german:topic-30",
+      "title": "Repetition — Wiederholung",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 30 av 33: Repetition (Wiederholung) – 11 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Bra gjort! → Gut gemacht!\n• Du lär dig ett nytt språk! → Du lernst eine neue Sprache!\n• Nu övar vi! → Lass uns üben!\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:swedish-german:topic-31",
+      "title": "Nu är vintern här! — Der Winter ist da!",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 31 av 33: Nu är vintern här! (Der Winter ist da!) – 24 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Nu är vintern här! → Der Winter ist da!\n• Det är kallt ute. → Draußen ist es kalt.\n• Det snöar. → Es schneit.\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:swedish-german:topic-32",
+      "title": "På julmarknaden — Auf dem Weihnachtsmarkt",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 32 av 33: På julmarknaden (Auf dem Weihnachtsmarkt) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• En julmarknad → Ein Weihnachtsmarkt\n• Vi går till julmarknaden. → Wir gehen zum Weihnachtsmarkt.\n• Titta på ljusen! → Schau dir die Lichter an!\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:swedish-german:topic-33",
+      "title": "I skidbacken — Auf der Skipiste",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 33 av 33: I skidbacken (Auf der Skipiste) – 35 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på tyska i pausen innan svaret kommer. Varje tysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• I skidbacken → Auf der Skipiste\n• Mina skidor behöver vallas. → Meine Skier müssen gewachst werden.\n• Kan du slipa kanterna också? → Können Sie auch die Kanten schleifen?\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:sv:de:chapter-01",
+      "title": "Den magiska radion: Det gamla bordet — Der alte Tisch",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 1 av 8 i berättelsen ”Den magiska radion” (Das magische Radio). Två syskon hittar en gammal träradio på en loppmarknad. Plötsligt surrar den – och en gyllene text visar att radion är till just dem.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på tyska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på tyska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:sv:de:chapter-02",
+      "title": "Den magiska radion: En röst ur radion — Eine Stimme aus dem Radio",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 2 av 8 i berättelsen ”Den magiska radion” (Das magische Radio). Hemma trycker de på den blå knappen. Ur radion kommer ett moln som doftar kanel – och en glad röst berättar om en mus med en viktig nyckel.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på tyska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på tyska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:sv:de:chapter-03",
+      "title": "Den magiska radion: En mus under trädet — Die Maus unter dem Baum",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 3 av 8 i berättelsen ”Den magiska radion” (Das magische Radio). Med ficklampa, ost och radion går syskonen till det gamla trädet. En liten mus vill byta – och mellan rötterna gömmer sig en liten dörr.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på tyska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på tyska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:sv:de:chapter-04",
+      "title": "Den magiska radion: Trappan ner — Die Treppe hinunter",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 4 av 8 i berättelsen ”Den magiska radion” (Das magische Radio). Silvernyckeln öppnar dörren. En stentrappa leder ner till ett bibliotek med flygande böcker och blå, lysande blommor.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på tyska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på tyska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:sv:de:chapter-05",
+      "title": "Den magiska radion: Den flygande boken — Das fliegende Buch",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 5 av 8 i berättelsen ”Den magiska radion” (Das magische Radio). En gyllene bok landar på en axel, och radion lär ut en trollformel som lagar allt som är trasigt.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på tyska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på tyska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:sv:de:chapter-06",
+      "title": "Den magiska radion: Den första trollformeln — Der erste Zauberspruch",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 6 av 8 i berättelsen ”Den magiska radion” (Das magische Radio). Dags att prova trollformeln på en trasig kompass. Fungerar den? Och vem väntar bakom den gröna dörren?\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på tyska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på tyska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:sv:de:chapter-07",
+      "title": "Den magiska radion: Den gyllene fågeln — Der goldene Vogel",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 7 av 8 i berättelsen ”Den magiska radion” (Das magische Radio). Bakom dörren finns en underjordisk trädgård med en gyllene fågel som inte kan sjunga – den tickar bara som en klocka. En sten saknas i vingen, och radion bär på en hemlighet.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på tyska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på tyska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:sv:de:chapter-08",
+      "title": "Den magiska radion: Den stora konserten — Das große Konzert",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 8 av 8 i berättelsen ”Den magiska radion” (Das magische Radio). Finalen! Kan syskonen laga den gyllene fågeln? Berättelsen slutar med sång, dansande fjärilar och löftet om ett nytt äventyr.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på tyska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på tyska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Övningar",
+    "2": "Den magiska radion"
+  },
+  "title": "Repeto.stream – Jag lär mig tyska",
+  "description": "Lär dig tyska genom att lyssna och prata – med svenska som stöd. Repeto.stream är en lyssningskurs för nybörjare i alla åldrar: barn, föräldrar, mor- och farföräldrar och alla som vill komma igång med tyska. Ingen förkunskap och ingen bok behövs.\n\nSå fungerar det: du hör ett ord eller en mening på svenska och får en paus att säga det på tyska. Sedan kommer svaret – två gånger, med pauser så att du hinner härma uttalet.\n\nDet här ingår:\n• Fraser: 33 korta ämnen, från hälsningar och siffror till mat, känslor och vardag.\n• Berättelsen ”Den magiska radion” (Das magische Radio): ett kapitel per avsnitt. Du hör kapitlet på tyska, övar orden och hör kapitlet igen.\n• Fler berättelser är på väg – vi lägger till nya löpande. Följ podden så missar du inget.\n\nSå använder du kursen:\n• Börja med det första avsnittet med fraser och lyssna i ordning.\n• Säg svaret högt i pausen – öva på att själv komma på orden.\n• Lyssna på avsnittet igen tills du hinner svara före rösten.\n• Bakgrundslyssning kan hjälpa dig att bli bekant med språkets ljud och melodi. Öva också aktivt genom att härma och svara i pauserna.\n\nGillar du upplägget? Repeto.stream finns även på andra språk – samma format, så du känner igen dig direkt. Sök på ”Repeto.stream” där du lyssnar på poddar.\n\nHör gärna av dig! Önskemål om nya språk, rättelser och idéer till nya berättelser är varmt välkomna: repeto.stream@gmail.com\n\nRösterna är AI-genererade (Microsoft Azure)."
+}

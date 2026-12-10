@@ -1338,8 +1338,8 @@
     "pl": "Babcia",
     "en": "Grandma",
     "ru": "Бабушка",
-    "de": "Oma",
-    "fr": "Mamie"
+    "de": "Oma väterlicherseits",
+    "fr": "Grand-mère paternelle"
   },
   {
     "id": "phrase_000124",
@@ -1349,8 +1349,8 @@
     "pl": "Dziadek",
     "en": "Grandpa",
     "ru": "Дедушка",
-    "de": "Opa",
-    "fr": "Papi"
+    "de": "Opa väterlicherseits",
+    "fr": "Grand-père paternel"
   },
   {
     "id": "phrase_000125",
@@ -1360,8 +1360,8 @@
     "pl": "Ciocia",
     "en": "Aunt",
     "ru": "Тётя",
-    "de": "Tante",
-    "fr": "Une tante"
+    "de": "Tante mütterlicherseits",
+    "fr": "Tante maternelle"
   },
   {
     "id": "phrase_000126",
@@ -1371,8 +1371,8 @@
     "pl": "Wujek",
     "en": "Uncle",
     "ru": "Дядя",
-    "de": "Onkel",
-    "fr": "Un oncle"
+    "de": "Onkel väterlicherseits",
+    "fr": "Oncle paternel"
   },
   {
     "id": "phrase_000127",
@@ -1470,8 +1470,8 @@
     "pl": "Babcia piecze ciasteczka.",
     "en": "Grandma bakes cookies.",
     "ru": "Бабушка печёт печенье.",
-    "de": "Oma backt Kekse.",
-    "fr": "Mamie fait des biscuits."
+    "de": "Oma väterlicherseits backt Kekse.",
+    "fr": "La grand-mère paternelle fait des biscuits."
   },
   {
     "id": "phrase_000136",
@@ -1481,8 +1481,8 @@
     "pl": "Dziadek opowiada bajki.",
     "en": "Grandpa tells stories.",
     "ru": "Дедушка рассказывает сказки.",
-    "de": "Opa erzählt Geschichten.",
-    "fr": "Papi raconte des contes."
+    "de": "Opa väterlicherseits erzählt Geschichten.",
+    "fr": "Le grand-père paternel raconte des contes."
   },
   {
     "id": "phrase_000137",
@@ -3429,7 +3429,7 @@
     "en": "It is warm.",
     "ru": "Тепло.",
     "de": "Es ist warm.",
-    "fr": "Il fait doux."
+    "fr": "Il fait chaud."
   },
   {
     "id": "phrase_000314",
@@ -3550,7 +3550,7 @@
     "en": "In summer it is warm.",
     "ru": "Летом тепло.",
     "de": "Im Sommer ist es warm.",
-    "fr": "En été, il fait doux."
+    "fr": "En été, il fait chaud."
   },
   {
     "id": "phrase_000325",
@@ -3868,8 +3868,8 @@
     "pl": "Jutro jedziemy do babci.",
     "en": "Tomorrow we are going to grandma's.",
     "ru": "Завтра мы едем к бабушке.",
-    "de": "Morgen fahren wir zu Oma.",
-    "fr": "Demain, nous allons chez mamie."
+    "de": "Morgen fahren wir zu unserer Oma väterlicherseits.",
+    "fr": "Demain, nous allons chez notre grand-mère paternelle."
   },
   {
     "id": "phrase_000354",
@@ -6201,7 +6201,7 @@
     "en": "Warm",
     "ru": "Тёплый",
     "de": "warm",
-    "fr": "Tiède"
+    "fr": "Chaud"
   },
   {
     "id": "phrase_000566",
@@ -7663,8 +7663,8 @@
     "pl": "Odwiedzamy babcię.",
     "en": "We are visiting grandma.",
     "ru": "Мы навещаем бабушку.",
-    "de": "Wir sind bei Oma zu Besuch.",
-    "fr": "Nous rendons visite à mamie."
+    "de": "Wir besuchen Oma väterlicherseits.",
+    "fr": "Nous rendons visite à notre grand-mère paternelle."
   },
   {
     "id": "phrase_000699",
@@ -7883,8 +7883,8 @@
     "pl": "On odwiedza dziadka w każdą niedzielę.",
     "en": "He visits grandpa every Sunday.",
     "ru": "Он навещает дедушку каждое воскресенье.",
-    "de": "Er besucht jeden Sonntag Opa.",
-    "fr": "Il rend visite à papi tous les dimanches."
+    "de": "Er besucht jeden Sonntag seinen Opa väterlicherseits.",
+    "fr": "Il rend visite à son grand-père paternel tous les dimanches."
   },
   {
     "id": "phrase_000719",
@@ -8477,8 +8477,8 @@
     "pl": "Oni jeżdżą do babci w niedziele.",
     "en": "They go to grandma's on Sundays.",
     "ru": "Они ездят к бабушке по воскресеньям.",
-    "de": "Sie fahren sonntags zu Oma.",
-    "fr": "Ils vont chez mamie le dimanche."
+    "de": "Sie fahren sonntags zu ihrer Oma väterlicherseits.",
+    "fr": "Ils vont chez leur grand-mère paternelle le dimanche."
   },
   {
     "id": "phrase_000773",
@@ -8939,8 +8939,8 @@
     "pl": "Oni jadą pociągiem do babci.",
     "en": "They take the train to grandma's.",
     "ru": "Они едут на поезде к бабушке.",
-    "de": "Sie fahren mit dem Zug zu ihrer Oma.",
-    "fr": "Ils vont chez leur grand-mère en train."
+    "de": "Sie fahren mit dem Zug zu ihrer Oma väterlicherseits.",
+    "fr": "Ils vont chez leur grand-mère paternelle en train."
   },
   {
     "id": "phrase_000815",
@@ -9401,8 +9401,8 @@
     "pl": "Oni rozmawiają z babcią po polsku.",
     "en": "They speak Polish with grandma.",
     "ru": "Они говорят с бабушкой по-польски.",
-    "de": "Sie sprechen mit ihrer Oma Polnisch.",
-    "fr": "Ils parlent polonais avec leur grand-mère."
+    "de": "Sie sprechen Polnisch mit ihrer Oma väterlicherseits.",
+    "fr": "Ils parlent polonais avec leur grand-mère paternelle."
   },
   {
     "id": "phrase_000857",

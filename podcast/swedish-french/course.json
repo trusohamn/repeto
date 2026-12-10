@@ -1,0 +1,392 @@
+{
+  "language": "sv",
+  "source_language": "sv",
+  "target_language": "fr",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:swedish-french:topic-01",
+      "title": "Hälsningar — Salutations",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 1 av 33: Hälsningar (Salutations) – 36 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Hej! → Salut !\n• God morgon! → Bonjour !\n• God eftermiddag! → Bonjour !\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:swedish-french:topic-02",
+      "title": "Tal — Nombres",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 2 av 33: Tal (Nombres) – 35 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Ett → Un\n• Två → Deux\n• Tre → Trois\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:swedish-french:topic-03",
+      "title": "Färger — Couleurs",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 3 av 33: Färger (Couleurs) – 29 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Röd → Rouge\n• Blå → Bleu\n• Gul → Jaune\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:swedish-french:topic-04",
+      "title": "Djur — Animaux",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 4 av 33: Djur (Animaux) – 42 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Hund → Un chien\n• Katt → Un chat\n• Fågel → Un oiseau\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:swedish-french:topic-05",
+      "title": "Familj — Famille",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 5 av 33: Familj (Famille) – 26 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Mamma → Maman\n• Pappa → Papa\n• Syster → Une sœur\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:swedish-french:topic-06",
+      "title": "Mat — Alimentation",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 6 av 33: Mat (Alimentation) – 49 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Bröd → Du pain\n• Mjölk → Du lait\n• Ägg → Un œuf\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:swedish-french:topic-07",
+      "title": "Kroppen — Le corps",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 7 av 33: Kroppen (Le corps) – 37 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Huvud → La tête\n• Hår → Les cheveux\n• Öga → L'œil\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:swedish-french:topic-08",
+      "title": "Kläder — Les vêtements",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 8 av 33: Kläder (Les vêtements) – 29 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Tröja → Le pull\n• T-shirt → Le tee-shirt\n• Skjorta → La chemise\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:swedish-french:topic-09",
+      "title": "Hemma — À la maison",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 9 av 33: Hemma (À la maison) – 38 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Hus → La maison\n• Lägenhet → L'appartement\n• Rum → La pièce\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:swedish-french:topic-10",
+      "title": "Skolan — L'école",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 10 av 33: Skolan (L'école) – 41 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Skola → L'école\n• Klassrum → La salle de classe\n• Lärare → Le professeur\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:swedish-french:topic-11",
+      "title": "Väder — La météo",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 11 av 33: Väder (La météo) – 25 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Väder → La météo\n• Sol → Le soleil\n• Regn → La pluie\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:swedish-french:topic-12",
+      "title": "Årstider — Les saisons",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 12 av 33: Årstider (Les saisons) – 18 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Vår → Le printemps\n• Sommar → L'été\n• Höst → L'automne\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:swedish-french:topic-13",
+      "title": "Dagar och tid — Les jours et l'heure",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 13 av 33: Dagar och tid (Les jours et l'heure) – 29 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Måndag → Lundi\n• Tisdag → Mardi\n• Onsdag → Mercredi\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:swedish-french:topic-14",
+      "title": "Leksaker och lek — Les jouets et les jeux",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 14 av 33: Leksaker och lek (Les jouets et les jeux) – 34 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Leksak → Un jouet\n• Boll → Un ballon\n• Docka → Une poupée\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:swedish-french:topic-15",
+      "title": "Sport och aktiviteter — Les sports et les activités",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 15 av 33: Sport och aktiviteter (Les sports et les activités) – 25 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Fotboll → Le foot\n• Simning → La natation\n• Cykling → Le vélo\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:swedish-french:topic-16",
+      "title": "Jag vill ha och jag behöver — Je veux / J'ai besoin",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 16 av 33: Jag vill ha och jag behöver (Je veux / J'ai besoin) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Jag vill gå ut. → Je veux sortir.\n• Jag vill ha en boll. → Je veux un ballon.\n• Jag vill äta. → Je veux manger.\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:swedish-french:topic-17",
+      "title": "Var är? — Où est... ?",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 17 av 33: Var är? (Où est... ?) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Var är nallen? → Où est le nounours ?\n• Var är min mobil? → Où est mon téléphone ?\n• Var är min väska? → Où est mon sac ?\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:swedish-french:topic-18",
+      "title": "Känslor — Les sentiments et les émotions",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 18 av 33: Känslor (Les sentiments et les émotions) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Glad → Joyeux\n• Ledsen → Triste\n• Arg → En colère\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:swedish-french:topic-19",
+      "title": "Färdmedel — Transports",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 19 av 33: Färdmedel (Transports) – 25 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Bil → Voiture\n• Buss → Bus\n• Tåg → Train\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:swedish-french:topic-20",
+      "title": "Naturen — Nature",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 20 av 33: Naturen (Nature) – 27 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Skog → Forêt\n• Hav → Mer\n• Sjö → Lac\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:swedish-french:topic-21",
+      "title": "Högtider och firande — Fêtes et célébrations",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 21 av 33: Högtider och firande (Fêtes et célébrations) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Födelsedag → Anniversaire\n• Grattis på födelsedagen! → Joyeux anniversaire !\n• Jul → Noël\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:swedish-french:topic-22",
+      "title": "Vardagsrutiner — Routine quotidienne",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 22 av 33: Vardagsrutiner (Routine quotidienne) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Vakna → Se réveiller\n• Stiga upp → Se lever\n• Borsta tänderna → Se brosser les dents\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:swedish-french:topic-23",
+      "title": "Fråga och be om hjälp — Questions et demandes",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 23 av 33: Fråga och be om hjälp (Questions et demandes) – 26 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Kan du hjälpa mig? → Tu peux m'aider ?\n• Hjälp! → Au secours !\n• Snälla! → S'il te plaît !\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:swedish-french:topic-24",
+      "title": "Motsatser — Contraires",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 24 av 33: Motsatser (Contraires) – 28 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Stor → Grand\n• Liten → Petit\n• Lång → Long\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:swedish-french:topic-25",
+      "title": "Handlingar och verb — Actions et verbes",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 25 av 33: Handlingar och verb (Actions et verbes) – 41 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Gå → Marcher\n• Springa → Courir\n• Hoppa → Sauter\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:swedish-french:topic-26",
+      "title": "Platser i staden — Lieux en ville",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 26 av 33: Platser i staden (Lieux en ville) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Park → Parc\n• Lekplats → Aire de jeux\n• Affär → Magasin\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:swedish-french:topic-27",
+      "title": "Teknik — Technologie",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 27 av 33: Teknik (Technologie) – 22 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Telefon → Téléphone\n• Mobiltelefon → Téléphone portable\n• Dator → Ordinateur\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:swedish-french:topic-28",
+      "title": "Musik och konst — Musique et art",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 28 av 33: Musik och konst (Musique et art) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Musik → Musique\n• Sång → Chanson\n• Dans → Danse\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:swedish-french:topic-29",
+      "title": "Artiga fraser — Formules de politesse",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 29 av 33: Artiga fraser (Formules de politesse) – 17 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Snälla. → S’il te plaît.\n• Tack! → Merci !\n• Tack så mycket! → Merci beaucoup !\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:swedish-french:topic-30",
+      "title": "Repetition — Révision et récapitulatif",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 30 av 33: Repetition (Révision et récapitulatif) – 11 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Bra gjort! → Bien joué !\n• Du lär dig ett nytt språk! → Tu apprends une nouvelle langue !\n• Nu övar vi! → Entraînons-nous !\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:swedish-french:topic-31",
+      "title": "Nu är vintern här! — L’hiver est là !",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 31 av 33: Nu är vintern här! (L’hiver est là !) – 24 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Nu är vintern här! → L’hiver est arrivé !\n• Det är kallt ute. → Il fait froid dehors.\n• Det snöar. → Il neige.\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:swedish-french:topic-32",
+      "title": "På julmarknaden — Au marché de Noël",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 32 av 33: På julmarknaden (Au marché de Noël) – 23 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• En julmarknad → Un marché de Noël\n• Vi går till julmarknaden. → Nous allons au marché de Noël.\n• Titta på ljusen! → Regarde les lumières !\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:swedish-french:topic-33",
+      "title": "I skidbacken — Sur les pistes de ski",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Ämne 33 av 33: I skidbacken (Sur les pistes de ski) – 35 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på franska i pausen innan svaret kommer. Varje fransk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• I skidbacken → Sur les pistes de ski\n• Mina skidor behöver vallas. → Mes skis ont besoin d’être fartés.\n• Kan du slipa kanterna också? → Vous pouvez aussi affûter les carres ?\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:sv:fr:chapter-01",
+      "title": "Den magiska radion: Det gamla bordet — La vieille table",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 1 av 8 i berättelsen ”Den magiska radion” (La radio magique). Två syskon hittar en gammal träradio på en loppmarknad. Plötsligt surrar den – och en gyllene text visar att radion är till just dem.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på franska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på franska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:sv:fr:chapter-02",
+      "title": "Den magiska radion: En röst ur radion — Une voix dans la radio",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 2 av 8 i berättelsen ”Den magiska radion” (La radio magique). Hemma trycker de på den blå knappen. Ur radion kommer ett moln som doftar kanel – och en glad röst berättar om en mus med en viktig nyckel.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på franska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på franska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:sv:fr:chapter-03",
+      "title": "Den magiska radion: En mus under trädet — La souris sous l'arbre",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 3 av 8 i berättelsen ”Den magiska radion” (La radio magique). Med ficklampa, ost och radion går syskonen till det gamla trädet. En liten mus vill byta – och mellan rötterna gömmer sig en liten dörr.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på franska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på franska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:sv:fr:chapter-04",
+      "title": "Den magiska radion: Trappan ner — En descendant l'escalier",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 4 av 8 i berättelsen ”Den magiska radion” (La radio magique). Silvernyckeln öppnar dörren. En stentrappa leder ner till ett bibliotek med flygande böcker och blå, lysande blommor.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på franska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på franska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:sv:fr:chapter-05",
+      "title": "Den magiska radion: Den flygande boken — Le livre volant",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 5 av 8 i berättelsen ”Den magiska radion” (La radio magique). En gyllene bok landar på en axel, och radion lär ut en trollformel som lagar allt som är trasigt.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på franska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på franska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:sv:fr:chapter-06",
+      "title": "Den magiska radion: Den första trollformeln — Le premier sort",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 6 av 8 i berättelsen ”Den magiska radion” (La radio magique). Dags att prova trollformeln på en trasig kompass. Fungerar den? Och vem väntar bakom den gröna dörren?\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på franska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på franska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:sv:fr:chapter-07",
+      "title": "Den magiska radion: Den gyllene fågeln — L’oiseau doré",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 7 av 8 i berättelsen ”Den magiska radion” (La radio magique). Bakom dörren finns en underjordisk trädgård med en gyllene fågel som inte kan sjunga – den tickar bara som en klocka. En sten saknas i vingen, och radion bär på en hemlighet.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på franska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på franska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:sv:fr:chapter-08",
+      "title": "Den magiska radion: Den stora konserten — Le grand concert",
+      "pending_audio": true,
+      "published": "2026-12-10T13:15:01+00:00",
+      "description": "Kapitel 8 av 8 i berättelsen ”Den magiska radion” (La radio magique). Finalen! Kan syskonen laga den gyllene fågeln? Berättelsen slutar med sång, dansande fjärilar och löftet om ett nytt äventyr.\n\nSå går avsnittet till:\n1. Lyssna på hela kapitlet på franska – du behöver inte förstå allt.\n2. Öva orden och uttrycken ur kapitlet: svensk ledtråd, paus, svar på franska.\n3. Lyssna på kapitlet igen – nu förstår du mycket mer.\n\nEn ljudsignal hörs mellan delarna. Lyssna i ordning från kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Övningar",
+    "2": "Den magiska radion"
+  },
+  "title": "Repeto.stream – Jag lär mig franska",
+  "description": "Lär dig franska genom att lyssna och prata – med svenska som stöd. Repeto.stream är en lyssningskurs för nybörjare i alla åldrar: barn, föräldrar, mor- och farföräldrar och alla som vill komma igång med franska. Ingen förkunskap och ingen bok behövs.\n\nSå fungerar det: du hör ett ord eller en mening på svenska och får en paus att säga det på franska. Sedan kommer svaret – två gånger, med pauser så att du hinner härma uttalet.\n\nDet här ingår:\n• Fraser: 33 korta ämnen, från hälsningar och siffror till mat, känslor och vardag.\n• Berättelsen ”Den magiska radion” (La radio magique): ett kapitel per avsnitt. Du hör kapitlet på franska, övar orden och hör kapitlet igen.\n• Fler berättelser är på väg – vi lägger till nya löpande. Följ podden så missar du inget.\n\nSå använder du kursen:\n• Börja med det första avsnittet med fraser och lyssna i ordning.\n• Säg svaret högt i pausen – öva på att själv komma på orden.\n• Lyssna på avsnittet igen tills du hinner svara före rösten.\n• Bakgrundslyssning kan hjälpa dig att bli bekant med språkets ljud och melodi. Öva också aktivt genom att härma och svara i pauserna.\n\nGillar du upplägget? Repeto.stream finns även på andra språk – samma format, så du känner igen dig direkt. Sök på ”Repeto.stream” där du lyssnar på poddar.\n\nHör gärna av dig! Önskemål om nya språk, rättelser och idéer till nya berättelser är varmt välkomna: repeto.stream@gmail.com\n\nRösterna är AI-genererade (Microsoft Azure)."
+}
