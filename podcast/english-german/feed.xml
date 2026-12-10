@@ -1051,7 +1051,9 @@ Transcript: https://repeto.stream/english-german/transcripts/season-1-episode-33
       <itunes:episode>33</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>490</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/english-german/audio/practice/33_on_the_slopes_en_de_double_2026-12-10_12-45-01.mp3" length="3564989" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

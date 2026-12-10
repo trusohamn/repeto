@@ -1051,7 +1051,9 @@ Transkript: https://repeto.stream/swedish-russian/transcripts/season-1-episode-3
       <itunes:episode>33</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>510</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/swedish-russian/audio/practice/33_on_the_slopes_se_ru_double_2026-12-10_12-48-13.mp3" length="3661816" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
