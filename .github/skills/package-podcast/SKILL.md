@@ -72,6 +72,16 @@ already has completed episodes.
    their metadata after explicit `publish-audio` approval. Draft packaging,
    pushing, and opening a PR do not grant that approval or permit merging.
 
+## Learnings
+
+- When a PR's audio is regenerated for a revised transcript, an obsolete
+  tracked staging manifest for that same PR can cause Git to report its
+  replacement as a rename. Older trusted workflows reject that rename even
+  though they allow separate manifest additions and deletions. Before retrying
+  such a failure, verify the obsolete manifest's PR and approved revision,
+  remove only that superseded manifest from the PR, and obtain explicit
+  `publish-audio` approval for the new head. Preserve unrelated manifests.
+
 ## Confirm scope for completed local recordings
 
 - Identify source/target languages, render directory, and podcast course slug.
