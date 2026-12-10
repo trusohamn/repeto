@@ -534,6 +534,15 @@
       "bytes": 1998415,
       "sha256": "d44433aa8f840015fda63cc45fb310cbaaa0074ff0c20126497b146877c9c719",
       "spotify_episode_id": "4VKPw4mUCZXliI8NSWMlHa"
+    },
+    {
+      "id": "repeto:russian-swedish:topic-33",
+      "title": "На горнолыжном склоне — I skidbacken",
+      "pending_audio": true,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Тема 33 из 33: На горнолыжном склоне (I skidbacken) — 34 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-шведски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Мои лыжи нужно смазать. → Mina skidor behöver vallas.\n• Можете ещё заточить канты? → Kan du slipa kanterna också?\n• Я бы хотел взять напрокат горнолыжные ботинки. → Jag skulle vilja hyra pjäxor.\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
+      "season": 1,
+      "episode": 33
     }
   ],
   "seasons": {

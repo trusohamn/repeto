@@ -534,6 +534,15 @@
       "bytes": 1938573,
       "sha256": "3828d232514efaa79ae114e4a4d07f8701832610a17746a32c052120e02ba36e",
       "spotify_episode_id": "24T9Jqz66krRLGVRDWPM3E"
+    },
+    {
+      "id": "repeto:english-polish:topic-33",
+      "title": "On the Slopes — Na stoku",
+      "pending_audio": true,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Topic 33 of 33: On the Slopes (Na stoku) – 34 phrases.\n\nYou hear a word or sentence in English. Say it in Polish during the pause, before you hear the answer. Each Polish phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• My skis need waxing. → Moje narty trzeba nasmarować.\n• Can you sharpen the edges too? → Czy można też naostrzyć krawędzie?\n• I'd like to rent ski boots. → Chciałbym wypożyczyć buty narciarskie.\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 33
     }
   ],
   "seasons": {

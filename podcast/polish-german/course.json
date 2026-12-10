@@ -536,6 +536,15 @@
       "bytes": 2027083,
       "sha256": "d4f1c6accba53d1cc622dc1ad540049dcf90a632f101842c6d0ce02e1d385c70",
       "spotify_episode_id": "2ZdyMXzjgOcO23LqRT8kSO"
+    },
+    {
+      "id": "repeto:polish-german:topic-33",
+      "title": "Na stoku — Auf der Skipiste",
+      "pending_audio": true,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Temat 33 z 33: Na stoku (Auf der Skipiste) – 34 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po niemiecku w przerwie, zanim usłyszysz odpowiedź. Każdy niemiecki zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Moje narty trzeba nasmarować. → Meine Skier müssen gewachst werden.\n• Czy można też naostrzyć krawędzie? → Können Sie auch die Kanten schleifen?\n• Chciałbym wypożyczyć buty narciarskie. → Ich würde gern Skischuhe ausleihen.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "season": 1,
+      "episode": 33
     }
   ],
   "seasons": {

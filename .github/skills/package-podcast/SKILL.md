@@ -1,6 +1,6 @@
 ---
 name: package-podcast
-description: Prepare a Repeto course catalog, artwork and draft RSS locally before audio generation, or package existing recordings. Use when preparing a course for the approved audio pipeline or podcast publication.
+description: Prepare new courses or new episodes in existing shows as draft catalogs and RSS before the approved audio pipeline, or package existing recordings.
 ---
 
 # Package a Repeto podcast
@@ -39,6 +39,38 @@ files. After verifying a generated fingerprinted cover, remove a redundant
 untracked or newly introduced logical cover copy only when it is safe to do
 so; preserve pre-existing user artwork. Open a non-draft PR and check its
 target report before any explicitly authorized generation.
+
+## Add a pending practice episode to existing shows
+
+For a new shared practice topic, identify the requested existing course
+directions and inspect their catalogs and feeds. `package_draft.py --install`
+is for a new, entirely pending course: do not use it to replace a show that
+already has completed episodes.
+
+1. Review the shared text and titles in all affected languages, then load
+   them with `transcription.load_topics` and
+   `package_practice.load_topic_titles`. Derive the new topic number from
+   its position, check every direction has its translations, and confirm the
+   existing practice IDs and ordering remain intact.
+2. Append one entry per affected catalog with ID
+   `repeto:<course-slug>:topic-NN`, season 1, the topic number as episode,
+   bilingual source-first title, publication timestamp, and the localized
+   description from `descriptions.practice_description`. Use `se` for
+   Swedish in practice text and `sv` in catalog language fields. Mark it
+   `pending_audio: true`; omit `file`, `duration_ms`, `bytes` and `sha256`.
+   Preserve all existing episode metadata, artwork, and show settings.
+3. Generate each draft RSS with `podcast.build_feed(course, base_url,
+   draft=True)`. Because the builder fingerprints images, stage copies of
+   the catalog and its show and episode artwork in a temporary directory
+   named for the course before building; do not mutate existing artwork.
+   Compare the resulting feed and catalog with the originals: each should
+   have exactly the intended new item, with no pending enclosure or duration,
+   and existing entries unchanged. Install only the validated catalog and feed.
+4. Run the relevant transcript, target-inference and podcast tests. Push or
+   open a PR only when requested, and inspect its audio target report before
+   any generation. The pipeline packages completed recordings and updates
+   their metadata after explicit `publish-audio` approval. Draft packaging,
+   pushing, and opening a PR do not grant that approval or permit merging.
 
 ## Confirm scope for completed local recordings
 

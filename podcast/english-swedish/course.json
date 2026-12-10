@@ -538,6 +538,15 @@
       "bytes": 1894465,
       "sha256": "a9b431d6f242320527f7525afd5ec394f2c1bce6bae89e4610d7d04d1e13e2aa",
       "spotify_episode_id": "7mSNncbYtzkHOKIKVw0XWY"
+    },
+    {
+      "id": "repeto:english-swedish:topic-33",
+      "title": "On the Slopes — I skidbacken",
+      "pending_audio": true,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Topic 33 of 33: On the Slopes (I skidbacken) – 34 phrases.\n\nYou hear a word or sentence in English. Say it in Swedish during the pause, before you hear the answer. Each Swedish phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• My skis need waxing. → Mina skidor behöver vallas.\n• Can you sharpen the edges too? → Kan du slipa kanterna också?\n• I'd like to rent ski boots. → Jag skulle vilja hyra pjäxor.\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 33
     }
   ],
   "seasons": {

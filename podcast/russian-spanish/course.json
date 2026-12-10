@@ -538,6 +538,15 @@
       "bytes": 2085561,
       "sha256": "e49c2b80d71275ad3ec95db3d54999817afe4a075151815b371f87fabcf45b9a",
       "spotify_episode_id": "417FgOYivDQI4GBxV9s5bI"
+    },
+    {
+      "id": "repeto:russian-spanish:topic-33",
+      "title": "На горнолыжном склоне — En las pistas de esquí",
+      "pending_audio": true,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Тема 33 из 33: На горнолыжном склоне (En las pistas de esquí) — 34 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-испански во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Мои лыжи нужно смазать. → Hay que encerar mis esquís.\n• Можете ещё заточить канты? → ¿Me puede afilar los cantos también?\n• Я бы хотел взять напрокат горнолыжные ботинки. → Me gustaría alquilar unas botas de esquí.\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
+      "season": 1,
+      "episode": 33
     }
   ],
   "seasons": {

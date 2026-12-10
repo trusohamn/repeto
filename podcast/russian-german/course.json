@@ -536,6 +536,15 @@
       "bytes": 2119561,
       "sha256": "1ac147d2f83970b5170e8906029a56069cf919d1f6e32c8289acde879ecb462b",
       "spotify_episode_id": "4Uw5Xjp8V9tnbT5f6uDIV9"
+    },
+    {
+      "id": "repeto:russian-german:topic-33",
+      "title": "На горнолыжном склоне — Auf der Skipiste",
+      "pending_audio": true,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Тема 33 из 33: На горнолыжном склоне (Auf der Skipiste) — 34 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-немецки во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Мои лыжи нужно смазать. → Meine Skier müssen gewachst werden.\n• Можете ещё заточить канты? → Können Sie auch die Kanten schleifen?\n• Я бы хотел взять напрокат горнолыжные ботинки. → Ich würde gern Skischuhe ausleihen.\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
+      "season": 1,
+      "episode": 33
     }
   ],
   "seasons": {

@@ -536,6 +536,15 @@
       "bytes": 1931701,
       "sha256": "261d3689752d1cb9662d79665693e6d39572940b1a954015022af2bae291db96",
       "spotify_episode_id": "2zmvnxCpO3DZzHv6c3wgtx"
+    },
+    {
+      "id": "repeto:swedish-polish:topic-33",
+      "title": "I skidbacken — Na stoku",
+      "pending_audio": true,
+      "published": "2026-12-10T11:25:20+00:00",
+      "description": "Ämne 33 av 33: I skidbacken (Na stoku) – 34 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på polska i pausen innan svaret kommer. Varje polsk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Mina skidor behöver vallas. → Moje narty trzeba nasmarować.\n• Kan du slipa kanterna också? → Czy można też naostrzyć krawędzie?\n• Jag skulle vilja hyra pjäxor. → Chciałbym wypożyczyć buty narciarskie.\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "season": 1,
+      "episode": 33
     }
   ],
   "source_language": "sv",
