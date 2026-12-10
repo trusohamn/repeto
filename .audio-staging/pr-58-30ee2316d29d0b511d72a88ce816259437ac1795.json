@@ -1,0 +1,1036 @@
+{
+  "schema_version": 1,
+  "pull_request": 58,
+  "approved_sha": "30ee2316d29d0b511d72a88ce816259437ac1795",
+  "input_sha256": "8eaa78d7748dfea17b1b12ab23c2960c79cbfcc5843111b0d3b404f176f7bc40",
+  "targets": [
+    {
+      "kind": "practice",
+      "course": "polish-french",
+      "source": "pl",
+      "target": "fr",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-french",
+      "source": "se",
+      "target": "fr",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "swedish-german",
+      "source": "se",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "story",
+      "course": "polish-french",
+      "source": "pl",
+      "target": "fr",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "swedish-french",
+      "source": "sv",
+      "target": "fr",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "swedish-german",
+      "source": "sv",
+      "target": "de",
+      "story_id": "magical_radio"
+    }
+  ],
+  "items": [
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-01",
+      "file": "practice/01_greetings_pl_fr_double_2026-12-10_13-28-40.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/01_greetings_pl_fr_double_2026-12-10_13-28-40.mp3",
+      "size": 2155915,
+      "sha256": "6182b3531449facf897c87d6d0f91a0d4260859a3ec0189bdf843d421902a206"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-02",
+      "file": "practice/02_numbers_pl_fr_double_2026-12-10_13-29-48.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/02_numbers_pl_fr_double_2026-12-10_13-29-48.mp3",
+      "size": 1914004,
+      "sha256": "a96b315d5c1b85a2d0f0eebb72d690d532f30a407548fc5d49a3db4f99affd36"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-03",
+      "file": "practice/03_colors_pl_fr_double_2026-12-10_13-30-56.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/03_colors_pl_fr_double_2026-12-10_13-30-56.mp3",
+      "size": 1835575,
+      "sha256": "7d7c6a95f75d82960d9bc8e273af6716ef80e5b74a276b4233f1b9225130168b"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-04",
+      "file": "practice/04_animals_pl_fr_double_2026-12-10_13-31-53.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/04_animals_pl_fr_double_2026-12-10_13-31-53.mp3",
+      "size": 2452531,
+      "sha256": "58e1e4d225e90ffe3519ccdd439f0e77020c563f9e197eb7d8aa13d1e99d29f3"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-05",
+      "file": "practice/05_family_pl_fr_double_2026-12-10_13-33-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/05_family_pl_fr_double_2026-12-10_13-33-17.mp3",
+      "size": 1810339,
+      "sha256": "615685215f2518d06f0bc62d96ea62f41c1ecfcb116f52e89acd33b75d410540"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-06",
+      "file": "practice/06_food_pl_fr_double_2026-12-10_13-34-09.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/06_food_pl_fr_double_2026-12-10_13-34-09.mp3",
+      "size": 2990800,
+      "sha256": "95b6286fb83c6e11af74dab0364127f93004f23eb72c9f1bcf83f1f252672d4f"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-07",
+      "file": "practice/07_body_pl_fr_double_2026-12-10_13-35-46.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/07_body_pl_fr_double_2026-12-10_13-35-46.mp3",
+      "size": 2188523,
+      "sha256": "b5585cd86e91f9e7aea313931c52d5205e3d1449d80213730fba2a63a692596a"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-08",
+      "file": "practice/08_clothing_pl_fr_double_2026-12-10_13-36-59.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/08_clothing_pl_fr_double_2026-12-10_13-36-59.mp3",
+      "size": 1904640,
+      "sha256": "a2b582f57f6bdd5feb759ead201885851c7f5b8c4808e84033f8fdf9d62b8a88"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-09",
+      "file": "practice/09_home_pl_fr_double_2026-12-10_13-37-55.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/09_home_pl_fr_double_2026-12-10_13-37-55.mp3",
+      "size": 2401024,
+      "sha256": "8ab696f0d3ce4f8be51111dd310ea94285f7a0476c8bd669a059e4edbb874604"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-10",
+      "file": "practice/10_school_pl_fr_double_2026-12-10_13-39-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/10_school_pl_fr_double_2026-12-10_13-39-11.mp3",
+      "size": 2657122,
+      "sha256": "96343f4ec04ce38366669aa351ded035eda070f3d171834c2a881b38d19e3505"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-11",
+      "file": "practice/11_weather_pl_fr_double_2026-12-10_13-40-33.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/11_weather_pl_fr_double_2026-12-10_13-40-33.mp3",
+      "size": 1531207,
+      "sha256": "276df0d5a0c48ec552971652bf4e05c175093e6c61b747d0f1909046c42ffc95"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-12",
+      "file": "practice/12_seasons_pl_fr_double_2026-12-10_13-41-21.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/12_seasons_pl_fr_double_2026-12-10_13-41-21.mp3",
+      "size": 1297235,
+      "sha256": "86bfdb8da9fbcbf55aaae3e296daead1880d64730511ffab20dd7e65d848f864"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-13",
+      "file": "practice/13_days_and_time_pl_fr_double_2026-12-10_13-41-56.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/13_days_and_time_pl_fr_double_2026-12-10_13-41-56.mp3",
+      "size": 1894751,
+      "sha256": "6e88e9ac6060495b710f351c62eafc4723a1b7e205b0799ec6c56e6a6c018250"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-14",
+      "file": "practice/14_toys_and_play_pl_fr_double_2026-12-10_13-42-53.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/14_toys_and_play_pl_fr_double_2026-12-10_13-42-53.mp3",
+      "size": 2302103,
+      "sha256": "8fd7e4e30f3638ad24b0767b16b9ac6b1e8fc07c5fc0605d841d320a3ac46082"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-15",
+      "file": "practice/15_sports_and_activities_pl_fr_double_2026-12-10_13-44-00.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/15_sports_and_activities_pl_fr_double_2026-12-10_13-44-00.mp3",
+      "size": 1806872,
+      "sha256": "caac52004b48b90f93c629c602fce1c4449a2145fbad3df6eb159875b44d1850"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-16",
+      "file": "practice/16_i_want_i_need_pl_fr_double_2026-12-10_13-44-49.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/16_i_want_i_need_pl_fr_double_2026-12-10_13-44-49.mp3",
+      "size": 2103731,
+      "sha256": "d6224def4192474532c7b10835770f4d9e6537763bb2d57d04d482be64cf2b4a"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-17",
+      "file": "practice/17_where_is_pl_fr_double_2026-12-10_13-45-44.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/17_where_is_pl_fr_double_2026-12-10_13-45-44.mp3",
+      "size": 1907207,
+      "sha256": "518bfb4608cfc15c870d7609b9711b37920d1e7f4358395fe7e72938511fb133"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-18",
+      "file": "practice/18_feelings_and_emotions_pl_fr_double_2026-12-10_13-46-41.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/18_feelings_and_emotions_pl_fr_double_2026-12-10_13-46-41.mp3",
+      "size": 1911763,
+      "sha256": "fe8c28a344e08c702befdf0a86c571396730522eb02963499b8902409bedeef3"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-19",
+      "file": "practice/19_transport_pl_fr_double_2026-12-10_13-47-41.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/19_transport_pl_fr_double_2026-12-10_13-47-41.mp3",
+      "size": 1647151,
+      "sha256": "1f9283b082a1bbb1dfdc0a36cee10ad8928b3c65115a9c2d78ef944aefe5f5c6"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-20",
+      "file": "practice/20_nature_pl_fr_double_2026-12-10_13-48-29.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/20_nature_pl_fr_double_2026-12-10_13-48-29.mp3",
+      "size": 1613422,
+      "sha256": "c175090e29469d1e2cb7f3158cc398557e6da1c963787ab64680d189fd8dabfc"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-21",
+      "file": "practice/21_holidays_and_celebrations_pl_fr_double_2026-12-10_13-49-22.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/21_holidays_and_celebrations_pl_fr_double_2026-12-10_13-49-22.mp3",
+      "size": 1637853,
+      "sha256": "b4ce8b65b5cdc3c50a96824747ed6b5fc45de5fbec4c3b8e63831a4bdd44b10c"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-22",
+      "file": "practice/22_daily_routine_pl_fr_double_2026-12-10_13-50-06.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/22_daily_routine_pl_fr_double_2026-12-10_13-50-06.mp3",
+      "size": 2026233,
+      "sha256": "f37ead45faa5f145849d82fc6c1c15654190f5a973f190f72fb851000372af00"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-23",
+      "file": "practice/23_asking_and_requests_pl_fr_double_2026-12-10_13-51-03.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/23_asking_and_requests_pl_fr_double_2026-12-10_13-51-03.mp3",
+      "size": 1648856,
+      "sha256": "ded9b408ee6f05d2ae48fd447aa2392200873fe0b40d30dde7e226fbb5867163"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-24",
+      "file": "practice/24_opposites_pl_fr_double_2026-12-10_13-51-49.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/24_opposites_pl_fr_double_2026-12-10_13-51-49.mp3",
+      "size": 1642523,
+      "sha256": "2c8a5b2bb07ce555025bf1611a2b504176521e9c2ec4b24973fe0f1c5c3b51b3"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-25",
+      "file": "practice/25_actions_and_verbs_pl_fr_double_2026-12-10_13-52-41.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/25_actions_and_verbs_pl_fr_double_2026-12-10_13-52-41.mp3",
+      "size": 2538864,
+      "sha256": "974537e62a8ba7e6b133e8843700b31e98d8e1add5a17941542526cdea802cee"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-26",
+      "file": "practice/26_places_in_town_pl_fr_double_2026-12-10_13-53-58.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/26_places_in_town_pl_fr_double_2026-12-10_13-53-58.mp3",
+      "size": 1556766,
+      "sha256": "dccfa15f1983552258cb90c5f286bd852fec956ee595fa0573484914a67941e4"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-27",
+      "file": "practice/27_technology_pl_fr_double_2026-12-10_13-54-45.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/27_technology_pl_fr_double_2026-12-10_13-54-45.mp3",
+      "size": 1561131,
+      "sha256": "e179383b8015c102dd0f2d914c13a843d7a5bef60fef200ede7cb3649f312e05"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-28",
+      "file": "practice/28_music_and_art_pl_fr_double_2026-12-10_13-55-27.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/28_music_and_art_pl_fr_double_2026-12-10_13-55-27.mp3",
+      "size": 1515598,
+      "sha256": "cbfba45cbb3cfffd84c8d75007ae8b1f1e57af530ea833a4aada4cad63917084"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-29",
+      "file": "practice/29_polite_phrases_pl_fr_double_2026-12-10_13-56-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/29_polite_phrases_pl_fr_double_2026-12-10_13-56-11.mp3",
+      "size": 1069290,
+      "sha256": "50b011be18dce1907829b0dad2c7e9e56e6a3e88d92bfe77b4d315980dee7bc4"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-30",
+      "file": "practice/30_review_and_recap_pl_fr_double_2026-12-10_13-56-41.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/30_review_and_recap_pl_fr_double_2026-12-10_13-56-41.mp3",
+      "size": 839254,
+      "sha256": "b5bd1fbd126badd1f3412c8af202064b9820aadd3edab2f3baae368d17469ced"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-31",
+      "file": "practice/31_winter_is_here_pl_fr_double_2026-12-10_13-57-00.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/31_winter_is_here_pl_fr_double_2026-12-10_13-57-00.mp3",
+      "size": 2027784,
+      "sha256": "9d9e24ac31c3a42be4ed6be1178ee011e96dbb4b167fa2c691ad3b2398ca6a90"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-32",
+      "file": "practice/32_at_the_christmas_market_pl_fr_double_2026-12-10_13-57-23.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/32_at_the_christmas_market_pl_fr_double_2026-12-10_13-57-23.mp3",
+      "size": 1943038,
+      "sha256": "1910fd7fa7980e722947ab658d9effd9bd92c7214e593e6d305e39c9c5ecf3ed"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "repeto:polish-french:topic-33",
+      "file": "practice/33_on_the_slopes_pl_fr_double_2026-12-10_13-57-48.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/practice/33_on_the_slopes_pl_fr_double_2026-12-10_13-57-48.mp3",
+      "size": 3598499,
+      "sha256": "514101e3e2ffca49b147d8b067edbca0283ea1105a2e9f2add2a462e817064a7"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "magical_radio:pl:fr:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_pl_fr_2026-12-10_14-35-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/stories/magical_radio/01_chapter_01_pl_fr_2026-12-10_14-35-17.mp3",
+      "size": 1933035,
+      "sha256": "764d3a7eaf06491c1f988a41dfe831e541c369016d2721a8d2659f5a39aedbe9"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "magical_radio:pl:fr:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_pl_fr_2026-12-10_14-35-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/stories/magical_radio/02_chapter_02_pl_fr_2026-12-10_14-35-17.mp3",
+      "size": 1761981,
+      "sha256": "5df01fc85c891379b0fb9e2c1a7709da03b1865384d66e629e5deb23418eb36b"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "magical_radio:pl:fr:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_pl_fr_2026-12-10_14-35-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/stories/magical_radio/03_chapter_03_pl_fr_2026-12-10_14-35-17.mp3",
+      "size": 2385336,
+      "sha256": "903cd7008556cc631c8939c985733f76f8fb66702e1f263cb95df00c73c5134f"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "magical_radio:pl:fr:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_pl_fr_2026-12-10_14-35-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/stories/magical_radio/04_chapter_04_pl_fr_2026-12-10_14-35-17.mp3",
+      "size": 1737194,
+      "sha256": "a9629d8220bf16caf9b7a4a7a108af603518e3d158438512122e1c0743875416"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "magical_radio:pl:fr:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_pl_fr_2026-12-10_14-35-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/stories/magical_radio/05_chapter_05_pl_fr_2026-12-10_14-35-17.mp3",
+      "size": 1666133,
+      "sha256": "ffcf221a09f610c6f01c73ab1d6dfa73db840d1f5bacf41846384bfb72f32405"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "magical_radio:pl:fr:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_pl_fr_2026-12-10_14-35-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/stories/magical_radio/06_chapter_06_pl_fr_2026-12-10_14-35-17.mp3",
+      "size": 1367881,
+      "sha256": "e5566a297b51bd603ec10c8c492d1296621ec0c31e1b50ed0bf2608f8a68782f"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "magical_radio:pl:fr:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_pl_fr_2026-12-10_14-35-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/stories/magical_radio/07_chapter_07_pl_fr_2026-12-10_14-35-17.mp3",
+      "size": 2338529,
+      "sha256": "c3c76f997cfa7c34f2b9aa6b657297c3df2fcae4e93219571d45e030b5d33006"
+    },
+    {
+      "course": "polish-french",
+      "episode_id": "magical_radio:pl:fr:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_pl_fr_2026-12-10_14-35-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/polish-french/audio/stories/magical_radio/08_chapter_08_pl_fr_2026-12-10_14-35-17.mp3",
+      "size": 1476212,
+      "sha256": "6f14984c5a9295f9106a4b2c65ba0b5d2cee3ad10df51355e89c01294eeb404e"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-01",
+      "file": "practice/01_greetings_se_fr_double_2026-12-10_13-58-21.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/01_greetings_se_fr_double_2026-12-10_13-58-21.mp3",
+      "size": 2121256,
+      "sha256": "bf26679444492af947005b5ae310ce7ab921facff8ccf80281a09e163fc28c2b"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-02",
+      "file": "practice/02_numbers_se_fr_double_2026-12-10_13-59-23.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/02_numbers_se_fr_double_2026-12-10_13-59-23.mp3",
+      "size": 1863067,
+      "sha256": "9f9208aaf5150d251ce873db78b0c930d7435e6cd3f6538e75aead7982b1e6ae"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-03",
+      "file": "practice/03_colors_se_fr_double_2026-12-10_14-00-23.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/03_colors_se_fr_double_2026-12-10_14-00-23.mp3",
+      "size": 1773184,
+      "sha256": "0cac3899f58a36d772bd90b56d63fc90861097e0c88c1c8a615671cec4b6f10e"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-04",
+      "file": "practice/04_animals_se_fr_double_2026-12-10_14-01-13.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/04_animals_se_fr_double_2026-12-10_14-01-13.mp3",
+      "size": 2487734,
+      "sha256": "4edb91769107ec260c234dcbe315771816450ea26cf15972be65b49b477d53f3"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-05",
+      "file": "practice/05_family_se_fr_double_2026-12-10_14-02-25.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/05_family_se_fr_double_2026-12-10_14-02-25.mp3",
+      "size": 1783674,
+      "sha256": "3282971c087776bb9d3bf8ac7959722c2e45a277b815900a2b7d506271a70af8"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-06",
+      "file": "practice/06_food_se_fr_double_2026-12-10_14-03-10.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/06_food_se_fr_double_2026-12-10_14-03-10.mp3",
+      "size": 2988252,
+      "sha256": "208b9f1aaae19815a5c06b146a861482a825c66b6f792ec5d414641e40173d7e"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-07",
+      "file": "practice/07_body_se_fr_double_2026-12-10_14-04-33.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/07_body_se_fr_double_2026-12-10_14-04-33.mp3",
+      "size": 2174806,
+      "sha256": "be36c607251ea6930e9e72e8d02170b4852ee21442aa9f7218f86a9a3250b36c"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-08",
+      "file": "practice/08_clothing_se_fr_double_2026-12-10_14-05-35.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/08_clothing_se_fr_double_2026-12-10_14-05-35.mp3",
+      "size": 1866186,
+      "sha256": "ecbc5eee578ee9c223a982306eb7591e299ee5f1240012da2b0efb3dac820fa3"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-09",
+      "file": "practice/09_home_se_fr_double_2026-12-10_14-06-26.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/09_home_se_fr_double_2026-12-10_14-06-26.mp3",
+      "size": 2402268,
+      "sha256": "b92dd4a3c9e623c8a26e4dd155a1d418c3ef8e8acbb7e19d9a3f0b589aa34587"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-10",
+      "file": "practice/10_school_se_fr_double_2026-12-10_14-07-34.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/10_school_se_fr_double_2026-12-10_14-07-34.mp3",
+      "size": 2610610,
+      "sha256": "5a606d95114540af8d7706ebd09dc296d5e47eb50ed5ebe9b7080f711b43dd82"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-11",
+      "file": "practice/11_weather_se_fr_double_2026-12-10_14-08-50.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/11_weather_se_fr_double_2026-12-10_14-08-50.mp3",
+      "size": 1507676,
+      "sha256": "b15dc0fed94e328f450f77c21102890a8fba48988699986e179ccd1962e46ae6"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-12",
+      "file": "practice/12_seasons_se_fr_double_2026-12-10_14-09-34.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/12_seasons_se_fr_double_2026-12-10_14-09-34.mp3",
+      "size": 1284695,
+      "sha256": "9baf0be94599d5e058d5cc90e7c4177c76c755f8bf07ec08f445b0099e7c858d"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-13",
+      "file": "practice/13_days_and_time_se_fr_double_2026-12-10_14-10-06.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/13_days_and_time_se_fr_double_2026-12-10_14-10-06.mp3",
+      "size": 1859461,
+      "sha256": "1d0c91b7e454551ce5506e0fcdf32c8977ed4c637efe52342a2bf61a64b709cd"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-14",
+      "file": "practice/14_toys_and_play_se_fr_double_2026-12-10_14-10-56.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/14_toys_and_play_se_fr_double_2026-12-10_14-10-56.mp3",
+      "size": 2246784,
+      "sha256": "4e7bd8863f81f8116f286ade66ff10a66d5da40c7d8fcaeaf8166704e1e9ada3"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-15",
+      "file": "practice/15_sports_and_activities_se_fr_double_2026-12-10_14-11-55.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/15_sports_and_activities_se_fr_double_2026-12-10_14-11-55.mp3",
+      "size": 1766051,
+      "sha256": "5cc14a18c7b7fd606d8c97d764fdb923788ce3d4baa38f9fcd4d16e9d2c0cdde"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-16",
+      "file": "practice/16_i_want_i_need_se_fr_double_2026-12-10_14-12-41.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/16_i_want_i_need_se_fr_double_2026-12-10_14-12-41.mp3",
+      "size": 2048417,
+      "sha256": "16e5c5a68727ca34c73d42ede172a84ebcab74e4b56a517fed9b97880cc41e34"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-17",
+      "file": "practice/17_where_is_se_fr_double_2026-12-10_14-13-30.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/17_where_is_se_fr_double_2026-12-10_14-13-30.mp3",
+      "size": 1862576,
+      "sha256": "7e572b89b47080779ab1de11d542a9a4fb5ad7402d751c7bd866f84f75801abf"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-18",
+      "file": "practice/18_feelings_and_emotions_se_fr_double_2026-12-10_14-14-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/18_feelings_and_emotions_se_fr_double_2026-12-10_14-14-17.mp3",
+      "size": 1853028,
+      "sha256": "3549d4ddd76b59526dcd89b5e694f53352fba01d85c40f08abeb0fb22af85684"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-19",
+      "file": "practice/19_transport_se_fr_double_2026-12-10_14-15-06.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/19_transport_se_fr_double_2026-12-10_14-15-06.mp3",
+      "size": 1611891,
+      "sha256": "5102826a459e2d7bfc7d784305f1bc948093b51d1ffde38a77d39aa4eb81faf2"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-20",
+      "file": "practice/20_nature_se_fr_double_2026-12-10_14-15-49.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/20_nature_se_fr_double_2026-12-10_14-15-49.mp3",
+      "size": 1588565,
+      "sha256": "2586f3f7c3a49ecec5a4457a3acf043ec69a85d2360d0eb63309bb5644e578e8"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-21",
+      "file": "practice/21_holidays_and_celebrations_se_fr_double_2026-12-10_14-16-35.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/21_holidays_and_celebrations_se_fr_double_2026-12-10_14-16-35.mp3",
+      "size": 1563139,
+      "sha256": "40fc4b1af8bde5087bdee13c58337631c243581c8a9fd7772487a9acee253eb6"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-22",
+      "file": "practice/22_daily_routine_se_fr_double_2026-12-10_14-17-13.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/22_daily_routine_se_fr_double_2026-12-10_14-17-13.mp3",
+      "size": 2011802,
+      "sha256": "08b8598d82835640f6c2486b4d32a93979232f3b9740b177f199413afdf2100c"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-23",
+      "file": "practice/23_asking_and_requests_se_fr_double_2026-12-10_14-18-01.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/23_asking_and_requests_se_fr_double_2026-12-10_14-18-01.mp3",
+      "size": 1609072,
+      "sha256": "4076c8b9f7a256a38bfbf5914d94b95946b17a42685c88e3b3ac499342502b14"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-24",
+      "file": "practice/24_opposites_se_fr_double_2026-12-10_14-18-44.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/24_opposites_se_fr_double_2026-12-10_14-18-44.mp3",
+      "size": 1626774,
+      "sha256": "ef25b97c51ed534715ab847c59a06bfc8e26ad11c22c95b66959e3ef0534e9db"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-25",
+      "file": "practice/25_actions_and_verbs_se_fr_double_2026-12-10_14-19-29.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/25_actions_and_verbs_se_fr_double_2026-12-10_14-19-29.mp3",
+      "size": 2487081,
+      "sha256": "4691cb0692e818dd1a7458631146f4a529137d35a0db4299eb4783ac805ddee2"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-26",
+      "file": "practice/26_places_in_town_se_fr_double_2026-12-10_14-20-43.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/26_places_in_town_se_fr_double_2026-12-10_14-20-43.mp3",
+      "size": 1512183,
+      "sha256": "894e8b9db3d988761672bfba7e8310840d53893d8cf5898b73d5881c3b17a15b"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-27",
+      "file": "practice/27_technology_se_fr_double_2026-12-10_14-21-24.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/27_technology_se_fr_double_2026-12-10_14-21-24.mp3",
+      "size": 1521062,
+      "sha256": "fa378d2f1a12ea7ff818000b4d404f3a4b59c20d3df11d61ff665d7de0adc6ee"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-28",
+      "file": "practice/28_music_and_art_se_fr_double_2026-12-10_14-22-01.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/28_music_and_art_se_fr_double_2026-12-10_14-22-01.mp3",
+      "size": 1499673,
+      "sha256": "88478b68bb5787bb6dd2e8f46a459b822ab7c9c3abcdb67b7b90b85551843fd6"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-29",
+      "file": "practice/29_polite_phrases_se_fr_double_2026-12-10_14-22-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/29_polite_phrases_se_fr_double_2026-12-10_14-22-39.mp3",
+      "size": 1060939,
+      "sha256": "926864d935c12f5856007f1657bbf6a5fd3f3adb0f6465ad80d5ff7609b4b7b2"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-30",
+      "file": "practice/30_review_and_recap_se_fr_double_2026-12-10_14-23-05.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/30_review_and_recap_se_fr_double_2026-12-10_14-23-05.mp3",
+      "size": 822013,
+      "sha256": "808f698b99a1d91640ec9e7bc26cd2cfe09a608882def45d2cd72e24dabd5fc8"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-31",
+      "file": "practice/31_winter_is_here_se_fr_double_2026-12-10_14-23-23.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/31_winter_is_here_se_fr_double_2026-12-10_14-23-23.mp3",
+      "size": 2012448,
+      "sha256": "6b1c63e045de38b9f0c4bbaa9f6abd078610a346ac801c744416e56f7fde1e81"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-32",
+      "file": "practice/32_at_the_christmas_market_se_fr_double_2026-12-10_14-23-40.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/32_at_the_christmas_market_se_fr_double_2026-12-10_14-23-40.mp3",
+      "size": 1924004,
+      "sha256": "55dcc65ea1d8f3eb5cd98eb58b8843b6a1556722e786a8365e002f4a1c715a29"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "repeto:swedish-french:topic-33",
+      "file": "practice/33_on_the_slopes_se_fr_double_2026-12-10_14-23-56.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/practice/33_on_the_slopes_se_fr_double_2026-12-10_14-23-56.mp3",
+      "size": 3417886,
+      "sha256": "57bc86feb8ff7b6977b34cd442471520eaa9374b565b4f770a59c2ff6963be53"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "magical_radio:sv:fr:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_sv_fr_2026-12-10_14-38-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/stories/magical_radio/01_chapter_01_sv_fr_2026-12-10_14-38-11.mp3",
+      "size": 1958149,
+      "sha256": "fcb2a4b3e75d07e75ecdc92dc25806c06330a83b768bcd85984b27953be49d23"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "magical_radio:sv:fr:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_sv_fr_2026-12-10_14-38-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/stories/magical_radio/02_chapter_02_sv_fr_2026-12-10_14-38-11.mp3",
+      "size": 1763554,
+      "sha256": "b2c1946b628147262193d0641aa23f580339dca7a84716d8e5ee8bc8000e8541"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "magical_radio:sv:fr:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_sv_fr_2026-12-10_14-38-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/stories/magical_radio/03_chapter_03_sv_fr_2026-12-10_14-38-11.mp3",
+      "size": 2414841,
+      "sha256": "4594fc0f54c6a4a976aa4316d07918e52d4d4a2a899afed00759173cdcc77923"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "magical_radio:sv:fr:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_sv_fr_2026-12-10_14-38-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/stories/magical_radio/04_chapter_04_sv_fr_2026-12-10_14-38-11.mp3",
+      "size": 1729335,
+      "sha256": "e20567449d86cc45032ebb5269b16fafa064d95903084fca54b8c5f0c010b4d8"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "magical_radio:sv:fr:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_sv_fr_2026-12-10_14-38-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/stories/magical_radio/05_chapter_05_sv_fr_2026-12-10_14-38-11.mp3",
+      "size": 1675883,
+      "sha256": "7671553ee7033d59e014c356fb51b50983c12d4a6d4cc49a005f3c722a326257"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "magical_radio:sv:fr:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_sv_fr_2026-12-10_14-38-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/stories/magical_radio/06_chapter_06_sv_fr_2026-12-10_14-38-11.mp3",
+      "size": 1367163,
+      "sha256": "ff3374b4e5bf4a867bcb295240966ca0ab9c23b70d00d81c14830efc43b4613b"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "magical_radio:sv:fr:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_sv_fr_2026-12-10_14-38-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/stories/magical_radio/07_chapter_07_sv_fr_2026-12-10_14-38-11.mp3",
+      "size": 2357292,
+      "sha256": "2df7a44e1e1c0dd818ad4aec549a36080cba59be236923b680a8e02e0a166918"
+    },
+    {
+      "course": "swedish-french",
+      "episode_id": "magical_radio:sv:fr:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_sv_fr_2026-12-10_14-38-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-french/audio/stories/magical_radio/08_chapter_08_sv_fr_2026-12-10_14-38-11.mp3",
+      "size": 1472831,
+      "sha256": "16cdb2c0a300dbeb2ac5d1b2b57be6a2950a96b5b7f2df7d3df740c649e67578"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-01",
+      "file": "practice/01_greetings_se_de_double_2026-12-10_14-24-22.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/01_greetings_se_de_double_2026-12-10_14-24-22.mp3",
+      "size": 2209021,
+      "sha256": "dad506d2e72819700d6701f225bcbb09c9c5181f295a5d259c85267778d527ae"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-02",
+      "file": "practice/02_numbers_se_de_double_2026-12-10_14-24-48.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/02_numbers_se_de_double_2026-12-10_14-24-48.mp3",
+      "size": 1973017,
+      "sha256": "cbb40b2342143ae745ffbdf937e42ee343a1bf89f3333cc216eb1f39694fb38e"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-03",
+      "file": "practice/03_colors_se_de_double_2026-12-10_14-25-15.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/03_colors_se_de_double_2026-12-10_14-25-15.mp3",
+      "size": 1893365,
+      "sha256": "77d24e3eeb2b22929be818805b3c4394db4125ac793354d24a56364bf64edd35"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-04",
+      "file": "practice/04_animals_se_de_double_2026-12-10_14-25-37.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/04_animals_se_de_double_2026-12-10_14-25-37.mp3",
+      "size": 2482881,
+      "sha256": "9acfc629d8d554a541b55eb9fd184f168b632fc60f210f3a1b9428f1e05d95d2"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-05",
+      "file": "practice/05_family_se_de_double_2026-12-10_14-26-05.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/05_family_se_de_double_2026-12-10_14-26-05.mp3",
+      "size": 1840135,
+      "sha256": "781e0f873c81d2f45645dd0919f8bc400201850199e766b7cb1c20c5347111ab"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-06",
+      "file": "practice/06_food_se_de_double_2026-12-10_14-26-23.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/06_food_se_de_double_2026-12-10_14-26-23.mp3",
+      "size": 2932860,
+      "sha256": "dbe713ea8f4a548e84a4be50419a45d5a7e26aa386b4790c387721414124df88"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-07",
+      "file": "practice/07_body_se_de_double_2026-12-10_14-26-55.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/07_body_se_de_double_2026-12-10_14-26-55.mp3",
+      "size": 2179673,
+      "sha256": "ab3c30bc93a3d176d5c42235fd1c0417f7dde9c4c38fdbf728e66aad003dcd07"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-08",
+      "file": "practice/08_clothing_se_de_double_2026-12-10_14-27-19.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/08_clothing_se_de_double_2026-12-10_14-27-19.mp3",
+      "size": 1905136,
+      "sha256": "4e10dbadfad45536b5ec0d1054833839c93bb0b8c6d9e18f226832b7810698d6"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-09",
+      "file": "practice/09_home_se_de_double_2026-12-10_14-27-40.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/09_home_se_de_double_2026-12-10_14-27-40.mp3",
+      "size": 2341535,
+      "sha256": "8a7e3c437bbabb82bb6c67e0dc0be1fd7ed8361eb63a217d0f4830a3fa221ce5"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-10",
+      "file": "practice/10_school_se_de_double_2026-12-10_14-28-06.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/10_school_se_de_double_2026-12-10_14-28-06.mp3",
+      "size": 2663931,
+      "sha256": "990ef1065fbfcf9f83365f69e251f102679d426c5cbc90c62fe3a2b90f5107c4"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-11",
+      "file": "practice/11_weather_se_de_double_2026-12-10_14-28-35.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/11_weather_se_de_double_2026-12-10_14-28-35.mp3",
+      "size": 1534408,
+      "sha256": "715dacb6b4a06f3d0baf7ddf7853b7d8c4f9f37e3fb42cc20b085755fa67f473"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-12",
+      "file": "practice/12_seasons_se_de_double_2026-12-10_14-28-51.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/12_seasons_se_de_double_2026-12-10_14-28-51.mp3",
+      "size": 1319279,
+      "sha256": "8d416dcc0b6dc4980516e3ffeb2027c8d59a5078ae8fad7c9b1ac64242a1f7e3"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-13",
+      "file": "practice/13_days_and_time_se_de_double_2026-12-10_14-29-04.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/13_days_and_time_se_de_double_2026-12-10_14-29-04.mp3",
+      "size": 1863650,
+      "sha256": "6df14ea54ed62b8fade70b2ab76b62483c61600764f67ca64f00b97f4ffae4d5"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-14",
+      "file": "practice/14_toys_and_play_se_de_double_2026-12-10_14-29-22.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/14_toys_and_play_se_de_double_2026-12-10_14-29-22.mp3",
+      "size": 2268758,
+      "sha256": "316ec20a778c1cf8d5a5173509bedf6e03430e1c941de8cfb7b584c133e7830a"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-15",
+      "file": "practice/15_sports_and_activities_se_de_double_2026-12-10_14-29-46.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/15_sports_and_activities_se_de_double_2026-12-10_14-29-46.mp3",
+      "size": 1711244,
+      "sha256": "00f39b9feeace1114fff6192a4cf60c8720c910e74d456cfb0411f8d9bfaaf26"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-16",
+      "file": "practice/16_i_want_i_need_se_de_double_2026-12-10_14-30-03.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/16_i_want_i_need_se_de_double_2026-12-10_14-30-03.mp3",
+      "size": 2038929,
+      "sha256": "18970f4e1aa23438c24f8a434ca430e96756181ed75e7271c1982bdfe707ee6e"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-17",
+      "file": "practice/17_where_is_se_de_double_2026-12-10_14-30-22.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/17_where_is_se_de_double_2026-12-10_14-30-22.mp3",
+      "size": 2012916,
+      "sha256": "d53b66287407dcb3f284609bfdd9bf5c684ccf7d4733c390757d7cc306136670"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-18",
+      "file": "practice/18_feelings_and_emotions_se_de_double_2026-12-10_14-30-41.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/18_feelings_and_emotions_se_de_double_2026-12-10_14-30-41.mp3",
+      "size": 1931354,
+      "sha256": "ea909ee06f21f370dc6e80dd8e9c688f19d378332a0418a6c882aad3cbb8831b"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-19",
+      "file": "practice/19_transport_se_de_double_2026-12-10_14-31-00.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/19_transport_se_de_double_2026-12-10_14-31-00.mp3",
+      "size": 1685438,
+      "sha256": "388649f7f5b059f25eedbef09eeb70324dc9b23588f80f121877daad4561be7a"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-20",
+      "file": "practice/20_nature_se_de_double_2026-12-10_14-31-17.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/20_nature_se_de_double_2026-12-10_14-31-17.mp3",
+      "size": 1604184,
+      "sha256": "3439b9756d9363066c7a474d79d4af71974d11a8d0399e7afd17cfeeb082a0b7"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-21",
+      "file": "practice/21_holidays_and_celebrations_se_de_double_2026-12-10_14-31-35.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/21_holidays_and_celebrations_se_de_double_2026-12-10_14-31-35.mp3",
+      "size": 1710498,
+      "sha256": "bcb6e02d674f5edd362a3b50ef8b869696523e795e3b8e5686224c74f5ea1431"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-22",
+      "file": "practice/22_daily_routine_se_de_double_2026-12-10_14-31-52.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/22_daily_routine_se_de_double_2026-12-10_14-31-52.mp3",
+      "size": 2117513,
+      "sha256": "2dd91670aed8fcd7e1e8f74498e877c4e97793d0398f3f18e518e93b1aa30f57"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-23",
+      "file": "practice/23_asking_and_requests_se_de_double_2026-12-10_14-32-11.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/23_asking_and_requests_se_de_double_2026-12-10_14-32-11.mp3",
+      "size": 1711634,
+      "sha256": "f3333de63031cb522728cdb3972f2c6ee405a18de6d01331c10a7799ddf68d07"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-24",
+      "file": "practice/24_opposites_se_de_double_2026-12-10_14-32-27.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/24_opposites_se_de_double_2026-12-10_14-32-27.mp3",
+      "size": 1695085,
+      "sha256": "89a2c4338824bcc1db411f2446ac8888b04b630c5331833f8126e7ec3f7f95b2"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-25",
+      "file": "practice/25_actions_and_verbs_se_de_double_2026-12-10_14-32-45.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/25_actions_and_verbs_se_de_double_2026-12-10_14-32-45.mp3",
+      "size": 2493203,
+      "sha256": "a7a6051433d3c8efa5787e18a72009437269c00a3561681e2f57a453d9a7f5fb"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-26",
+      "file": "practice/26_places_in_town_se_de_double_2026-12-10_14-33-14.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/26_places_in_town_se_de_double_2026-12-10_14-33-14.mp3",
+      "size": 1669380,
+      "sha256": "579385f690c00224559544408dd055a873abb6136fb5c7d1f4a13a3e3226bbc2"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-27",
+      "file": "practice/27_technology_se_de_double_2026-12-10_14-33-29.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/27_technology_se_de_double_2026-12-10_14-33-29.mp3",
+      "size": 1571260,
+      "sha256": "af83975e97c6792df18b3dae45991aa49aefb6e45f59251c1d68677f138f5dbc"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-28",
+      "file": "practice/28_music_and_art_se_de_double_2026-12-10_14-33-43.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/28_music_and_art_se_de_double_2026-12-10_14-33-43.mp3",
+      "size": 1540178,
+      "sha256": "e8ff2152ed98c38a2b90046c9e24abf5ae85693caf06a6cf816b497c2a1b64bf"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-29",
+      "file": "practice/29_polite_phrases_se_de_double_2026-12-10_14-33-58.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/29_polite_phrases_se_de_double_2026-12-10_14-33-58.mp3",
+      "size": 1071978,
+      "sha256": "2f7c8d66113d2d4c0e7a1efc84abe4129c7f60c1041b27a8b54a449f4fd74614"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-30",
+      "file": "practice/30_review_and_recap_se_de_double_2026-12-10_14-34-08.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/30_review_and_recap_se_de_double_2026-12-10_14-34-08.mp3",
+      "size": 829746,
+      "sha256": "99fc3858d39c0923ac5cbb5595c39f352a700060687958dac25a08ccc3cbb526"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-31",
+      "file": "practice/31_winter_is_here_se_de_double_2026-12-10_14-34-15.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/31_winter_is_here_se_de_double_2026-12-10_14-34-15.mp3",
+      "size": 2112098,
+      "sha256": "ebb7f49785e30b170efb166af1cfc345eedc4442c3e26fb6f971d3efa60363a8"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-32",
+      "file": "practice/32_at_the_christmas_market_se_de_double_2026-12-10_14-34-31.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/32_at_the_christmas_market_se_de_double_2026-12-10_14-34-31.mp3",
+      "size": 2010351,
+      "sha256": "4e515857476905d188a92495cf73262f9ed8a030c969545d536d336f7da33c18"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "repeto:swedish-german:topic-33",
+      "file": "practice/33_on_the_slopes_se_de_double_2026-12-10_14-34-48.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/practice/33_on_the_slopes_se_de_double_2026-12-10_14-34-48.mp3",
+      "size": 3550245,
+      "sha256": "5756ee727a5b75d833ac36cd32e54fc8c83ebb7bb3bbab9ae7aadc78900ed057"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "magical_radio:sv:de:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_sv_de_2026-12-10_14-42-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/stories/magical_radio/01_chapter_01_sv_de_2026-12-10_14-42-39.mp3",
+      "size": 2110458,
+      "sha256": "f0d7e87212326a3b841bfeb02084ecb1b052c8195d0259e0d7b53ac80c862bcf"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "magical_radio:sv:de:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_sv_de_2026-12-10_14-42-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/stories/magical_radio/02_chapter_02_sv_de_2026-12-10_14-42-39.mp3",
+      "size": 1797943,
+      "sha256": "ac12bac2d0338b282f94b573375a3fee07e2c6003c0e2c298b54721c9abe0a14"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "magical_radio:sv:de:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_sv_de_2026-12-10_14-42-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/stories/magical_radio/03_chapter_03_sv_de_2026-12-10_14-42-39.mp3",
+      "size": 2476298,
+      "sha256": "3c91b16ed6e41cfd6bb9dd8c71e72e3059aab88f1b7b8ec5065c178a22b598b2"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "magical_radio:sv:de:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_sv_de_2026-12-10_14-42-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/stories/magical_radio/04_chapter_04_sv_de_2026-12-10_14-42-39.mp3",
+      "size": 1714976,
+      "sha256": "35d7a9a7cc8a0b88b704bf930e9aebafc2eb781ff0190762374b03625d5822f1"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "magical_radio:sv:de:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_sv_de_2026-12-10_14-42-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/stories/magical_radio/05_chapter_05_sv_de_2026-12-10_14-42-39.mp3",
+      "size": 1784723,
+      "sha256": "b9450f325ffbb8e962c2413c11c35a05b06c9a0169d0b057b89e61094660b4ea"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "magical_radio:sv:de:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_sv_de_2026-12-10_14-42-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/stories/magical_radio/06_chapter_06_sv_de_2026-12-10_14-42-39.mp3",
+      "size": 1445231,
+      "sha256": "cc3d5e407208c0b2be5f2074d8f1d44b469636b043c4dbcbdcd83ff8ef660826"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "magical_radio:sv:de:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_sv_de_2026-12-10_14-42-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/stories/magical_radio/07_chapter_07_sv_de_2026-12-10_14-42-39.mp3",
+      "size": 2544835,
+      "sha256": "cd74666de3147eb4f497d323dc8225e296646c86369c89b0add3f4baed1a075e"
+    },
+    {
+      "course": "swedish-german",
+      "episode_id": "magical_radio:sv:de:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_sv_de_2026-12-10_14-42-39.mp3",
+      "staging_key": "staging/pr-58/30ee2316d29d0b511d72a88ce816259437ac1795/swedish-german/audio/stories/magical_radio/08_chapter_08_sv_de_2026-12-10_14-42-39.mp3",
+      "size": 1563014,
+      "sha256": "6eef80dc15d3c4f7d9cb51fb73baad1fb27b513d58763b9f25bf8ce977fde0e4"
+    }
+  ]
+}
