@@ -542,14 +542,11 @@
     {
       "id": "repeto:polish-english:topic-33",
       "title": "Na stoku — On the Slopes",
-      "file": "practice/33_on_the_slopes_pl_en_double_2026-12-10_11-49-57.mp3",
-      "duration_ms": 463431,
       "published": "2026-12-10T11:25:20+00:00",
-      "description": "Temat 33 z 33: Na stoku (On the Slopes) – 34 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po angielsku w przerwie, zanim usłyszysz odpowiedź. Każdy angielski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Moje narty trzeba nasmarować. → My skis need waxing.\n• Czy można też naostrzyć krawędzie? → Can you sharpen the edges too?\n• Chciałbym wypożyczyć buty narciarskie. → I'd like to rent ski boots.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "description": "Temat 33 z 33: Na stoku (On the Slopes) – 35 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po angielsku w przerwie, zanim usłyszysz odpowiedź. Każdy angielski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Na stoku → On the Slopes\n• Moje narty trzeba nasmarować. → My skis need waxing.\n• Czy można też naostrzyć krawędzie? → Can you sharpen the edges too?\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
       "episode": 33,
-      "bytes": 3386063,
-      "sha256": "d34dfcbbb5c5b48b7317a01c9b3f2677eb8cd4e49a257fa3fcd9372bc8127f9c"
+      "pending_audio": true
     }
   ],
   "seasons": {

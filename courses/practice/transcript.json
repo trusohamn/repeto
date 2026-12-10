@@ -10098,6 +10098,17 @@
     "fr": "Quel joli marché !"
   },
   {
+    "id": "phrase_000978",
+    "topic": "On the Slopes",
+    "es": "En las pistas de esquí",
+    "se": "I skidbacken",
+    "pl": "Na stoku",
+    "en": "On the Slopes",
+    "ru": "На горнолыжном склоне",
+    "de": "Auf der Skipiste",
+    "fr": "Sur les pistes de ski"
+  },
+  {
     "id": "phrase_000929",
     "topic": "On the Slopes",
     "es": "Hay que encerar mis esquís.",

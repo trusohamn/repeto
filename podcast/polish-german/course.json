@@ -540,14 +540,11 @@
     {
       "id": "repeto:polish-german:topic-33",
       "title": "Na stoku — Auf der Skipiste",
-      "file": "practice/33_on_the_slopes_pl_de_double_2026-12-10_11-50-07.mp3",
-      "duration_ms": 494551,
       "published": "2026-12-10T11:25:20+00:00",
-      "description": "Temat 33 z 33: Na stoku (Auf der Skipiste) – 34 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po niemiecku w przerwie, zanim usłyszysz odpowiedź. Każdy niemiecki zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Moje narty trzeba nasmarować. → Meine Skier müssen gewachst werden.\n• Czy można też naostrzyć krawędzie? → Können Sie auch die Kanten schleifen?\n• Chciałbym wypożyczyć buty narciarskie. → Ich würde gern Skischuhe ausleihen.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
+      "description": "Temat 33 z 33: Na stoku (Auf der Skipiste) – 35 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po niemiecku w przerwie, zanim usłyszysz odpowiedź. Każdy niemiecki zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Na stoku → Auf der Skipiste\n• Moje narty trzeba nasmarować. → Meine Skier müssen gewachst werden.\n• Czy można też naostrzyć krawędzie? → Können Sie auch die Kanten schleifen?\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
       "episode": 33,
-      "bytes": 3662579,
-      "sha256": "a7b259983aa54f9bbb579de551ed199b2571d0ae97be4bf7b8fe5e8c38ee6040"
+      "pending_audio": true
     }
   ],
   "seasons": {

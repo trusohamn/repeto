@@ -144,11 +144,14 @@ class RendererTests(unittest.TestCase):
             market_entries["phrase_000916"]["en"], "I'd like a hot chocolate, please."
         )
         slopes = topics["On the Slopes"]
-        self.assertEqual(len(slopes), 34)
+        self.assertEqual(len(slopes), 35)
         self.assertEqual(set(topic_titles["On the Slopes"]), set(renderer.LANGUAGES))
         self.assertTrue(all(
             item.get(language) for item in slopes for language in renderer.LANGUAGES
         ))
+        self.assertEqual(slopes[0]["id"], "phrase_000978")
+        for language in renderer.LANGUAGES:
+            self.assertEqual(slopes[0][language], topic_titles["On the Slopes"][language])
         slopes_entries = {item["id"]: item for item in slopes}
         self.assertEqual(slopes_entries["phrase_000977"]["en"], "Do I need ski poles?")
         self.assertEqual(

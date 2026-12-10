@@ -542,14 +542,11 @@
     {
       "id": "repeto:swedish-russian:topic-33",
       "title": "I skidbacken — На горнолыжном склоне",
-      "file": "practice/33_on_the_slopes_se_ru_double_2026-12-10_11-52-32.mp3",
-      "duration_ms": 497825,
       "published": "2026-12-10T11:25:20+00:00",
-      "description": "Ämne 33 av 33: I skidbacken (На горнолыжном склоне) – 34 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på ryska i pausen innan svaret kommer. Varje rysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• Mina skidor behöver vallas. → Мои лыжи нужно смазать.\n• Kan du slipa kanterna också? → Можете ещё заточить канты?\n• Jag skulle vilja hyra pjäxor. → Я бы хотел взять напрокат горнолыжные ботинки.\n\nTips: lyssna igen tills du hinner svara före rösten.",
+      "description": "Ämne 33 av 33: I skidbacken (На горнолыжном склоне) – 35 fraser.\n\nDu hör ett ord eller en mening på svenska. Säg det på ryska i pausen innan svaret kommer. Varje rysk fras spelas två gånger: lyssna och härma.\n\nExempel ur avsnittet:\n• I skidbacken → На горнолыжном склоне\n• Mina skidor behöver vallas. → Мои лыжи нужно смазать.\n• Kan du slipa kanterna också? → Можете ещё заточить канты?\n\nTips: lyssna igen tills du hinner svara före rösten.",
       "season": 1,
       "episode": 33,
-      "bytes": 3583123,
-      "sha256": "c10de594d822fa9cd5e2d8e945370a30664becbabd1da0d88023deeee7985389"
+      "pending_audio": true
     }
   ],
   "seasons": {
