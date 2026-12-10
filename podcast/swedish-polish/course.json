@@ -521,7 +521,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2043111,
-      "sha256": "99464a868afbfbee5dab754c69107a8bd29f983afa78c5d50e4429bb32474f74"
+      "sha256": "99464a868afbfbee5dab754c69107a8bd29f983afa78c5d50e4429bb32474f74",
+      "spotify_episode_id": "55r68saiyYZDe2BdqzBuHd"
     },
     {
       "id": "repeto:swedish-polish:topic-32",
@@ -533,7 +534,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 1931701,
-      "sha256": "261d3689752d1cb9662d79665693e6d39572940b1a954015022af2bae291db96"
+      "sha256": "261d3689752d1cb9662d79665693e6d39572940b1a954015022af2bae291db96",
+      "spotify_episode_id": "2zmvnxCpO3DZzHv6c3wgtx"
     }
   ],
   "source_language": "sv",

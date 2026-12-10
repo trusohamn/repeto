@@ -519,7 +519,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2001188,
-      "sha256": "3a6a4da78f68b314ce17ead3c3fdeea0c5eb8eb01a72d6e474d5ec551d88a464"
+      "sha256": "3a6a4da78f68b314ce17ead3c3fdeea0c5eb8eb01a72d6e474d5ec551d88a464",
+      "spotify_episode_id": "7KKGB9r5Qy9vFfSUOFC3Sk"
     },
     {
       "id": "repeto:english-french:topic-32",
@@ -531,7 +532,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 1924344,
-      "sha256": "99749038adad1ffc9ecd0d09adc384608423cb99df94940d37100f8be7cb4cd9"
+      "sha256": "99749038adad1ffc9ecd0d09adc384608423cb99df94940d37100f8be7cb4cd9",
+      "spotify_episode_id": "1xQO8AYkQVIyfcpf9kLGSv"
     }
   ],
   "seasons": {
