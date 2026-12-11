@@ -11,3 +11,8 @@ The project owner provided the following information on 10 December 2026:
 This records the owner's account of origin and intended reuse. It is not a
 legal opinion, a license for third-party materials, or a certification of
 ownership or platform compliance.
+
+On 11 December 2026, the project owner confirmed that the Polish–Russian
+course cover was created for Repeto and may be reused for that course.
+The owner also said that the story's word “Reparo” was independently chosen
+or generated for Repeto.
