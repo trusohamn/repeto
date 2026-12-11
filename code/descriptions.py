@@ -298,7 +298,7 @@ def show_description(
         language, _ = _polish_language(target)
         adverb = _polish_adverb(target)
         parts = [
-            f"Ucz się {language}, słuchając i mówiąc – z polskim jako wsparciem. "
+            f"Ucz się {language}, słuchając i mówiąc – z podpowiedziami po polsku. "
             "Repeto.stream to kurs audio dla początkujących w każdym wieku: dzieci, rodziców, "
             f"dziadków i wszystkich, którzy chcą zacząć naukę {language}. "
             "Nie potrzebujesz wcześniejszej wiedzy ani podręcznika.",

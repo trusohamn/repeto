@@ -223,6 +223,8 @@ class DescriptionTests(unittest.TestCase):
                     f"Repeto.stream – Uczę się {genitive}",
                 )
                 text = descriptions.show_description(target, 30, [], "a@b.se", source="pl")
+                self.assertIn("z podpowiedziami po polsku", text)
+                self.assertNotIn("z polskim jako wsparciem", text)
                 self.assertIn(f"po {adverb}", text)
                 self.assertIn("po polsku", text)
         self.assertEqual(
