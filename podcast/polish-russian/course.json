@@ -8,379 +8,502 @@
     {
       "id": "repeto:polish-russian:topic-01",
       "title": "Powitania — Приветствия",
-      "pending_audio": true,
+      "file": "practice/01_greetings_pl_ru_double_2026-12-11_09-29-35.mp3",
+      "duration_ms": 387469,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 1 z 33: Powitania (Приветствия) – 36 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Cześć! → Привет!\n• Dzień dobry! → Доброе утро!\n• Dzień dobry! → Добрый день!\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2363438,
+      "sha256": "9538d15989911dcc1270bccc3357a836c89aa2a17cb85e11f39383615c074aaf"
     },
     {
       "id": "repeto:polish-russian:topic-02",
       "title": "Liczby — Числа",
-      "pending_audio": true,
+      "file": "practice/02_numbers_pl_ru_double_2026-12-11_09-30-04.mp3",
+      "duration_ms": 362437,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 2 z 33: Liczby (Числа) – 35 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Jeden → Один\n• Dwa → Два\n• Trzy → Три\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 2
+      "episode": 2,
+      "bytes": 2194687,
+      "sha256": "5692f46128fe24580a6afbb07cd6f0d2b4cb6df254d26dd6ecbabfcf0b6a5895"
     },
     {
       "id": "repeto:polish-russian:topic-03",
       "title": "Kolory — Цвета",
-      "pending_audio": true,
+      "file": "practice/03_colors_pl_ru_double_2026-12-11_09-30-33.mp3",
+      "duration_ms": 326428,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 3 z 33: Kolory (Цвета) – 29 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Czerwony → Красный\n• Niebieski → Синий\n• Żółty → Жёлтый\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2051224,
+      "sha256": "72fb3e4cb300ed2fe21cbc7c2505f290d8607685a5797176c64c067a7c5ebcb7"
     },
     {
       "id": "repeto:polish-russian:topic-04",
       "title": "Zwierzęta — Животные",
-      "pending_audio": true,
+      "file": "practice/04_animals_pl_ru_double_2026-12-11_09-30-59.mp3",
+      "duration_ms": 433211,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 4 z 33: Zwierzęta (Животные) – 42 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Pies → Собака\n• Kot → Кошка\n• Ptak → Птица\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 4
+      "episode": 4,
+      "bytes": 2557472,
+      "sha256": "e5be44bfc7d852bb27f7119d542b062237dd9c5ee363bb2b0e7ea789358b298f"
     },
     {
       "id": "repeto:polish-russian:topic-05",
       "title": "Rodzina — Семья",
-      "pending_audio": true,
+      "file": "practice/05_family_pl_ru_double_2026-12-11_09-31-33.mp3",
+      "duration_ms": 307724,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 5 z 33: Rodzina (Семья) – 26 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Mama → Мама\n• Tata → Папа\n• Siostra → Сестра\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 5
+      "episode": 5,
+      "bytes": 2000335,
+      "sha256": "d02f46b164015489794ee72fb213740d37d56f3ae57d90b3e2c9142ca58c8de8"
     },
     {
       "id": "repeto:polish-russian:topic-06",
       "title": "Jedzenie — Еда",
-      "pending_audio": true,
+      "file": "practice/06_food_pl_ru_double_2026-12-11_09-31-55.mp3",
+      "duration_ms": 511491,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 6 z 33: Jedzenie (Еда) – 49 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Chleb → Хлеб\n• Mleko → Молоко\n• Jajko → Яйцо\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 6
+      "episode": 6,
+      "bytes": 3055368,
+      "sha256": "20a789609031d9da8c45eef608394abf03cd7b43911d646b202a61bd52bb48d0"
     },
     {
       "id": "repeto:polish-russian:topic-07",
       "title": "Ciało — Тело",
-      "pending_audio": true,
+      "file": "practice/07_body_pl_ru_double_2026-12-11_09-32-32.mp3",
+      "duration_ms": 385444,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 7 z 33: Ciało (Тело) – 37 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Głowa → Голова\n• Włosy → Волосы\n• Oko → Глаз\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2300154,
+      "sha256": "34b8ee72f0e9918a923133253e0631d4222ff52869a02043b4e9063d29a6de8e"
     },
     {
       "id": "repeto:polish-russian:topic-08",
       "title": "Ubrania — Одежда",
-      "pending_audio": true,
+      "file": "practice/08_clothing_pl_ru_double_2026-12-11_09-33-02.mp3",
+      "duration_ms": 321800,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 8 z 33: Ubrania (Одежда) – 29 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Sweter → Свитер\n• Koszulka → Футболка\n• Koszula → Рубашка\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1999641,
+      "sha256": "1f1ecd14ed31c76f573b199e13b13da73a0f9f38dff8fcbef49b14d3b726af3e"
     },
     {
       "id": "repeto:polish-russian:topic-09",
       "title": "W domu — Дома",
-      "pending_audio": true,
+      "file": "practice/09_home_pl_ru_double_2026-12-11_09-33-25.mp3",
+      "duration_ms": 401391,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 9 z 33: W domu (Дома) – 38 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Dom → Дом\n• Mieszkanie → Квартира\n• Pokój → Комната\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 9
+      "episode": 9,
+      "bytes": 2391419,
+      "sha256": "ee0c7a0a9a112c50605ee4f7d4ec849a74a399d21a1fecbbca3ffd6f4adfb4e7"
     },
     {
       "id": "repeto:polish-russian:topic-10",
       "title": "Szkoła — Школа",
-      "pending_audio": true,
+      "file": "practice/10_school_pl_ru_double_2026-12-11_09-33-56.mp3",
+      "duration_ms": 452595,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 10 z 33: Szkoła (Школа) – 41 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Szkoła → Школа\n• Klasa → Класс\n• Nauczyciel → Учитель\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 10
+      "episode": 10,
+      "bytes": 2837087,
+      "sha256": "82cf96574257b4a0da136514e87753c9f94d55c63110c7f4f169866146403570"
     },
     {
       "id": "repeto:polish-russian:topic-11",
       "title": "Pogoda — Погода",
-      "pending_audio": true,
+      "file": "practice/11_weather_pl_ru_double_2026-12-11_09-34-30.mp3",
+      "duration_ms": 266781,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 11 z 33: Pogoda (Погода) – 25 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Pogoda → Погода\n• Słońce → Солнце\n• Deszcz → Дождь\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 11
+      "episode": 11,
+      "bytes": 1623558,
+      "sha256": "e20aaed6c6d030914e8a768396e9e9ded172bc8c8b50fe0df1f0baedb4aae34f"
     },
     {
       "id": "repeto:polish-russian:topic-12",
       "title": "Pory roku — Времена года",
-      "pending_audio": true,
+      "file": "practice/12_seasons_pl_ru_double_2026-12-11_09-34-50.mp3",
+      "duration_ms": 213909,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 12 z 33: Pory roku (Времена года) – 18 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Wiosna → Весна\n• Lato → Лето\n• Jesień → Осень\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 12
+      "episode": 12,
+      "bytes": 1394851,
+      "sha256": "2d55bf6d317ec71141eabe05f523c5195b0626e66accd23e7a74960d7c7c20ad"
     },
     {
       "id": "repeto:polish-russian:topic-13",
       "title": "Dni i czas — Дни и время",
-      "pending_audio": true,
+      "file": "practice/13_days_and_time_pl_ru_double_2026-12-11_09-35-05.mp3",
+      "duration_ms": 322847,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 13 z 33: Dni i czas (Дни и время) – 29 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Poniedziałek → Понедельник\n• Wtorek → Вторник\n• Środa → Среда\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 13
+      "episode": 13,
+      "bytes": 2026445,
+      "sha256": "25d87b39b6a5bf44e3deb765c83d974fcb0b384dc3d76e71325e235d0d37ac98"
     },
     {
       "id": "repeto:polish-russian:topic-14",
       "title": "Zabawki i zabawa — Игрушки и игры",
-      "pending_audio": true,
+      "file": "practice/14_toys_and_play_pl_ru_double_2026-12-11_09-35-29.mp3",
+      "duration_ms": 390596,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 14 z 33: Zabawki i zabawa (Игрушки и игры) – 34 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Zabawka → Игрушка\n• Piłka → Мяч\n• Lalka → Кукла\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 14
+      "episode": 14,
+      "bytes": 2505878,
+      "sha256": "fa4ca8a39f6b4e51d4065d6b0cfe0d4004c656d8bdcd31f355f4dd26f29c7678"
     },
     {
       "id": "repeto:polish-russian:topic-15",
       "title": "Sport i zajęcia — Спорт и занятия",
-      "pending_audio": true,
+      "file": "practice/15_sports_and_activities_pl_ru_double_2026-12-11_09-35-59.mp3",
+      "duration_ms": 296335,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 15 z 33: Sport i zajęcia (Спорт и занятия) – 25 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Piłka nożna → Футбол\n• Pływanie → Плавание\n• Jazda na rowerze → Езда на велосипеде\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 15
+      "episode": 15,
+      "bytes": 1921980,
+      "sha256": "29d4aa36c64d7a3f3d0df12d3e492f4a6b89c0d484072b5dd04d9cd19c13531a"
     },
     {
       "id": "repeto:polish-russian:topic-16",
       "title": "Chcę i potrzebuję — Я хочу и мне нужно",
-      "pending_audio": true,
+      "file": "practice/16_i_want_i_need_pl_ru_double_2026-12-11_09-36-20.mp3",
+      "duration_ms": 339239,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 16 z 33: Chcę i potrzebuję (Я хочу и мне нужно) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Chcę wyjść na dwór. → Я хочу выйти на улицу.\n• Chcę piłkę. → Я хочу мяч.\n• Chcę jeść. → Я хочу есть.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 16
+      "episode": 16,
+      "bytes": 2252803,
+      "sha256": "f7a5407e649d19b390124b348ba30cf14145e7db2ab0264360580565aa1f90c9"
     },
     {
       "id": "repeto:polish-russian:topic-17",
       "title": "Gdzie jest? — Где это?",
-      "pending_audio": true,
+      "file": "practice/17_where_is_pl_ru_double_2026-12-11_09-36-43.mp3",
+      "duration_ms": 321204,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 17 z 33: Gdzie jest? (Где это?) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Gdzie jest miś? → Где мишка?\n• Gdzie jest mój telefon? → Где мой телефон?\n• Gdzie jest moja torba? → Где моя сумка?\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 17
+      "episode": 17,
+      "bytes": 2058519,
+      "sha256": "a09bab2acaa9248cfa3380c633f1f0b4a4aa3ff0d2962f410ec8c417d88410f2"
     },
     {
       "id": "repeto:polish-russian:topic-18",
       "title": "Uczucia i emocje — Чувства и эмоции",
-      "pending_audio": true,
+      "file": "practice/18_feelings_and_emotions_pl_ru_double_2026-12-11_09-37-07.mp3",
+      "duration_ms": 313602,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 18 z 33: Uczucia i emocje (Чувства и эмоции) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Wesoły → Весёлый\n• Smutny → Грустный\n• Zły → Сердитый\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 18
+      "episode": 18,
+      "bytes": 1981116,
+      "sha256": "f5b26951c4144d0f07cc2b73192e475ce4a23d72e2d0636dc482dc7bfb2758b9"
     },
     {
       "id": "repeto:polish-russian:topic-19",
       "title": "Środki transportu — Транспорт",
-      "pending_audio": true,
+      "file": "practice/19_transport_pl_ru_double_2026-12-11_09-37-32.mp3",
+      "duration_ms": 282242,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 19 z 33: Środki transportu (Транспорт) – 25 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Samochód → Машина\n• Autobus → Автобус\n• Pociąg → Поезд\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 19
+      "episode": 19,
+      "bytes": 1772854,
+      "sha256": "b9183920b9dd07a3706e2f2a70af77ccc33aaf221f9b8408cbf4e1f15be8b7f0"
     },
     {
       "id": "repeto:polish-russian:topic-20",
       "title": "Przyroda — Природа",
-      "pending_audio": true,
+      "file": "practice/20_nature_pl_ru_double_2026-12-11_09-37-52.mp3",
+      "duration_ms": 282513,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 20 z 33: Przyroda (Природа) – 27 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Las → Лес\n• Morze → Море\n• Jezioro → Озеро\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 20
+      "episode": 20,
+      "bytes": 1704100,
+      "sha256": "63a5626b21df685458ecd65daca8dba37621f44bc8d6d565e55c36a3c02c4238"
     },
     {
       "id": "repeto:polish-russian:topic-21",
       "title": "Święta i uroczystości — Праздники",
-      "pending_audio": true,
+      "file": "practice/21_holidays_and_celebrations_pl_ru_double_2026-12-11_09-38-14.mp3",
+      "duration_ms": 272266,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 21 z 33: Święta i uroczystości (Праздники) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Urodziny → День рождения\n• Wszystkiego najlepszego z okazji urodzin! → С днём рождения!\n• Boże Narodzenie → Рождество\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 21
+      "episode": 21,
+      "bytes": 1765140,
+      "sha256": "e84fc1fc208aa005ace9f69132357aa020975a2cb724a4805d0a91401d1b2883"
     },
     {
       "id": "repeto:polish-russian:topic-22",
       "title": "Codzienne czynności — Распорядок дня",
-      "pending_audio": true,
+      "file": "practice/22_daily_routine_pl_ru_double_2026-12-11_09-38-33.mp3",
+      "duration_ms": 324663,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 22 z 33: Codzienne czynności (Распорядок дня) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Budzić się → Просыпаться\n• Wstawać → Вставать\n• Myć zęby → Чистить зубы\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 22
+      "episode": 22,
+      "bytes": 2120143,
+      "sha256": "6511c6346b59bfa2ab020ba326170fed0281b434b487cae95e368394e3bf1493"
     },
     {
       "id": "repeto:polish-russian:topic-23",
       "title": "Pytania i prośby — Вопросы и просьбы",
-      "pending_audio": true,
+      "file": "practice/23_asking_and_requests_pl_ru_double_2026-12-11_09-38-56.mp3",
+      "duration_ms": 290909,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 23 z 33: Pytania i prośby (Вопросы и просьбы) – 26 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Czy możesz mi pomóc? → Ты можешь мне помочь?\n• Pomocy! → Помогите!\n• Proszę! → Пожалуйста!\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 23
+      "episode": 23,
+      "bytes": 1841502,
+      "sha256": "85115335516db78b31956c291c444eace356a8e9d4dcaeda946aebbd6d1ff046"
     },
     {
       "id": "repeto:polish-russian:topic-24",
       "title": "Przeciwieństwa — Противоположности",
-      "pending_audio": true,
+      "file": "practice/24_opposites_pl_ru_double_2026-12-11_09-39-16.mp3",
+      "duration_ms": 300082,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 24 z 33: Przeciwieństwa (Противоположности) – 28 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Duży → Большой\n• Mały → Маленький\n• Długi → Длинный\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 24
+      "episode": 24,
+      "bytes": 1803504,
+      "sha256": "3d147cf4c76132cfe5d8c246f040117934d9c98abdcef8624dc6556af92a1e12"
     },
     {
       "id": "repeto:polish-russian:topic-25",
       "title": "Czynności i czasowniki — Действия и глаголы",
-      "pending_audio": true,
+      "file": "practice/25_actions_and_verbs_pl_ru_double_2026-12-11_09-39-39.mp3",
+      "duration_ms": 441875,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 25 z 33: Czynności i czasowniki (Действия и глаголы) – 41 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Iść → Идти\n• Biegać → Бегать\n• Skakać → Прыгать\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 25
+      "episode": 25,
+      "bytes": 2738324,
+      "sha256": "c95e318a2fb0a901f0d6a08237c3db91b7c306dd541133f76bd6898b4c06db8c"
     },
     {
       "id": "repeto:polish-russian:topic-26",
       "title": "Miejsca w mieście — Места в городе",
-      "pending_audio": true,
+      "file": "practice/26_places_in_town_pl_ru_double_2026-12-11_09-40-15.mp3",
+      "duration_ms": 264219,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 26 z 33: Miejsca w mieście (Места в городе) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Park → Парк\n• Plac zabaw → Детская площадка\n• Sklep → Магазин\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 26
+      "episode": 26,
+      "bytes": 1697447,
+      "sha256": "c49b968dc687e11987847328a87f7bcf2ce94ec5e6fa6fde7a138a80970a7b8f"
     },
     {
       "id": "repeto:polish-russian:topic-27",
       "title": "Technologia — Техника",
-      "pending_audio": true,
+      "file": "practice/27_technology_pl_ru_double_2026-12-11_09-40-34.mp3",
+      "duration_ms": 258242,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 27 z 33: Technologia (Техника) – 22 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Telefon → Телефон\n• Telefon komórkowy → Мобильный телефон\n• Komputer → Компьютер\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 27
+      "episode": 27,
+      "bytes": 1664009,
+      "sha256": "d0e78f42401f396eb32ead65161a2232141551ee762415ec39bbb10c8c5a0be5"
     },
     {
       "id": "repeto:polish-russian:topic-28",
       "title": "Muzyka i sztuka — Музыка и искусство",
-      "pending_audio": true,
+      "file": "practice/28_music_and_art_pl_ru_double_2026-12-11_09-40-52.mp3",
+      "duration_ms": 257248,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 28 z 33: Muzyka i sztuka (Музыка и искусство) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Muzyka → Музыка\n• Piosenka → Песня\n• Taniec → Танцы\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 28
+      "episode": 28,
+      "bytes": 1617204,
+      "sha256": "bca40ee126f38af38c815fd9d7196a7fb519c33216a26499c6f0c7c44b728331"
     },
     {
       "id": "repeto:polish-russian:topic-29",
       "title": "Zwroty grzecznościowe — Вежливые слова",
-      "pending_audio": true,
+      "file": "practice/29_polite_phrases_pl_ru_double_2026-12-11_09-41-11.mp3",
+      "duration_ms": 184019,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 29 z 33: Zwroty grzecznościowe (Вежливые слова) – 17 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Proszę. → Пожалуйста.\n• Dziękuję! → Спасибо!\n• Bardzo dziękuję! → Большое спасибо!\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 29
+      "episode": 29,
+      "bytes": 1132399,
+      "sha256": "207f696dbba066aa53cbd9727e22aa07deed58a8dd3d18234c6636c3baf5cf77"
     },
     {
       "id": "repeto:polish-russian:topic-30",
       "title": "Powtórka — Повторение",
-      "pending_audio": true,
+      "file": "practice/30_review_and_recap_pl_ru_double_2026-12-11_09-41-26.mp3",
+      "duration_ms": 136298,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 30 z 33: Powtórka (Повторение) – 11 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Dobra robota! → Молодец!\n• Uczysz się nowego języka! → Ты учишь новый язык!\n• Ćwiczmy! → Давай потренируемся!\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 30
+      "episode": 30,
+      "bytes": 922063,
+      "sha256": "48c9347d195e250b15a78a5edb69ca4b9e5f9e9a5d51c58a9b73dcdb4cbe947d"
     },
     {
       "id": "repeto:polish-russian:topic-31",
       "title": "Zima już tu jest! — Зима уже здесь!",
-      "pending_audio": true,
+      "file": "practice/31_winter_is_here_pl_ru_double_2026-12-11_09-41-35.mp3",
+      "duration_ms": 316311,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 31 z 33: Zima już tu jest! (Зима уже здесь!) – 24 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Zima już tu jest! → Зима уже наступила!\n• Na dworze jest zimno. → На улице холодно.\n• Pada śnieg. → Идёт снег.\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 31
+      "episode": 31,
+      "bytes": 2178615,
+      "sha256": "a306449060367f21e15179a45d9525672b5a9185193140a8f28abec8377e9361"
     },
     {
       "id": "repeto:polish-russian:topic-32",
       "title": "Na jarmarku bożonarodzeniowym — На рождественской ярмарке",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_pl_ru_double_2026-12-11_09-41-55.mp3",
+      "duration_ms": 305106,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 32 z 33: Na jarmarku bożonarodzeniowym (На рождественской ярмарке) – 23 zwroty.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Jarmark bożonarodzeniowy → Рождественская ярмарка\n• Idziemy na jarmark bożonarodzeniowy. → Мы идём на рождественскую ярмарку.\n• Spójrz na światełka! → Посмотри на огоньки!\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 2123707,
+      "sha256": "6e61aead3caaba52f79dd11d623717e889a0ce60a9aa4e7792c7d60d54615a54"
     },
     {
       "id": "repeto:polish-russian:topic-33",
       "title": "Na stoku — На горнолыжном склоне",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_pl_ru_double_2026-12-11_09-42-15.mp3",
+      "duration_ms": 522051,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Temat 33 z 33: Na stoku (На горнолыжном склоне) – 35 zwrotów.\n\nUsłyszysz słowo lub zdanie po polsku. Powiedz je po rosyjsku w przerwie, zanim usłyszysz odpowiedź. Każdy rosyjski zwrot usłyszysz dwa razy: słuchaj i powtarzaj.\n\nPrzykłady z odcinka:\n• Na stoku → На горнолыжном склоне\n• Moje narty trzeba nasmarować. → Мои лыжи нужно смазать.\n• Czy można też naostrzyć krawędzie? → Можете ещё заточить канты?\n\nWskazówka: słuchaj ponownie, aż zdążysz odpowiedzieć przed głosem lektora.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3836598,
+      "sha256": "741a0fe8004c15e594d8c4acc7427fee35e9a6304136ba2ac84b06b58e7735ce"
     },
     {
       "id": "magical_radio:pl:ru:chapter-01",
       "title": "Magiczne Radio: Stary stół — Старый стол",
-      "pending_audio": true,
+      "file": "stories/magical_radio/01_chapter_01_pl_ru_2026-12-11_09-42-47.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 312594,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Rozdział 1 z 8 opowieści „Magiczne Radio” (Волшебное радио). Rodzeństwo znajduje stare drewniane radio na pchlim targu. Radio nagle szumi, a złoty napis zdradza, że czekało właśnie na nich.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po rosyjsku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po rosyjsku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2072813,
+      "sha256": "d3f6d3e05e3dc35c0dc8571bb9c186f0f728885da644ee3f08ae3f0f04a1df11"
     },
     {
       "id": "magical_radio:pl:ru:chapter-02",
       "title": "Magiczne Radio: Głos z radia — Голос из радио",
-      "pending_audio": true,
+      "file": "stories/magical_radio/02_chapter_02_pl_ru_2026-12-11_09-42-47.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 288055,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Rozdział 2 z 8 opowieści „Magiczne Radio” (Волшебное радио). W domu dzieci naciskają niebieski przycisk. Z radia wylatuje chmurka pachnąca cynamonem, a wesoły głos opowiada o myszy z ważnym kluczem.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po rosyjsku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po rosyjsku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1909003,
+      "sha256": "9a83fd69e9b04f2dbf4ef7a2a07c5c1e52b6733a2cbb35a0667ab2e8b0059a0c"
     },
     {
       "id": "magical_radio:pl:ru:chapter-03",
       "title": "Magiczne Radio: Mysz pod drzewem — Мышка под деревом",
-      "pending_audio": true,
+      "file": "stories/magical_radio/03_chapter_03_pl_ru_2026-12-11_09-42-47.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 356804,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Rozdział 3 z 8 opowieści „Magiczne Radio” (Волшебное радио). Z latarką, serem i radiem rodzeństwo rusza pod stare drzewo. Mała mysz zgadza się na wymianę, a między korzeniami kryją się tajemnicze drzwi.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po rosyjsku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po rosyjsku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2379101,
+      "sha256": "05c4e94c4dfab9387d8172770d90889b3b77072cee90d677451a6897f860092c"
     },
     {
       "id": "magical_radio:pl:ru:chapter-04",
       "title": "Magiczne Radio: Schody w dół — Лестница вниз",
-      "pending_audio": true,
+      "file": "stories/magical_radio/04_chapter_04_pl_ru_2026-12-11_09-42-47.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 296676,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Rozdział 4 z 8 opowieści „Magiczne Radio” (Волшебное радио). Srebrny klucz otwiera drzwi. Kamienne schody prowadzą do biblioteki pełnej latających książek, a na ścianach rosną świecące kwiaty.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po rosyjsku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po rosyjsku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 4
+      "episode": 4,
+      "bytes": 1939201,
+      "sha256": "9140b34047eff211b89679a0cf30455333506c4b52455444467805b3fc236d89"
     },
     {
       "id": "magical_radio:pl:ru:chapter-05",
       "title": "Magiczne Radio: Latająca książka — Летающая книга",
-      "pending_audio": true,
+      "file": "stories/magical_radio/05_chapter_05_pl_ru_2026-12-11_09-42-47.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 279071,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Rozdział 5 z 8 opowieści „Magiczne Radio” (Волшебное радио). Złota książka ląduje na ramieniu, a radio zdradza zaklęcie, które naprawia zepsute rzeczy.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po rosyjsku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po rosyjsku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1830941,
+      "sha256": "097eb4ba4924fbfc26f9041b1c849341d701755910aaa8098bf8cfb73cca3f29"
     },
     {
       "id": "magical_radio:pl:ru:chapter-06",
       "title": "Magiczne Radio: Pierwsze zaklęcie — Первое заклинание",
-      "pending_audio": true,
+      "file": "stories/magical_radio/06_chapter_06_pl_ru_2026-12-11_09-42-47.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 226868,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Rozdział 6 z 8 opowieści „Magiczne Radio” (Волшебное радио). Czas wypróbować zaklęcie na zepsutym kompasie. Czy zadziała? I kto czeka za zielonymi drzwiami?\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po rosyjsku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po rosyjsku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "bytes": 1476307,
+      "sha256": "91d5735844215667082abf8f5d923de93029215f617049d3bc9e15c4daf83149"
     },
     {
       "id": "magical_radio:pl:ru:chapter-07",
       "title": "Magiczne Radio: Złoty ptak — Золотая птица",
-      "pending_audio": true,
+      "file": "stories/magical_radio/07_chapter_07_pl_ru_2026-12-11_09-42-47.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 364049,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Rozdział 7 z 8 opowieści „Magiczne Radio” (Волшебное радио). Za drzwiami jest podziemny ogród. Złoty ptak zamiast śpiewać tyka jak zegar. W jego skrzydle brakuje kamyka, a radio skrywa tajemnicę.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po rosyjsku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po rosyjsku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2513600,
+      "sha256": "8c3dd678785ae8d3cde5c85af7e1744c84056cc2e0eb08c5979cc4bacc2fdb04"
     },
     {
       "id": "magical_radio:pl:ru:chapter-08",
       "title": "Magiczne Radio: Wielki koncert — Большой концерт",
-      "pending_audio": true,
+      "file": "stories/magical_radio/08_chapter_08_pl_ru_2026-12-11_09-42-47.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 246324,
       "published": "2026-12-11T09:21:59+00:00",
       "description": "Rozdział 8 z 8 opowieści „Magiczne Radio” (Волшебное радио). Finał! Czy rodzeństwu uda się naprawić złotego ptaka? Opowieść kończy się śpiewem, tańczącymi motylami i zapowiedzią nowej przygody.\n\nJak wygląda odcinek:\n1. Posłuchaj całego rozdziału po rosyjsku – nie musisz rozumieć wszystkiego.\n2. Poćwicz słowa i wyrażenia z rozdziału: podpowiedź po polsku, przerwa, odpowiedź po rosyjsku.\n3. Posłuchaj rozdziału ponownie i sprawdź, ile udało Ci się zrozumieć.\n\nMiędzy częściami usłyszysz sygnał dźwiękowy. Słuchaj po kolei, zaczynając od rozdziału 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1659519,
+      "sha256": "5d9e4ce51e216d5aee53940e498601519e8b3f4a5a9a684405a133f60e689d4c"
     }
   ],
   "seasons": {
