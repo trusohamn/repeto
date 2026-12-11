@@ -8,379 +8,502 @@
     {
       "id": "repeto:russian-french:topic-01",
       "title": "Приветствия — Salutations",
-      "pending_audio": true,
+      "file": "practice/01_greetings_ru_fr_double_2026-12-11_19-47-27.mp3",
+      "duration_ms": 370853,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 1 из 33: Приветствия (Salutations) — 36 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Привет! → Salut !\n• Доброе утро! → Bonjour !\n• Добрый день! → Bonjour !\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2195142,
+      "sha256": "edcd4c8b7e098bcbe1f957baad8e09d8e105311d239ae2be31ad8fbf55ab266b"
     },
     {
       "id": "repeto:russian-french:topic-02",
       "title": "Числа — Nombres",
-      "pending_audio": true,
+      "file": "practice/02_numbers_ru_fr_double_2026-12-11_19-47-47.mp3",
+      "duration_ms": 339318,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 2 из 33: Числа (Nombres) — 35 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Один → Un\n• Два → Deux\n• Три → Trois\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1945068,
+      "sha256": "390e78d36ce9f80c7186fa6c8015a9f13394296a1ab9be8e69d8bea840d2d312"
     },
     {
       "id": "repeto:russian-french:topic-03",
       "title": "Цвета — Couleurs",
-      "pending_audio": true,
+      "file": "practice/03_colors_ru_fr_double_2026-12-11_19-48-06.mp3",
+      "duration_ms": 306725,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 3 из 33: Цвета (Couleurs) — 29 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Красный → Rouge\n• Синий → Bleu\n• Жёлтый → Jaune\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 3
+      "episode": 3,
+      "bytes": 1840967,
+      "sha256": "1f20b50489e7ca45eba05c10449ade3dcf3c7e407168361e472ec9002454a164"
     },
     {
       "id": "repeto:russian-french:topic-04",
       "title": "Животные — Animaux",
-      "pending_audio": true,
+      "file": "practice/04_animals_ru_fr_double_2026-12-11_19-48-22.mp3",
+      "duration_ms": 430349,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 4 из 33: Животные (Animaux) — 42 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Собака → Un chien\n• Кошка → Un chat\n• Птица → Un oiseau\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 4
+      "episode": 4,
+      "bytes": 2548375,
+      "sha256": "c7c653c4eb2d269b255922a7f905c56c2ad0b10a4934e2f4dc87ee41f589f1c7"
     },
     {
       "id": "repeto:russian-french:topic-05",
       "title": "Семья — Famille",
-      "pending_audio": true,
+      "file": "practice/05_family_ru_fr_double_2026-12-11_19-48-47.mp3",
+      "duration_ms": 293479,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 5 из 33: Семья (Famille) — 26 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Мама → Maman\n• Папа → Papa\n• Сестра → Une sœur\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1856963,
+      "sha256": "e33c1cf476fb4b25cd13721531b9a2d2ec92061f4013d1dcd5c2dbeaf063fdc5"
     },
     {
       "id": "repeto:russian-french:topic-06",
       "title": "Еда — Alimentation",
-      "pending_audio": true,
+      "file": "practice/06_food_ru_fr_double_2026-12-11_19-49-01.mp3",
+      "duration_ms": 507755,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 6 из 33: Еда (Alimentation) — 49 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Хлеб → Du pain\n• Молоко → Du lait\n• Яйцо → Un œuf\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 6
+      "episode": 6,
+      "bytes": 3021696,
+      "sha256": "cb58183dc9ec1b1d5343e829ab67761b6ae1f527c32f2cda58923ae3dbb053d3"
     },
     {
       "id": "repeto:russian-french:topic-07",
       "title": "Тело — Le corps",
-      "pending_audio": true,
+      "file": "practice/07_body_ru_fr_double_2026-12-11_19-49-30.mp3",
+      "duration_ms": 379708,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 7 из 33: Тело (Le corps) — 37 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Голова → La tête\n• Волосы → Les cheveux\n• Глаз → L'œil\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2235396,
+      "sha256": "2ce7cb4ea08eae7d7368c89de3027161801542abe8cf809a0c85fbb549a4f53a"
     },
     {
       "id": "repeto:russian-french:topic-08",
       "title": "Одежда — Les vêtements",
-      "pending_audio": true,
+      "file": "practice/08_clothing_ru_fr_double_2026-12-11_19-49-52.mp3",
+      "duration_ms": 311495,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 8 из 33: Одежда (Les vêtements) — 29 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Свитер → Le pull\n• Футболка → Le tee-shirt\n• Рубашка → La chemise\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1910204,
+      "sha256": "6c58ac5059897ba1f6e829ef0d3ab86e15841e433881b80000e5faf06d3b7cd0"
     },
     {
       "id": "repeto:russian-french:topic-09",
       "title": "Дома — À la maison",
-      "pending_audio": true,
+      "file": "practice/09_home_ru_fr_double_2026-12-11_19-50-00.mp3",
+      "duration_ms": 401848,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 9 из 33: Дома (À la maison) — 38 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Дом → La maison\n• Квартира → L'appartement\n• Комната → La pièce\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 9
+      "episode": 9,
+      "bytes": 2424332,
+      "sha256": "50495cf9c42e62c38dd2517c29c1d93f2820cd55927d925f74cdbe2867dcb050"
     },
     {
       "id": "repeto:russian-french:topic-10",
       "title": "Школа — L'école",
-      "pending_audio": true,
+      "file": "practice/10_school_ru_fr_double_2026-12-11_19-50-22.mp3",
+      "duration_ms": 441006,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 10 из 33: Школа (L'école) — 41 фраза.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Школа → L'école\n• Класс → La salle de classe\n• Учитель → Le professeur\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 10
+      "episode": 10,
+      "bytes": 2693520,
+      "sha256": "d153816ad2740fa07201ca6e137a71635931778cf5ddbf4c64fe9fb10124951c"
     },
     {
       "id": "repeto:russian-french:topic-11",
       "title": "Погода — La météo",
-      "pending_audio": true,
+      "file": "practice/11_weather_ru_fr_double_2026-12-11_19-50-46.mp3",
+      "duration_ms": 260522,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 11 из 33: Погода (La météo) — 25 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Погода → La météo\n• Солнце → Le soleil\n• Дождь → La pluie\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 11
+      "episode": 11,
+      "bytes": 1547814,
+      "sha256": "385598ec917b1e701bd15c7c31ba5e36565e2faa5a88ad83192b2fbc9557a2a3"
     },
     {
       "id": "repeto:russian-french:topic-12",
       "title": "Времена года — Les saisons",
-      "pending_audio": true,
+      "file": "practice/12_seasons_ru_fr_double_2026-12-11_19-51-00.mp3",
+      "duration_ms": 208407,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 12 из 33: Времена года (Les saisons) — 18 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Весна → Le printemps\n• Лето → L'été\n• Осень → L'automne\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 12
+      "episode": 12,
+      "bytes": 1326997,
+      "sha256": "eb5b5de3e9a70d59504458e4a03354c16cf7bc36f12d2207a29f239685e92ed0"
     },
     {
       "id": "repeto:russian-french:topic-13",
       "title": "Дни и время — Les jours et l'heure",
-      "pending_audio": true,
+      "file": "practice/13_days_and_time_ru_fr_double_2026-12-11_19-51-10.mp3",
+      "duration_ms": 313784,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 13 из 33: Дни и время (Les jours et l'heure) — 29 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Понедельник → Lundi\n• Вторник → Mardi\n• Среда → Mercredi\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 13
+      "episode": 13,
+      "bytes": 1929543,
+      "sha256": "f24ab352ac224c64486d45d1aec77e9b38581b6526ce6dd6a7f8602840645550"
     },
     {
       "id": "repeto:russian-french:topic-14",
       "title": "Игрушки и игры — Les jouets et les jeux",
-      "pending_audio": true,
+      "file": "practice/14_toys_and_play_ru_fr_double_2026-12-11_19-51-26.mp3",
+      "duration_ms": 377783,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 14 из 33: Игрушки и игры (Les jouets et les jeux) — 34 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Игрушка → Un jouet\n• Мяч → Un ballon\n• Кукла → Une poupée\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 14
+      "episode": 14,
+      "bytes": 2362547,
+      "sha256": "a24843d4ef2a785094539349c2c7bdbaa18f2491446be8a923be500aea4e2889"
     },
     {
       "id": "repeto:russian-french:topic-15",
       "title": "Спорт и занятия — Les sports et les activités",
-      "pending_audio": true,
+      "file": "practice/15_sports_and_activities_ru_fr_double_2026-12-11_19-51-46.mp3",
+      "duration_ms": 288155,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 15 из 33: Спорт и занятия (Les sports et les activités) — 25 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Футбол → Le foot\n• Плавание → La natation\n• Езда на велосипеде → Le vélo\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 15
+      "episode": 15,
+      "bytes": 1851108,
+      "sha256": "311a96ae9bb7526c7b72b83150c25e477578a3ffa32ed22d8cf841c8360fa1fc"
     },
     {
       "id": "repeto:russian-french:topic-16",
       "title": "Я хочу и мне нужно — Je veux / J'ai besoin",
-      "pending_audio": true,
+      "file": "practice/16_i_want_i_need_ru_fr_double_2026-12-11_19-52-01.mp3",
+      "duration_ms": 330871,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 16 из 33: Я хочу и мне нужно (Je veux / J'ai besoin) — 28 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Я хочу выйти на улицу. → Je veux sortir.\n• Я хочу мяч. → Je veux un ballon.\n• Я хочу есть. → Je veux manger.\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 16
+      "episode": 16,
+      "bytes": 2155135,
+      "sha256": "01c51e4df2bfc6248b226957482620ff69863492623f6bab5d81a6fc13f74750"
     },
     {
       "id": "repeto:russian-french:topic-17",
       "title": "Где это? — Où est... ?",
-      "pending_audio": true,
+      "file": "practice/17_where_is_ru_fr_double_2026-12-11_19-52-17.mp3",
+      "duration_ms": 304910,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 17 из 33: Где это? (Où est... ?) — 28 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Где мишка? → Où est le nounours ?\n• Где мой телефон? → Où est mon téléphone ?\n• Где моя сумка? → Où est mon sac ?\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 17
+      "episode": 17,
+      "bytes": 1892423,
+      "sha256": "1e05500fa9736760678b73d7277a5822d40d3e31a865210c2c132657ba0d9f64"
     },
     {
       "id": "repeto:russian-french:topic-18",
       "title": "Чувства и эмоции — Les sentiments et les émotions",
-      "pending_audio": true,
+      "file": "practice/18_feelings_and_emotions_ru_fr_double_2026-12-11_19-52-34.mp3",
+      "duration_ms": 304828,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 18 из 33: Чувства и эмоции (Les sentiments et les émotions) — 28 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Весёлый → Joyeux\n• Грустный → Triste\n• Сердитый → En colère\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 18
+      "episode": 18,
+      "bytes": 1896701,
+      "sha256": "31631a5aea9fe065e2c8e3c87c6ed8a79d7590fb3bca5363d43814b7655ff97d"
     },
     {
       "id": "repeto:russian-french:topic-19",
       "title": "Транспорт — Transports",
-      "pending_audio": true,
+      "file": "practice/19_transport_ru_fr_double_2026-12-11_19-52-51.mp3",
+      "duration_ms": 271475,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 19 из 33: Транспорт (Transports) — 25 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Машина → Voiture\n• Автобус → Bus\n• Поезд → Train\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 19
+      "episode": 19,
+      "bytes": 1672575,
+      "sha256": "9d66b117185a42c8841c753af5658a24310d6c294f484e16485e2acbc299c763"
     },
     {
       "id": "repeto:russian-french:topic-20",
       "title": "Природа — Nature",
-      "pending_audio": true,
+      "file": "practice/20_nature_ru_fr_double_2026-12-11_19-53-06.mp3",
+      "duration_ms": 274589,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 20 из 33: Природа (Nature) — 27 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Лес → Forêt\n• Море → Mer\n• Озеро → Lac\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 20
+      "episode": 20,
+      "bytes": 1611368,
+      "sha256": "a96d8d6fab69416f0de54f4d3ba7de049ecb751c022f4f79f908d5baf81c1a60"
     },
     {
       "id": "repeto:russian-french:topic-21",
       "title": "Праздники — Fêtes et célébrations",
-      "pending_audio": true,
+      "file": "practice/21_holidays_and_celebrations_ru_fr_double_2026-12-11_19-53-21.mp3",
+      "duration_ms": 258174,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 21 из 33: Праздники (Fêtes et célébrations) — 23 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• День рождения → Anniversaire\n• С днём рождения! → Joyeux anniversaire !\n• Рождество → Noël\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 21
+      "episode": 21,
+      "bytes": 1618195,
+      "sha256": "c3bc41cf80cc5a57a90546414420e3ebba6dc26e42c6bf047745560f5fbfb239"
     },
     {
       "id": "repeto:russian-french:topic-22",
       "title": "Распорядок дня — Routine quotidienne",
-      "pending_audio": true,
+      "file": "practice/22_daily_routine_ru_fr_double_2026-12-11_19-53-34.mp3",
+      "duration_ms": 318920,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 22 из 33: Распорядок дня (Routine quotidienne) — 28 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Просыпаться → Se réveiller\n• Вставать → Se lever\n• Чистить зубы → Se brosser les dents\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 22
+      "episode": 22,
+      "bytes": 2049197,
+      "sha256": "373a960fe542147a32a1a86a76066a4bf837a5fc2052971fa061a3e5bd56299b"
     },
     {
       "id": "repeto:russian-french:topic-23",
       "title": "Вопросы и просьбы — Questions et demandes",
-      "pending_audio": true,
+      "file": "practice/23_asking_and_requests_ru_fr_double_2026-12-11_19-53-51.mp3",
+      "duration_ms": 278568,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 23 из 33: Вопросы и просьбы (Questions et demandes) — 26 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Ты можешь мне помочь? → Tu peux m'aider ?\n• Помогите! → Au secours !\n• Пожалуйста! → S'il te plaît !\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 23
+      "episode": 23,
+      "bytes": 1702197,
+      "sha256": "09a748faf7fd75b1da917ac3f6f9202409a24eaa5aefca2521f4fb1f2ca66163"
     },
     {
       "id": "repeto:russian-french:topic-24",
       "title": "Противоположности — Contraires",
-      "pending_audio": true,
+      "file": "practice/24_opposites_ru_fr_double_2026-12-11_19-54-05.mp3",
+      "duration_ms": 285998,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 24 из 33: Противоположности (Contraires) — 28 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Большой → Grand\n• Маленький → Petit\n• Длинный → Long\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 24
+      "episode": 24,
+      "bytes": 1674974,
+      "sha256": "6a99f84c84a3f720b80b0d32ba855b9fdee2a092889e493154bda3be4d16ea7b"
     },
     {
       "id": "repeto:russian-french:topic-25",
       "title": "Действия и глаголы — Actions et verbes",
-      "pending_audio": true,
+      "file": "practice/25_actions_and_verbs_ru_fr_double_2026-12-11_19-54-21.mp3",
+      "duration_ms": 428509,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 25 из 33: Действия и глаголы (Actions et verbes) — 41 фраза.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Идти → Marcher\n• Бегать → Courir\n• Прыгать → Sauter\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 25
+      "episode": 25,
+      "bytes": 2589204,
+      "sha256": "3ae0e72a422f54a6638c7152bed20e317a3a61220cdaf21ea4250514d5983f91"
     },
     {
       "id": "repeto:russian-french:topic-26",
       "title": "Места в городе — Lieux en ville",
-      "pending_audio": true,
+      "file": "practice/26_places_in_town_ru_fr_double_2026-12-11_19-54-47.mp3",
+      "duration_ms": 252566,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 26 из 33: Места в городе (Lieux en ville) — 23 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Парк → Parc\n• Детская площадка → Aire de jeux\n• Магазин → Magasin\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 26
+      "episode": 26,
+      "bytes": 1571279,
+      "sha256": "9c64e997ae498877dad03fa872fab0e4b06863f360d6fc1454d521e2bcb68f17"
     },
     {
       "id": "repeto:russian-french:topic-27",
       "title": "Техника — Technologie",
-      "pending_audio": true,
+      "file": "practice/27_technology_ru_fr_double_2026-12-11_19-55-01.mp3",
+      "duration_ms": 250977,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 27 из 33: Техника (Technologie) — 22 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Телефон → Téléphone\n• Мобильный телефон → Téléphone portable\n• Компьютер → Ordinateur\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 27
+      "episode": 27,
+      "bytes": 1582206,
+      "sha256": "bd2f6a50b1a2540d0805bbaee833df9ba213ffd17ff215c4f2333ca3eb822112"
     },
     {
       "id": "repeto:russian-french:topic-28",
       "title": "Музыка и искусство — Musique et art",
-      "pending_audio": true,
+      "file": "practice/28_music_and_art_ru_fr_double_2026-12-11_19-55-13.mp3",
+      "duration_ms": 250549,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 28 из 33: Музыка и искусство (Musique et art) — 23 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Музыка → Musique\n• Песня → Chanson\n• Танцы → Danse\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 28
+      "episode": 28,
+      "bytes": 1550609,
+      "sha256": "d3801404deec14d9af393d34f2fc44eb303bce4b957c9dd576339932cec4d4b6"
     },
     {
       "id": "repeto:russian-french:topic-29",
       "title": "Вежливые слова — Formules de politesse",
-      "pending_audio": true,
+      "file": "practice/29_polite_phrases_ru_fr_double_2026-12-11_19-55-27.mp3",
+      "duration_ms": 180769,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 29 из 33: Вежливые слова (Formules de politesse) — 17 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Пожалуйста. → S’il te plaît.\n• Спасибо! → Merci !\n• Большое спасибо! → Merci beaucoup !\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 29
+      "episode": 29,
+      "bytes": 1096062,
+      "sha256": "f8c4a676963b6c17482d0e4fd81fb4f59b5f08e8244e36648d282a69510973ea"
     },
     {
       "id": "repeto:russian-french:topic-30",
       "title": "Повторение — Révision et récapitulatif",
-      "pending_audio": true,
+      "file": "practice/30_review_and_recap_ru_fr_double_2026-12-11_19-55-36.mp3",
+      "duration_ms": 131533,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 30 из 33: Повторение (Révision et récapitulatif) — 11 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Молодец! → Bien joué !\n• Ты учишь новый язык! → Tu apprends une nouvelle langue !\n• Давай потренируемся! → Entraînons-nous !\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 30
+      "episode": 30,
+      "bytes": 859705,
+      "sha256": "08adbbdfb233428a459f5b3f7887b218e8b878c658cfe5dd8c550f04d45eef32"
     },
     {
       "id": "repeto:russian-french:topic-31",
       "title": "Зима уже здесь! — L’hiver est là !",
-      "pending_audio": true,
+      "file": "practice/31_winter_is_here_ru_fr_double_2026-12-11_19-55-42.mp3",
+      "duration_ms": 307382,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 31 из 33: Зима уже здесь! (L’hiver est là !) — 24 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Зима уже наступила! → L’hiver est arrivé !\n• На улице холодно. → Il fait froid dehors.\n• Идёт снег. → Il neige.\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 31
+      "episode": 31,
+      "bytes": 2084266,
+      "sha256": "7b944c9673de063725cd49c2cc2a5d7d98a80af50a5b610d5ab1bc7ac5010d73"
     },
     {
       "id": "repeto:russian-french:topic-32",
       "title": "На рождественской ярмарке — Au marché de Noël",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_ru_fr_double_2026-12-11_19-55-55.mp3",
+      "duration_ms": 296006,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 32 из 33: На рождественской ярмарке (Au marché de Noël) — 23 фразы.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• Рождественская ярмарка → Un marché de Noël\n• Мы идём на рождественскую ярмарку. → Nous allons au marché de Noël.\n• Посмотри на огоньки! → Regarde les lumières !\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 2029549,
+      "sha256": "0fc5d3d8be287daa67e472ece7330918020091795d62258332f38a265b4485f3"
     },
     {
       "id": "repeto:russian-french:topic-33",
       "title": "На горнолыжном склоне — Sur les pistes de ski",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_ru_fr_double_2026-12-11_19-56-07.mp3",
+      "duration_ms": 500802,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "Тема 33 из 33: На горнолыжном склоне (Sur les pistes de ski) — 35 фраз.\n\nТы услышишь слово или предложение по-русски. Скажи то же самое по-французски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.\n\nПримеры из выпуска:\n• На горнолыжном склоне → Sur les pistes de ski\n• Мои лыжи нужно смазать. → Mes skis ont besoin d’être fartés.\n• Можете ещё заточить канты? → Vous pouvez aussi affûter les carres ?\n\nСовет: слушай снова, пока не начнёшь отвечать раньше диктора.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3627785,
+      "sha256": "1ed712f674394b4c6eec5940179dfee9a54cb06f6943580a2a68c7e9b622f507"
     },
     {
       "id": "magical_radio:ru:fr:chapter-01",
       "title": "Волшебное радио: Старый стол — La vieille table",
-      "pending_audio": true,
+      "file": "stories/magical_radio/01_chapter_01_ru_fr_2026-12-11_20-06-41.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 301860,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "История «Волшебное радио» (La radio magique). Глава 1 из 8. Брат и сестра находят старое деревянное радио на блошином рынке. Вдруг оно начинает шуметь, а золотая надпись показывает, что радио предназначено именно для них.\n\nКак устроен выпуск:\n1. Послушай всю главу по-французски — не обязательно понимать всё.\n2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-французски.\n3. Послушай главу ещё раз и проверь, сколько удалось понять.\n\nМежду частями звучит сигнал. Слушай по порядку, начиная с первой главы.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 1
+      "episode": 1,
+      "bytes": 1964806,
+      "sha256": "159355fc2000ecb94d16e538c3ef70115a6d124f537da14273c0ca67a885539e"
     },
     {
       "id": "magical_radio:ru:fr:chapter-02",
       "title": "Волшебное радио: Голос из радио — Une voix dans la radio",
-      "pending_audio": true,
+      "file": "stories/magical_radio/02_chapter_02_ru_fr_2026-12-11_20-06-41.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 273996,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "История «Волшебное радио» (La radio magique). Глава 2 из 8. Дома дети нажимают синюю кнопку. Из радио вылетает облачко с запахом корицы, а весёлый голос рассказывает о мышке с важным ключом.\n\nКак устроен выпуск:\n1. Послушай всю главу по-французски — не обязательно понимать всё.\n2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-французски.\n3. Послушай главу ещё раз и проверь, сколько удалось понять.\n\nМежду частями звучит сигнал. Слушай по порядку, начиная с первой главы.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1782577,
+      "sha256": "7e8f3d5a9386e7976843313f3786d8ff930c2d78ad063a313ed351156a032de4"
     },
     {
       "id": "magical_radio:ru:fr:chapter-03",
       "title": "Волшебное радио: Мышка под деревом — La souris sous l'arbre",
-      "pending_audio": true,
+      "file": "stories/magical_radio/03_chapter_03_ru_fr_2026-12-11_20-06-41.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 359959,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "История «Волшебное радио» (La radio magique). Глава 3 из 8. С фонариком, сыром и радио дети идут к старому дереву. Маленькая мышка соглашается на обмен, а между корнями скрывается маленькая дверь.\n\nКак устроен выпуск:\n1. Послушай всю главу по-французски — не обязательно понимать всё.\n2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-французски.\n3. Послушай главу ещё раз и проверь, сколько удалось понять.\n\nМежду частями звучит сигнал. Слушай по порядку, начиная с первой главы.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2418077,
+      "sha256": "edd0b2c9d99007ec75e2a213cb216f33d617009513d453d22d3df89241a5ac20"
     },
     {
       "id": "magical_radio:ru:fr:chapter-04",
       "title": "Волшебное радио: Лестница вниз — En descendant l'escalier",
-      "pending_audio": true,
+      "file": "stories/magical_radio/04_chapter_04_ru_fr_2026-12-11_20-06-41.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 280582,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "История «Волшебное радио» (La radio magique). Глава 4 из 8. Серебряный ключ открывает дверь. Каменные ступени ведут вниз, в библиотеку с летающими книгами, а на стенах растут светящиеся цветы.\n\nКак устроен выпуск:\n1. Послушай всю главу по-французски — не обязательно понимать всё.\n2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-французски.\n3. Послушай главу ещё раз и проверь, сколько удалось понять.\n\nМежду частями звучит сигнал. Слушай по порядку, начиная с первой главы.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 4
+      "episode": 4,
+      "bytes": 1769223,
+      "sha256": "ea91f25b0f29a05a865e9768b292fb4e80568bc5a45386a2be3be06a5308607a"
     },
     {
       "id": "magical_radio:ru:fr:chapter-05",
       "title": "Волшебное радио: Летающая книга — Le livre volant",
-      "pending_audio": true,
+      "file": "stories/magical_radio/05_chapter_05_ru_fr_2026-12-11_20-06-41.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 266918,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "История «Волшебное радио» (La radio magique). Глава 5 из 8. Золотая книга садится на плечо, а радио раскрывает заклинание, которое чинит сломанные вещи.\n\nКак устроен выпуск:\n1. Послушай всю главу по-французски — не обязательно понимать всё.\n2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-французски.\n3. Послушай главу ещё раз и проверь, сколько удалось понять.\n\nМежду частями звучит сигнал. Слушай по порядку, начиная с первой главы.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1688881,
+      "sha256": "0c669ea988722575518d8f5926b089483992ea319d8a54a388050ebbb1e63759"
     },
     {
       "id": "magical_radio:ru:fr:chapter-06",
       "title": "Волшебное радио: Первое заклинание — Le premier sort",
-      "pending_audio": true,
+      "file": "stories/magical_radio/06_chapter_06_ru_fr_2026-12-11_20-06-41.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 218842,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "История «Волшебное радио» (La radio magique). Глава 6 из 8. Пора испытать заклинание на сломанном компасе. Сработает ли оно? И кто ждёт за зелёной дверью?\n\nКак устроен выпуск:\n1. Послушай всю главу по-французски — не обязательно понимать всё.\n2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-французски.\n3. Послушай главу ещё раз и проверь, сколько удалось понять.\n\nМежду частями звучит сигнал. Слушай по порядку, начиная с первой главы.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "bytes": 1385740,
+      "sha256": "e52d6977b247f913cf46b3c665d02f6128aaed1bc9be6b47f19d6ce796fa1e68"
     },
     {
       "id": "magical_radio:ru:fr:chapter-07",
       "title": "Волшебное радио: Золотая птица — L’oiseau doré",
-      "pending_audio": true,
+      "file": "stories/magical_radio/07_chapter_07_ru_fr_2026-12-11_20-06-41.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 347711,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "История «Волшебное радио» (La radio magique). Глава 7 из 8. За дверью находится подземный сад. Золотая птица не поёт, а тикает как часы. В её крыле не хватает камешка, а радио хранит тайну.\n\nКак устроен выпуск:\n1. Послушай всю главу по-французски — не обязательно понимать всё.\n2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-французски.\n3. Послушай главу ещё раз и проверь, сколько удалось понять.\n\nМежду частями звучит сигнал. Слушай по порядку, начиная с первой главы.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2349619,
+      "sha256": "f317f3b602461c824d6a176ae615d7cec10281295fec0539d629a84f22c33f9e"
     },
     {
       "id": "magical_radio:ru:fr:chapter-08",
       "title": "Волшебное радио: Большой концерт — Le grand concert",
-      "pending_audio": true,
+      "file": "stories/magical_radio/08_chapter_08_ru_fr_2026-12-11_20-06-41.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 229328,
       "published": "2026-12-11T09:38:33+00:00",
       "description": "История «Волшебное радио» (La radio magique). Глава 8 из 8. Финал! Смогут ли дети починить золотую птицу? История заканчивается пением, танцем бабочек и обещанием нового приключения.\n\nКак устроен выпуск:\n1. Послушай всю главу по-французски — не обязательно понимать всё.\n2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-французски.\n3. Послушай главу ещё раз и проверь, сколько удалось понять.\n\nМежду частями звучит сигнал. Слушай по порядку, начиная с первой главы.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1495067,
+      "sha256": "d5bd55a91d1fa771609e5f2b0b7a1e02b8666d86919f358d928026b909605f5a"
     }
   ],
   "seasons": {

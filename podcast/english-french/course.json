@@ -101,15 +101,15 @@
     {
       "id": "repeto:english-french:topic-08",
       "title": "Clothing — Les vêtements",
-      "file": "practice/08_clothing_en_fr_double_2026-11-12_10-06-59.mp3",
-      "duration_ms": 303610,
+      "file": "practice/08_clothing_en_fr_double_2026-12-11_19-33-13.mp3",
+      "duration_ms": 303991,
       "published": "2026-11-12T09:13:45+00:00",
       "description": "Topic 8 of 30: Clothing (Les vêtements) – 29 phrases.\n\nYou hear a word or sentence in English. Say it in French during the pause, before you hear the answer. Each French phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Jumper → Le pull\n• T-shirt → Le tee-shirt\n• Shirt → La chemise\n\nTip: listen again until you can answer before the recorded voice.",
       "season": 1,
       "episode": 8,
-      "bytes": 7288206,
-      "sha256": "985070349956110f4fc56adefea40a121ab13baf84980a1fc6c6a12030a5accb",
-      "spotify_episode_id": "6iC06m30Clbpsn4mFSIpUd"
+      "spotify_episode_id": "6iC06m30Clbpsn4mFSIpUd",
+      "bytes": 1872648,
+      "sha256": "4c2e0c49ff1bc6499f403f3c3e619425d7273b9cb93af7348ee448e2e488b521"
     },
     {
       "id": "repeto:english-french:topic-09",

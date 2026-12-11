@@ -59,7 +59,9 @@
       <itunes:episode>1</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>380</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/01_greetings_ru_pl_double_2026-12-11_19-56-36.mp3" length="2327407" type="audio/mpeg" />
     </item>
     <item>
       <title>02 Числа — Liczby</title>
@@ -82,7 +84,9 @@
       <itunes:episode>2</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>357</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/02_numbers_ru_pl_double_2026-12-11_19-56-52.mp3" length="2162800" type="audio/mpeg" />
     </item>
     <item>
       <title>03 Цвета — Kolory</title>
@@ -105,7 +109,9 @@
       <itunes:episode>3</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>324</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/03_colors_ru_pl_double_2026-12-11_19-57-08.mp3" length="2047761" type="audio/mpeg" />
     </item>
     <item>
       <title>04 Животные — Zwierzęta</title>
@@ -128,7 +134,9 @@
       <itunes:episode>4</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>421</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/04_animals_ru_pl_double_2026-12-11_19-57-22.mp3" length="2456239" type="audio/mpeg" />
     </item>
     <item>
       <title>05 Семья — Rodzina</title>
@@ -151,7 +159,9 @@
       <itunes:episode>5</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>301</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/05_family_ru_pl_double_2026-12-11_19-57-42.mp3" length="1960038" type="audio/mpeg" />
     </item>
     <item>
       <title>06 Еда — Jedzenie</title>
@@ -174,7 +184,9 @@
       <itunes:episode>6</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>504</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/06_food_ru_pl_double_2026-12-11_19-57-54.mp3" length="3024455" type="audio/mpeg" />
     </item>
     <item>
       <title>07 Тело — Ciało</title>
@@ -197,7 +209,9 @@
       <itunes:episode>7</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>378</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/07_body_ru_pl_double_2026-12-11_19-58-18.mp3" length="2256252" type="audio/mpeg" />
     </item>
     <item>
       <title>08 Одежда — Ubrania</title>
@@ -220,7 +234,9 @@
       <itunes:episode>8</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>319</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/08_clothing_ru_pl_double_2026-12-11_19-58-34.mp3" length="2002310" type="audio/mpeg" />
     </item>
     <item>
       <title>09 Дома — W domu</title>
@@ -243,7 +259,9 @@
       <itunes:episode>9</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>396</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/09_home_ru_pl_double_2026-12-11_19-58-42.mp3" length="2370171" type="audio/mpeg" />
     </item>
     <item>
       <title>10 Школа — Szkoła</title>
@@ -266,7 +284,9 @@
       <itunes:episode>10</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>444</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/10_school_ru_pl_double_2026-12-11_19-59-00.mp3" length="2787868" type="audio/mpeg" />
     </item>
     <item>
       <title>11 Погода — Pogoda</title>
@@ -289,7 +309,9 @@
       <itunes:episode>11</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>263</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/11_weather_ru_pl_double_2026-12-11_19-59-20.mp3" length="1611059" type="audio/mpeg" />
     </item>
     <item>
       <title>12 Времена года — Pory roku</title>
@@ -312,7 +334,9 @@
       <itunes:episode>12</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>210</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/12_seasons_ru_pl_double_2026-12-11_19-59-31.mp3" length="1369366" type="audio/mpeg" />
     </item>
     <item>
       <title>13 Дни и время — Dni i czas</title>
@@ -335,7 +359,9 @@
       <itunes:episode>13</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>317</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/13_days_and_time_ru_pl_double_2026-12-11_19-59-40.mp3" length="1998751" type="audio/mpeg" />
     </item>
     <item>
       <title>14 Игрушки и игры — Zabawki i zabawa</title>
@@ -358,7 +384,9 @@
       <itunes:episode>14</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>381</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/14_toys_and_play_ru_pl_double_2026-12-11_19-59-53.mp3" length="2441199" type="audio/mpeg" />
     </item>
     <item>
       <title>15 Спорт и занятия — Sport i zajęcia</title>
@@ -381,7 +409,9 @@
       <itunes:episode>15</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>289</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/15_sports_and_activities_ru_pl_double_2026-12-11_20-00-09.mp3" length="1879242" type="audio/mpeg" />
     </item>
     <item>
       <title>16 Я хочу и мне нужно — Chcę i potrzebuję</title>
@@ -404,7 +434,9 @@
       <itunes:episode>16</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>331</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/16_i_want_i_need_ru_pl_double_2026-12-11_20-00-22.mp3" length="2206536" type="audio/mpeg" />
     </item>
     <item>
       <title>17 Где это? — Gdzie jest?</title>
@@ -427,7 +459,9 @@
       <itunes:episode>17</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>320</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/17_where_is_ru_pl_double_2026-12-11_20-00-37.mp3" length="2075547" type="audio/mpeg" />
     </item>
     <item>
       <title>18 Чувства и эмоции — Uczucia i emocje</title>
@@ -450,7 +484,9 @@
       <itunes:episode>18</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>313</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/18_feelings_and_emotions_ru_pl_double_2026-12-11_20-00-50.mp3" length="1990433" type="audio/mpeg" />
     </item>
     <item>
       <title>19 Транспорт — Środki transportu</title>
@@ -473,7 +509,9 @@
       <itunes:episode>19</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>277</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/19_transport_ru_pl_double_2026-12-11_20-01-04.mp3" length="1746043" type="audio/mpeg" />
     </item>
     <item>
       <title>20 Природа — Przyroda</title>
@@ -496,7 +534,9 @@
       <itunes:episode>20</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>280</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/20_nature_ru_pl_double_2026-12-11_20-01-15.mp3" length="1701226" type="audio/mpeg" />
     </item>
     <item>
       <title>21 Праздники — Święta i uroczystości</title>
@@ -519,7 +559,9 @@
       <itunes:episode>21</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>271</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/21_holidays_and_celebrations_ru_pl_double_2026-12-11_20-01-27.mp3" length="1777453" type="audio/mpeg" />
     </item>
     <item>
       <title>22 Распорядок дня — Codzienne czynności</title>
@@ -542,7 +584,9 @@
       <itunes:episode>22</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>320</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/22_daily_routine_ru_pl_double_2026-12-11_20-01-38.mp3" length="2098279" type="audio/mpeg" />
     </item>
     <item>
       <title>23 Вопросы и просьбы — Pytania i prośby</title>
@@ -565,7 +609,9 @@
       <itunes:episode>23</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>283</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/23_asking_and_requests_ru_pl_double_2026-12-11_20-01-51.mp3" length="1787504" type="audio/mpeg" />
     </item>
     <item>
       <title>24 Противоположности — Przeciwieństwa</title>
@@ -588,7 +634,9 @@
       <itunes:episode>24</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>295</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/24_opposites_ru_pl_double_2026-12-11_20-02-02.mp3" length="1768898" type="audio/mpeg" />
     </item>
     <item>
       <title>25 Действия и глаголы — Czynności i czasowniki</title>
@@ -611,7 +659,9 @@
       <itunes:episode>25</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>434</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/25_actions_and_verbs_ru_pl_double_2026-12-11_20-02-15.mp3" length="2692579" type="audio/mpeg" />
     </item>
     <item>
       <title>26 Места в городе — Miejsca w mieście</title>
@@ -634,7 +684,9 @@
       <itunes:episode>26</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>260</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/26_places_in_town_ru_pl_double_2026-12-11_20-02-33.mp3" length="1672254" type="audio/mpeg" />
     </item>
     <item>
       <title>27 Техника — Technologia</title>
@@ -657,7 +709,9 @@
       <itunes:episode>27</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>254</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/27_technology_ru_pl_double_2026-12-11_20-02-44.mp3" length="1641420" type="audio/mpeg" />
     </item>
     <item>
       <title>28 Музыка и искусство — Muzyka i sztuka</title>
@@ -680,7 +734,9 @@
       <itunes:episode>28</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>251</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/28_music_and_art_ru_pl_double_2026-12-11_20-02-54.mp3" length="1578716" type="audio/mpeg" />
     </item>
     <item>
       <title>29 Вежливые слова — Zwroty grzecznościowe</title>
@@ -703,7 +759,9 @@
       <itunes:episode>29</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>180</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/29_polite_phrases_ru_pl_double_2026-12-11_20-03-05.mp3" length="1113148" type="audio/mpeg" />
     </item>
     <item>
       <title>30 Повторение — Powtórka</title>
@@ -726,7 +784,9 @@
       <itunes:episode>30</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>133</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/30_review_and_recap_ru_pl_double_2026-12-11_20-03-12.mp3" length="904294" type="audio/mpeg" />
     </item>
     <item>
       <title>31 Зима уже здесь! — Zima już tu jest!</title>
@@ -749,7 +809,9 @@
       <itunes:episode>31</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>308</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/31_winter_is_here_ru_pl_double_2026-12-11_20-03-18.mp3" length="2121555" type="audio/mpeg" />
     </item>
     <item>
       <title>32 На рождественской ярмарке — Na jarmarku bożonarodzeniowym</title>
@@ -772,7 +834,9 @@
       <itunes:episode>32</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>294</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/32_at_the_christmas_market_ru_pl_double_2026-12-11_20-03-29.mp3" length="2038025" type="audio/mpeg" />
     </item>
     <item>
       <title>33 На горнолыжном склоне — Na stoku</title>
@@ -795,7 +859,9 @@
       <itunes:episode>33</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>513</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/practice/33_on_the_slopes_ru_pl_double_2026-12-11_20-03-40.mp3" length="3808196" type="audio/mpeg" />
     </item>
     <item>
       <title>01 Волшебное радио: Старый стол — Stary stół</title>
@@ -816,8 +882,10 @@
       <itunes:episode>1</itunes:episode>
       <itunes:season>2</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>306</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://repeto.stream/russian-polish/images/stories/magical_radio/cover-fe68de28.jpeg" />
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/stories/magical_radio/01_chapter_01_ru_pl_2026-12-11_20-08-09.mp3" length="2084987" type="audio/mpeg" />
     </item>
     <item>
       <title>02 Волшебное радио: Голос из радио — Głos z radia</title>
@@ -838,8 +906,10 @@
       <itunes:episode>2</itunes:episode>
       <itunes:season>2</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>276</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://repeto.stream/russian-polish/images/stories/magical_radio/cover-fe68de28.jpeg" />
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/stories/magical_radio/02_chapter_02_ru_pl_2026-12-11_20-08-09.mp3" length="1862991" type="audio/mpeg" />
     </item>
     <item>
       <title>03 Волшебное радио: Мышка под деревом — Mysz pod drzewem</title>
@@ -860,8 +930,10 @@
       <itunes:episode>3</itunes:episode>
       <itunes:season>2</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>344</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://repeto.stream/russian-polish/images/stories/magical_radio/cover-fe68de28.jpeg" />
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/stories/magical_radio/03_chapter_03_ru_pl_2026-12-11_20-08-09.mp3" length="2340769" type="audio/mpeg" />
     </item>
     <item>
       <title>04 Волшебное радио: Лестница вниз — Schody w dół</title>
@@ -882,8 +954,10 @@
       <itunes:episode>4</itunes:episode>
       <itunes:season>2</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>280</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://repeto.stream/russian-polish/images/stories/magical_radio/cover-fe68de28.jpeg" />
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/stories/magical_radio/04_chapter_04_ru_pl_2026-12-11_20-08-09.mp3" length="1843148" type="audio/mpeg" />
     </item>
     <item>
       <title>05 Волшебное радио: Летающая книга — Latająca książka</title>
@@ -904,8 +978,10 @@
       <itunes:episode>5</itunes:episode>
       <itunes:season>2</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>269</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://repeto.stream/russian-polish/images/stories/magical_radio/cover-fe68de28.jpeg" />
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/stories/magical_radio/05_chapter_05_ru_pl_2026-12-11_20-08-09.mp3" length="1799909" type="audio/mpeg" />
     </item>
     <item>
       <title>06 Волшебное радио: Первое заклинание — Pierwsze zaklęcie</title>
@@ -926,8 +1002,10 @@
       <itunes:episode>6</itunes:episode>
       <itunes:season>2</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>222</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://repeto.stream/russian-polish/images/stories/magical_radio/cover-fe68de28.jpeg" />
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/stories/magical_radio/06_chapter_06_ru_pl_2026-12-11_20-08-09.mp3" length="1459556" type="audio/mpeg" />
     </item>
     <item>
       <title>07 Волшебное радио: Золотая птица — Złoty ptak</title>
@@ -948,8 +1026,10 @@
       <itunes:episode>7</itunes:episode>
       <itunes:season>2</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>360</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://repeto.stream/russian-polish/images/stories/magical_radio/cover-fe68de28.jpeg" />
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/stories/magical_radio/07_chapter_07_ru_pl_2026-12-11_20-08-09.mp3" length="2529450" type="audio/mpeg" />
     </item>
     <item>
       <title>08 Волшебное радио: Большой концерт — Wielki koncert</title>
@@ -970,8 +1050,10 @@
       <itunes:episode>8</itunes:episode>
       <itunes:season>2</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>232</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://repeto.stream/russian-polish/images/stories/magical_radio/cover-fe68de28.jpeg" />
+      <enclosure url="https://audio.repeto.stream/russian-polish/audio/stories/magical_radio/08_chapter_08_ru_pl_2026-12-11_20-08-09.mp3" length="1599519" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
