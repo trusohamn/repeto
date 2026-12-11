@@ -1,0 +1,977 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Repeto.stream – Я учу английский</title>
+    <link>https://repeto.stream/russian-english/</link>
+    <description>Учи английский: слушай и говори с подсказками на русском. Repeto.stream — аудиокурс для начинающих любого возраста: детей, родителей, бабушек, дедушек и всех, кто хочет начать учить английский. Предварительные знания и учебник не нужны.
+
+Как это работает: ты слышишь слово или предложение по-русски, а затем во время паузы пробуешь сказать то же самое по-английски. После этого ответ звучит дважды, с паузами для повторения.
+
+Что входит в курс:
+• Фразы: 33 короткие темы — от приветствий и чисел до еды, чувств и повседневных ситуаций.
+• История «Волшебное радио» (The Magical Radio): по одной главе в каждом выпуске. Сначала слушай главу по-английски, затем тренируй слова и слушай главу ещё раз.
+• Новые истории уже в работе. Подпишись на подкаст, чтобы не пропустить выпуски.
+
+Как заниматься:
+• Начни с первого выпуска с фразами и слушай по порядку.
+• Отвечай вслух во время пауз — попробуй вспомнить слова самостоятельно.
+• Слушай выпуск снова, пока не начнёшь отвечать раньше диктора.
+• Фоновое прослушивание помогает привыкнуть к звукам и ритму языка. Занимайся и активно: повторяй и отвечай во время пауз.
+
+Нравится такой формат? У Repeto.stream есть курсы и для других языков с такой же структурой. Ищи Repeto.stream в своём приложении для подкастов.
+
+Напиши нам! Предложения новых языков, исправления и идеи для историй приветствуются: repeto.stream@gmail.com
+
+Голоса созданы с помощью ИИ (Microsoft Azure).
+
+Все эпизоды и тексты: https://repeto.stream/russian-english/</description>
+    <language>ru</language>
+    <itunes:author>Repeto.stream</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:owner>
+      <itunes:name>Repeto.stream</itunes:name>
+      <itunes:email>repeto.stream@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://repeto.stream/russian-english/cover-45cab246.jpeg" />
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning" />
+    </itunes:category>
+    <atom:link href="https://repeto.stream/russian-english/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>01 Приветствия — Greetings</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-01.html</link>
+      <description>Тема 1 из 33: Приветствия (Greetings) — 36 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Привет! → Hi!
+• Доброе утро! → Good morning!
+• Добрый день! → Good afternoon!
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-01.html</description>
+      <content:encoded>&lt;p&gt;Тема 1 из 33: Приветствия (Greetings) — 36 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Привет! → Hi!&lt;/li&gt;&lt;li&gt;Доброе утро! → Good morning!&lt;/li&gt;&lt;li&gt;Добрый день! → Good afternoon!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-01.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-01.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-01</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>02 Числа — Numbers</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-02.html</link>
+      <description>Тема 2 из 33: Числа (Numbers) — 35 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Один → One
+• Два → Two
+• Три → Three
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-02.html</description>
+      <content:encoded>&lt;p&gt;Тема 2 из 33: Числа (Numbers) — 35 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Один → One&lt;/li&gt;&lt;li&gt;Два → Two&lt;/li&gt;&lt;li&gt;Три → Three&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-02.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-02.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-02</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>03 Цвета — Colors</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-03.html</link>
+      <description>Тема 3 из 33: Цвета (Colors) — 29 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Красный → Red
+• Синий → Blue
+• Жёлтый → Yellow
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-03.html</description>
+      <content:encoded>&lt;p&gt;Тема 3 из 33: Цвета (Colors) — 29 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Красный → Red&lt;/li&gt;&lt;li&gt;Синий → Blue&lt;/li&gt;&lt;li&gt;Жёлтый → Yellow&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-03.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-03.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-03</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>04 Животные — Animals</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-04.html</link>
+      <description>Тема 4 из 33: Животные (Animals) — 42 фразы.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Собака → Dog
+• Кошка → Cat
+• Птица → Bird
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-04.html</description>
+      <content:encoded>&lt;p&gt;Тема 4 из 33: Животные (Animals) — 42 фразы.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Собака → Dog&lt;/li&gt;&lt;li&gt;Кошка → Cat&lt;/li&gt;&lt;li&gt;Птица → Bird&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-04.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-04.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-04</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>05 Семья — Family</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-05.html</link>
+      <description>Тема 5 из 33: Семья (Family) — 26 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Мама → Mum
+• Папа → Dad
+• Сестра → Sister
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-05.html</description>
+      <content:encoded>&lt;p&gt;Тема 5 из 33: Семья (Family) — 26 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Мама → Mum&lt;/li&gt;&lt;li&gt;Папа → Dad&lt;/li&gt;&lt;li&gt;Сестра → Sister&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-05.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-05.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-05</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>06 Еда — Food</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-06.html</link>
+      <description>Тема 6 из 33: Еда (Food) — 49 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Хлеб → Bread
+• Молоко → Milk
+• Яйцо → Egg
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-06.html</description>
+      <content:encoded>&lt;p&gt;Тема 6 из 33: Еда (Food) — 49 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Хлеб → Bread&lt;/li&gt;&lt;li&gt;Молоко → Milk&lt;/li&gt;&lt;li&gt;Яйцо → Egg&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-06.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-06.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-06</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>07 Тело — Body</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-07.html</link>
+      <description>Тема 7 из 33: Тело (Body) — 37 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Голова → Head
+• Волосы → Hair
+• Глаз → Eye
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-07.html</description>
+      <content:encoded>&lt;p&gt;Тема 7 из 33: Тело (Body) — 37 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Голова → Head&lt;/li&gt;&lt;li&gt;Волосы → Hair&lt;/li&gt;&lt;li&gt;Глаз → Eye&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-07.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-07.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-07</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>08 Одежда — Clothing</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-08.html</link>
+      <description>Тема 8 из 33: Одежда (Clothing) — 29 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Свитер → Jumper
+• Футболка → T-shirt
+• Рубашка → Shirt
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-08.html</description>
+      <content:encoded>&lt;p&gt;Тема 8 из 33: Одежда (Clothing) — 29 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Свитер → Jumper&lt;/li&gt;&lt;li&gt;Футболка → T-shirt&lt;/li&gt;&lt;li&gt;Рубашка → Shirt&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-08.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-08.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-08</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>09 Дома — Home</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-09.html</link>
+      <description>Тема 9 из 33: Дома (Home) — 38 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Дом → House
+• Квартира → Flat
+• Комната → Room
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-09.html</description>
+      <content:encoded>&lt;p&gt;Тема 9 из 33: Дома (Home) — 38 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Дом → House&lt;/li&gt;&lt;li&gt;Квартира → Flat&lt;/li&gt;&lt;li&gt;Комната → Room&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-09.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-09.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-09</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>9</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>10 Школа — School</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-10.html</link>
+      <description>Тема 10 из 33: Школа (School) — 41 фраза.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Школа → School
+• Класс → Classroom
+• Учитель → Teacher
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-10.html</description>
+      <content:encoded>&lt;p&gt;Тема 10 из 33: Школа (School) — 41 фраза.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Школа → School&lt;/li&gt;&lt;li&gt;Класс → Classroom&lt;/li&gt;&lt;li&gt;Учитель → Teacher&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-10.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-10.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-10</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>10</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11 Погода — Weather</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-11.html</link>
+      <description>Тема 11 из 33: Погода (Weather) — 25 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Погода → Weather
+• Солнце → Sun
+• Дождь → Rain
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-11.html</description>
+      <content:encoded>&lt;p&gt;Тема 11 из 33: Погода (Weather) — 25 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Погода → Weather&lt;/li&gt;&lt;li&gt;Солнце → Sun&lt;/li&gt;&lt;li&gt;Дождь → Rain&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-11.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-11.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-11</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>11</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12 Времена года — Seasons</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-12.html</link>
+      <description>Тема 12 из 33: Времена года (Seasons) — 18 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Весна → Spring
+• Лето → Summer
+• Осень → Autumn
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-12.html</description>
+      <content:encoded>&lt;p&gt;Тема 12 из 33: Времена года (Seasons) — 18 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Весна → Spring&lt;/li&gt;&lt;li&gt;Лето → Summer&lt;/li&gt;&lt;li&gt;Осень → Autumn&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-12.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-12.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-12</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>12</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>13 Дни и время — Days and Time</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-13.html</link>
+      <description>Тема 13 из 33: Дни и время (Days and Time) — 29 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Понедельник → Monday
+• Вторник → Tuesday
+• Среда → Wednesday
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-13.html</description>
+      <content:encoded>&lt;p&gt;Тема 13 из 33: Дни и время (Days and Time) — 29 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Понедельник → Monday&lt;/li&gt;&lt;li&gt;Вторник → Tuesday&lt;/li&gt;&lt;li&gt;Среда → Wednesday&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-13.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-13.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-13</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>13</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>14 Игрушки и игры — Toys and Play</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-14.html</link>
+      <description>Тема 14 из 33: Игрушки и игры (Toys and Play) — 34 фразы.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Игрушка → Toy
+• Мяч → Ball
+• Кукла → Doll
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-14.html</description>
+      <content:encoded>&lt;p&gt;Тема 14 из 33: Игрушки и игры (Toys and Play) — 34 фразы.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Игрушка → Toy&lt;/li&gt;&lt;li&gt;Мяч → Ball&lt;/li&gt;&lt;li&gt;Кукла → Doll&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-14.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-14.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-14</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>14</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>15 Спорт и занятия — Sports and Activities</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-15.html</link>
+      <description>Тема 15 из 33: Спорт и занятия (Sports and Activities) — 25 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Футбол → Football
+• Плавание → Swimming
+• Езда на велосипеде → Cycling
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-15.html</description>
+      <content:encoded>&lt;p&gt;Тема 15 из 33: Спорт и занятия (Sports and Activities) — 25 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Футбол → Football&lt;/li&gt;&lt;li&gt;Плавание → Swimming&lt;/li&gt;&lt;li&gt;Езда на велосипеде → Cycling&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-15.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-15.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-15</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>15</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>16 Я хочу и мне нужно — I want and I need</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-16.html</link>
+      <description>Тема 16 из 33: Я хочу и мне нужно (I want and I need) — 28 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Я хочу выйти на улицу. → I want to go outside.
+• Я хочу мяч. → I want a ball.
+• Я хочу есть. → I want to eat.
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-16.html</description>
+      <content:encoded>&lt;p&gt;Тема 16 из 33: Я хочу и мне нужно (I want and I need) — 28 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Я хочу выйти на улицу. → I want to go outside.&lt;/li&gt;&lt;li&gt;Я хочу мяч. → I want a ball.&lt;/li&gt;&lt;li&gt;Я хочу есть. → I want to eat.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-16.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-16.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-16</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>16</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>17 Где это? — Where is it?</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-17.html</link>
+      <description>Тема 17 из 33: Где это? (Where is it?) — 28 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Где мишка? → Where is the teddy bear?
+• Где мой телефон? → Where is my phone?
+• Где моя сумка? → Where is my bag?
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-17.html</description>
+      <content:encoded>&lt;p&gt;Тема 17 из 33: Где это? (Where is it?) — 28 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Где мишка? → Where is the teddy bear?&lt;/li&gt;&lt;li&gt;Где мой телефон? → Where is my phone?&lt;/li&gt;&lt;li&gt;Где моя сумка? → Where is my bag?&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-17.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-17.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-17</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>17</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>18 Чувства и эмоции — Feelings and Emotions</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-18.html</link>
+      <description>Тема 18 из 33: Чувства и эмоции (Feelings and Emotions) — 28 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Весёлый → Happy
+• Грустный → Sad
+• Сердитый → Angry
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-18.html</description>
+      <content:encoded>&lt;p&gt;Тема 18 из 33: Чувства и эмоции (Feelings and Emotions) — 28 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Весёлый → Happy&lt;/li&gt;&lt;li&gt;Грустный → Sad&lt;/li&gt;&lt;li&gt;Сердитый → Angry&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-18.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-18.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-18</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>18</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>19 Транспорт — Transport</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-19.html</link>
+      <description>Тема 19 из 33: Транспорт (Transport) — 25 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Машина → Car
+• Автобус → Bus
+• Поезд → Train
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-19.html</description>
+      <content:encoded>&lt;p&gt;Тема 19 из 33: Транспорт (Transport) — 25 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Машина → Car&lt;/li&gt;&lt;li&gt;Автобус → Bus&lt;/li&gt;&lt;li&gt;Поезд → Train&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-19.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-19.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-19</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>19</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20 Природа — Nature</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-20.html</link>
+      <description>Тема 20 из 33: Природа (Nature) — 27 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Лес → Forest
+• Море → Sea
+• Озеро → Lake
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-20.html</description>
+      <content:encoded>&lt;p&gt;Тема 20 из 33: Природа (Nature) — 27 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Лес → Forest&lt;/li&gt;&lt;li&gt;Море → Sea&lt;/li&gt;&lt;li&gt;Озеро → Lake&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-20.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-20.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-20</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>20</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21 Праздники — Holidays and Celebrations</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-21.html</link>
+      <description>Тема 21 из 33: Праздники (Holidays and Celebrations) — 23 фразы.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• День рождения → Birthday
+• С днём рождения! → Happy birthday!
+• Рождество → Christmas
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-21.html</description>
+      <content:encoded>&lt;p&gt;Тема 21 из 33: Праздники (Holidays and Celebrations) — 23 фразы.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;День рождения → Birthday&lt;/li&gt;&lt;li&gt;С днём рождения! → Happy birthday!&lt;/li&gt;&lt;li&gt;Рождество → Christmas&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-21.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-21.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-21</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>21</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22 Распорядок дня — Daily Routine</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-22.html</link>
+      <description>Тема 22 из 33: Распорядок дня (Daily Routine) — 28 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Просыпаться → Wake up
+• Вставать → Get up
+• Чистить зубы → Brush your teeth
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-22.html</description>
+      <content:encoded>&lt;p&gt;Тема 22 из 33: Распорядок дня (Daily Routine) — 28 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Просыпаться → Wake up&lt;/li&gt;&lt;li&gt;Вставать → Get up&lt;/li&gt;&lt;li&gt;Чистить зубы → Brush your teeth&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-22.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-22.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-22</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>22</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23 Вопросы и просьбы — Asking and Requests</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-23.html</link>
+      <description>Тема 23 из 33: Вопросы и просьбы (Asking and Requests) — 26 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Ты можешь мне помочь? → Can you help me?
+• Помогите! → Help!
+• Пожалуйста! → Please!
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-23.html</description>
+      <content:encoded>&lt;p&gt;Тема 23 из 33: Вопросы и просьбы (Asking and Requests) — 26 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ты можешь мне помочь? → Can you help me?&lt;/li&gt;&lt;li&gt;Помогите! → Help!&lt;/li&gt;&lt;li&gt;Пожалуйста! → Please!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-23.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-23.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-23</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>23</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24 Противоположности — Opposites</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-24.html</link>
+      <description>Тема 24 из 33: Противоположности (Opposites) — 28 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Большой → Big
+• Маленький → Small
+• Длинный → Long
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-24.html</description>
+      <content:encoded>&lt;p&gt;Тема 24 из 33: Противоположности (Opposites) — 28 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Большой → Big&lt;/li&gt;&lt;li&gt;Маленький → Small&lt;/li&gt;&lt;li&gt;Длинный → Long&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-24.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-24.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-24</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>24</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25 Действия и глаголы — Actions and Verbs</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-25.html</link>
+      <description>Тема 25 из 33: Действия и глаголы (Actions and Verbs) — 41 фраза.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Идти → Walk
+• Бегать → Run
+• Прыгать → Jump
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-25.html</description>
+      <content:encoded>&lt;p&gt;Тема 25 из 33: Действия и глаголы (Actions and Verbs) — 41 фраза.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Идти → Walk&lt;/li&gt;&lt;li&gt;Бегать → Run&lt;/li&gt;&lt;li&gt;Прыгать → Jump&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-25.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-25.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-25</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>25</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26 Места в городе — Places in Town</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-26.html</link>
+      <description>Тема 26 из 33: Места в городе (Places in Town) — 23 фразы.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Парк → Park
+• Детская площадка → Playground
+• Магазин → Shop
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-26.html</description>
+      <content:encoded>&lt;p&gt;Тема 26 из 33: Места в городе (Places in Town) — 23 фразы.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Парк → Park&lt;/li&gt;&lt;li&gt;Детская площадка → Playground&lt;/li&gt;&lt;li&gt;Магазин → Shop&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-26.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-26.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-26</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>26</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>27 Техника — Technology</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-27.html</link>
+      <description>Тема 27 из 33: Техника (Technology) — 22 фразы.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Телефон → Phone
+• Мобильный телефон → Mobile phone
+• Компьютер → Computer
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-27.html</description>
+      <content:encoded>&lt;p&gt;Тема 27 из 33: Техника (Technology) — 22 фразы.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Телефон → Phone&lt;/li&gt;&lt;li&gt;Мобильный телефон → Mobile phone&lt;/li&gt;&lt;li&gt;Компьютер → Computer&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-27.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-27.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-27</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>27</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>28 Музыка и искусство — Music and Art</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-28.html</link>
+      <description>Тема 28 из 33: Музыка и искусство (Music and Art) — 23 фразы.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Музыка → Music
+• Песня → Song
+• Танцы → Dancing
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-28.html</description>
+      <content:encoded>&lt;p&gt;Тема 28 из 33: Музыка и искусство (Music and Art) — 23 фразы.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Музыка → Music&lt;/li&gt;&lt;li&gt;Песня → Song&lt;/li&gt;&lt;li&gt;Танцы → Dancing&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-28.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-28.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-28</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>28</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>29 Вежливые слова — Polite Phrases</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-29.html</link>
+      <description>Тема 29 из 33: Вежливые слова (Polite Phrases) — 17 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Пожалуйста. → Please.
+• Спасибо! → Thank you!
+• Большое спасибо! → Thank you very much!
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-29.html</description>
+      <content:encoded>&lt;p&gt;Тема 29 из 33: Вежливые слова (Polite Phrases) — 17 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Пожалуйста. → Please.&lt;/li&gt;&lt;li&gt;Спасибо! → Thank you!&lt;/li&gt;&lt;li&gt;Большое спасибо! → Thank you very much!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-29.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-29.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-29</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>29</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>30 Повторение — Review and Recap</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-30.html</link>
+      <description>Тема 30 из 33: Повторение (Review and Recap) — 11 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Молодец! → Well done!
+• Ты учишь новый язык! → You are learning a new language!
+• Давай потренируемся! → Let's practise!
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-30.html</description>
+      <content:encoded>&lt;p&gt;Тема 30 из 33: Повторение (Review and Recap) — 11 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Молодец! → Well done!&lt;/li&gt;&lt;li&gt;Ты учишь новый язык! → You are learning a new language!&lt;/li&gt;&lt;li&gt;Давай потренируемся! → Let&amp;#x27;s practise!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-30.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-30.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-30</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>30</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>31 Зима уже здесь! — Winter Is Here!</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-31.html</link>
+      <description>Тема 31 из 33: Зима уже здесь! (Winter Is Here!) — 24 фразы.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Зима уже наступила! → Winter is here!
+• На улице холодно. → It's cold outside.
+• Идёт снег. → It's snowing.
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-31.html</description>
+      <content:encoded>&lt;p&gt;Тема 31 из 33: Зима уже здесь! (Winter Is Here!) — 24 фразы.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Зима уже наступила! → Winter is here!&lt;/li&gt;&lt;li&gt;На улице холодно. → It&amp;#x27;s cold outside.&lt;/li&gt;&lt;li&gt;Идёт снег. → It&amp;#x27;s snowing.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-31.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-31.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-31</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>31</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>32 На рождественской ярмарке — At the Christmas Market</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-32.html</link>
+      <description>Тема 32 из 33: На рождественской ярмарке (At the Christmas Market) — 23 фразы.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• Рождественская ярмарка → A Christmas market
+• Мы идём на рождественскую ярмарку. → We're going to the Christmas market.
+• Посмотри на огоньки! → Look at the lights!
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-32.html</description>
+      <content:encoded>&lt;p&gt;Тема 32 из 33: На рождественской ярмарке (At the Christmas Market) — 23 фразы.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Рождественская ярмарка → A Christmas market&lt;/li&gt;&lt;li&gt;Мы идём на рождественскую ярмарку. → We&amp;#x27;re going to the Christmas market.&lt;/li&gt;&lt;li&gt;Посмотри на огоньки! → Look at the lights!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-32.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-32.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-32</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>32</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>33 На горнолыжном склоне — On the Slopes</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-1-episode-33.html</link>
+      <description>Тема 33 из 33: На горнолыжном склоне (On the Slopes) — 35 фраз.
+
+Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.
+
+Примеры из выпуска:
+• На горнолыжном склоне → On the Slopes
+• Мои лыжи нужно смазать. → My skis need waxing.
+• Можете ещё заточить канты? → Can you sharpen the edges too?
+
+Совет: слушай снова, пока не начнёшь отвечать раньше диктора.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-1-episode-33.html</description>
+      <content:encoded>&lt;p&gt;Тема 33 из 33: На горнолыжном склоне (On the Slopes) — 35 фраз.&lt;/p&gt;&lt;p&gt;Ты услышишь слово или предложение по-русски. Скажи то же самое по-английски во время паузы, прежде чем прозвучит ответ. Каждая фраза на изучаемом языке звучит дважды: слушай и повторяй.&lt;/p&gt;&lt;p&gt;Примеры из выпуска:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;На горнолыжном склоне → On the Slopes&lt;/li&gt;&lt;li&gt;Мои лыжи нужно смазать. → My skis need waxing.&lt;/li&gt;&lt;li&gt;Можете ещё заточить канты? → Can you sharpen the edges too?&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Совет: слушай снова, пока не начнёшь отвечать раньше диктора.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-1-episode-33.html"&gt;https://repeto.stream/russian-english/transcripts/season-1-episode-33.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">repeto:russian-english:topic-33</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>33</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>01 Волшебное радио: Старый стол — The Old Table</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-2-episode-01.html</link>
+      <description>История «Волшебное радио» (The Magical Radio). Глава 1 из 8. Брат и сестра находят старое деревянное радио на блошином рынке. Вдруг оно начинает шуметь, а золотая надпись показывает, что радио предназначено именно для них.
+
+Как устроен выпуск:
+1. Послушай всю главу по-английски — не обязательно понимать всё.
+2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.
+3. Послушай главу ещё раз и проверь, сколько удалось понять.
+
+Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-2-episode-01.html</description>
+      <content:encoded>&lt;p&gt;История «Волшебное радио» (The Magical Radio). Глава 1 из 8. Брат и сестра находят старое деревянное радио на блошином рынке. Вдруг оно начинает шуметь, а золотая надпись показывает, что радио предназначено именно для них.&lt;/p&gt;&lt;p&gt;Как устроен выпуск:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Послушай всю главу по-английски — не обязательно понимать всё.&lt;/li&gt;&lt;li&gt;Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.&lt;/li&gt;&lt;li&gt;Послушай главу ещё раз и проверь, сколько удалось понять.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-2-episode-01.html"&gt;https://repeto.stream/russian-english/transcripts/season-2-episode-01.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">magical_radio:ru:en:chapter-01</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>2</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://repeto.stream/russian-english/images/stories/magical_radio/cover-fe68de28.jpeg" />
+    </item>
+    <item>
+      <title>02 Волшебное радио: Голос из радио — A Voice from the Radio</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-2-episode-02.html</link>
+      <description>История «Волшебное радио» (The Magical Radio). Глава 2 из 8. Дома дети нажимают синюю кнопку. Из радио вылетает облачко с запахом корицы, а весёлый голос рассказывает о мышке с важным ключом.
+
+Как устроен выпуск:
+1. Послушай всю главу по-английски — не обязательно понимать всё.
+2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.
+3. Послушай главу ещё раз и проверь, сколько удалось понять.
+
+Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-2-episode-02.html</description>
+      <content:encoded>&lt;p&gt;История «Волшебное радио» (The Magical Radio). Глава 2 из 8. Дома дети нажимают синюю кнопку. Из радио вылетает облачко с запахом корицы, а весёлый голос рассказывает о мышке с важным ключом.&lt;/p&gt;&lt;p&gt;Как устроен выпуск:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Послушай всю главу по-английски — не обязательно понимать всё.&lt;/li&gt;&lt;li&gt;Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.&lt;/li&gt;&lt;li&gt;Послушай главу ещё раз и проверь, сколько удалось понять.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-2-episode-02.html"&gt;https://repeto.stream/russian-english/transcripts/season-2-episode-02.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">magical_radio:ru:en:chapter-02</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>2</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://repeto.stream/russian-english/images/stories/magical_radio/cover-fe68de28.jpeg" />
+    </item>
+    <item>
+      <title>03 Волшебное радио: Мышка под деревом — A Mouse under the Tree</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-2-episode-03.html</link>
+      <description>История «Волшебное радио» (The Magical Radio). Глава 3 из 8. С фонариком, сыром и радио дети идут к старому дереву. Маленькая мышка соглашается на обмен, а между корнями скрывается маленькая дверь.
+
+Как устроен выпуск:
+1. Послушай всю главу по-английски — не обязательно понимать всё.
+2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.
+3. Послушай главу ещё раз и проверь, сколько удалось понять.
+
+Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-2-episode-03.html</description>
+      <content:encoded>&lt;p&gt;История «Волшебное радио» (The Magical Radio). Глава 3 из 8. С фонариком, сыром и радио дети идут к старому дереву. Маленькая мышка соглашается на обмен, а между корнями скрывается маленькая дверь.&lt;/p&gt;&lt;p&gt;Как устроен выпуск:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Послушай всю главу по-английски — не обязательно понимать всё.&lt;/li&gt;&lt;li&gt;Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.&lt;/li&gt;&lt;li&gt;Послушай главу ещё раз и проверь, сколько удалось понять.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-2-episode-03.html"&gt;https://repeto.stream/russian-english/transcripts/season-2-episode-03.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">magical_radio:ru:en:chapter-03</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>2</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://repeto.stream/russian-english/images/stories/magical_radio/cover-fe68de28.jpeg" />
+    </item>
+    <item>
+      <title>04 Волшебное радио: Лестница вниз — Down the Stairs</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-2-episode-04.html</link>
+      <description>История «Волшебное радио» (The Magical Radio). Глава 4 из 8. Серебряный ключ открывает дверь. Каменные ступени ведут вниз, в библиотеку с летающими книгами, а на стенах растут светящиеся цветы.
+
+Как устроен выпуск:
+1. Послушай всю главу по-английски — не обязательно понимать всё.
+2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.
+3. Послушай главу ещё раз и проверь, сколько удалось понять.
+
+Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-2-episode-04.html</description>
+      <content:encoded>&lt;p&gt;История «Волшебное радио» (The Magical Radio). Глава 4 из 8. Серебряный ключ открывает дверь. Каменные ступени ведут вниз, в библиотеку с летающими книгами, а на стенах растут светящиеся цветы.&lt;/p&gt;&lt;p&gt;Как устроен выпуск:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Послушай всю главу по-английски — не обязательно понимать всё.&lt;/li&gt;&lt;li&gt;Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.&lt;/li&gt;&lt;li&gt;Послушай главу ещё раз и проверь, сколько удалось понять.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-2-episode-04.html"&gt;https://repeto.stream/russian-english/transcripts/season-2-episode-04.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">magical_radio:ru:en:chapter-04</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>2</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://repeto.stream/russian-english/images/stories/magical_radio/cover-fe68de28.jpeg" />
+    </item>
+    <item>
+      <title>05 Волшебное радио: Летающая книга — The Flying Book</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-2-episode-05.html</link>
+      <description>История «Волшебное радио» (The Magical Radio). Глава 5 из 8. Золотая книга садится на плечо, а радио раскрывает заклинание, которое чинит сломанные вещи.
+
+Как устроен выпуск:
+1. Послушай всю главу по-английски — не обязательно понимать всё.
+2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.
+3. Послушай главу ещё раз и проверь, сколько удалось понять.
+
+Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-2-episode-05.html</description>
+      <content:encoded>&lt;p&gt;История «Волшебное радио» (The Magical Radio). Глава 5 из 8. Золотая книга садится на плечо, а радио раскрывает заклинание, которое чинит сломанные вещи.&lt;/p&gt;&lt;p&gt;Как устроен выпуск:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Послушай всю главу по-английски — не обязательно понимать всё.&lt;/li&gt;&lt;li&gt;Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.&lt;/li&gt;&lt;li&gt;Послушай главу ещё раз и проверь, сколько удалось понять.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-2-episode-05.html"&gt;https://repeto.stream/russian-english/transcripts/season-2-episode-05.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">magical_radio:ru:en:chapter-05</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>2</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://repeto.stream/russian-english/images/stories/magical_radio/cover-fe68de28.jpeg" />
+    </item>
+    <item>
+      <title>06 Волшебное радио: Первое заклинание — The First Spell</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-2-episode-06.html</link>
+      <description>История «Волшебное радио» (The Magical Radio). Глава 6 из 8. Пора испытать заклинание на сломанном компасе. Сработает ли оно? И кто ждёт за зелёной дверью?
+
+Как устроен выпуск:
+1. Послушай всю главу по-английски — не обязательно понимать всё.
+2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.
+3. Послушай главу ещё раз и проверь, сколько удалось понять.
+
+Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-2-episode-06.html</description>
+      <content:encoded>&lt;p&gt;История «Волшебное радио» (The Magical Radio). Глава 6 из 8. Пора испытать заклинание на сломанном компасе. Сработает ли оно? И кто ждёт за зелёной дверью?&lt;/p&gt;&lt;p&gt;Как устроен выпуск:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Послушай всю главу по-английски — не обязательно понимать всё.&lt;/li&gt;&lt;li&gt;Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.&lt;/li&gt;&lt;li&gt;Послушай главу ещё раз и проверь, сколько удалось понять.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-2-episode-06.html"&gt;https://repeto.stream/russian-english/transcripts/season-2-episode-06.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">magical_radio:ru:en:chapter-06</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <itunes:season>2</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://repeto.stream/russian-english/images/stories/magical_radio/cover-fe68de28.jpeg" />
+    </item>
+    <item>
+      <title>07 Волшебное радио: Золотая птица — The Golden Bird</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-2-episode-07.html</link>
+      <description>История «Волшебное радио» (The Magical Radio). Глава 7 из 8. За дверью находится подземный сад. Золотая птица не поёт, а тикает как часы. В её крыле не хватает камешка, а радио хранит тайну.
+
+Как устроен выпуск:
+1. Послушай всю главу по-английски — не обязательно понимать всё.
+2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.
+3. Послушай главу ещё раз и проверь, сколько удалось понять.
+
+Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-2-episode-07.html</description>
+      <content:encoded>&lt;p&gt;История «Волшебное радио» (The Magical Radio). Глава 7 из 8. За дверью находится подземный сад. Золотая птица не поёт, а тикает как часы. В её крыле не хватает камешка, а радио хранит тайну.&lt;/p&gt;&lt;p&gt;Как устроен выпуск:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Послушай всю главу по-английски — не обязательно понимать всё.&lt;/li&gt;&lt;li&gt;Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.&lt;/li&gt;&lt;li&gt;Послушай главу ещё раз и проверь, сколько удалось понять.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-2-episode-07.html"&gt;https://repeto.stream/russian-english/transcripts/season-2-episode-07.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">magical_radio:ru:en:chapter-07</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <itunes:season>2</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://repeto.stream/russian-english/images/stories/magical_radio/cover-fe68de28.jpeg" />
+    </item>
+    <item>
+      <title>08 Волшебное радио: Большой концерт — The Grand Concert</title>
+      <link>https://repeto.stream/russian-english/transcripts/season-2-episode-08.html</link>
+      <description>История «Волшебное радио» (The Magical Radio). Глава 8 из 8. Финал! Смогут ли дети починить золотую птицу? История заканчивается пением, танцем бабочек и обещанием нового приключения.
+
+Как устроен выпуск:
+1. Послушай всю главу по-английски — не обязательно понимать всё.
+2. Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.
+3. Послушай главу ещё раз и проверь, сколько удалось понять.
+
+Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.
+
+Текст: https://repeto.stream/russian-english/transcripts/season-2-episode-08.html</description>
+      <content:encoded>&lt;p&gt;История «Волшебное радио» (The Magical Radio). Глава 8 из 8. Финал! Смогут ли дети починить золотую птицу? История заканчивается пением, танцем бабочек и обещанием нового приключения.&lt;/p&gt;&lt;p&gt;Как устроен выпуск:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Послушай всю главу по-английски — не обязательно понимать всё.&lt;/li&gt;&lt;li&gt;Потренируй слова и выражения из главы: подсказка по-русски, пауза, ответ по-английски.&lt;/li&gt;&lt;li&gt;Послушай главу ещё раз и проверь, сколько удалось понять.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Между частями звучит сигнал. Слушай по порядку, начиная с первой главы.&lt;/p&gt;&lt;p&gt;Текст: &lt;a href="https://repeto.stream/russian-english/transcripts/season-2-episode-08.html"&gt;https://repeto.stream/russian-english/transcripts/season-2-episode-08.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">magical_radio:ru:en:chapter-08</guid>
+      <pubDate>Fri, 11 Dec 2026 09:38:32 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <itunes:season>2</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://repeto.stream/russian-english/images/stories/magical_radio/cover-fe68de28.jpeg" />
+    </item>
+  </channel>
+</rss>

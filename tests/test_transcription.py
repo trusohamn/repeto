@@ -85,6 +85,8 @@ class RendererTests(unittest.TestCase):
         self.assertTrue(all(
             item.get("es") for items in topics.values() for item in items
         ))
+        mittens = next(item for item in topics["Clothing"] if item["id"] == "phrase_000221")
+        self.assertEqual(mittens["fr"], "Les moufles")
         winter = topics["Winter Is Here!"]
         self.assertEqual(len(winter), 24)
         self.assertTrue(all(
