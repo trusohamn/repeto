@@ -2,6 +2,9 @@
   "language": "sv",
   "source_language": "sv",
   "target_language": "de",
+  "links": {
+    "Spotify": "https://open.spotify.com/show/7GPjbmoXtE21nWasArGYFA"
+  },
   "author": "Repeto.stream",
   "email": "repeto.stream@gmail.com",
   "episodes": [
@@ -15,7 +18,8 @@
       "season": 1,
       "episode": 1,
       "bytes": 2209021,
-      "sha256": "dad506d2e72819700d6701f225bcbb09c9c5181f295a5d259c85267778d527ae"
+      "sha256": "dad506d2e72819700d6701f225bcbb09c9c5181f295a5d259c85267778d527ae",
+      "spotify_episode_id": "0Ao3MJXOZTK6WZ0bE7ez3H"
     },
     {
       "id": "repeto:swedish-german:topic-02",
@@ -27,7 +31,8 @@
       "season": 1,
       "episode": 2,
       "bytes": 1973017,
-      "sha256": "cbb40b2342143ae745ffbdf937e42ee343a1bf89f3333cc216eb1f39694fb38e"
+      "sha256": "cbb40b2342143ae745ffbdf937e42ee343a1bf89f3333cc216eb1f39694fb38e",
+      "spotify_episode_id": "5VJtJtW6GWo5IHJ6BeTLeo"
     },
     {
       "id": "repeto:swedish-german:topic-03",
@@ -39,7 +44,8 @@
       "season": 1,
       "episode": 3,
       "bytes": 1893365,
-      "sha256": "77d24e3eeb2b22929be818805b3c4394db4125ac793354d24a56364bf64edd35"
+      "sha256": "77d24e3eeb2b22929be818805b3c4394db4125ac793354d24a56364bf64edd35",
+      "spotify_episode_id": "1w16Ub4J98srxHVOhwuADX"
     },
     {
       "id": "repeto:swedish-german:topic-04",
@@ -51,7 +57,8 @@
       "season": 1,
       "episode": 4,
       "bytes": 2482881,
-      "sha256": "9acfc629d8d554a541b55eb9fd184f168b632fc60f210f3a1b9428f1e05d95d2"
+      "sha256": "9acfc629d8d554a541b55eb9fd184f168b632fc60f210f3a1b9428f1e05d95d2",
+      "spotify_episode_id": "7kAoKBx7Sy7tmPZ6oBATi3"
     },
     {
       "id": "repeto:swedish-german:topic-05",
@@ -63,7 +70,8 @@
       "season": 1,
       "episode": 5,
       "bytes": 1840135,
-      "sha256": "781e0f873c81d2f45645dd0919f8bc400201850199e766b7cb1c20c5347111ab"
+      "sha256": "781e0f873c81d2f45645dd0919f8bc400201850199e766b7cb1c20c5347111ab",
+      "spotify_episode_id": "4rUFwuTkEojh9ZWKU7HAjd"
     },
     {
       "id": "repeto:swedish-german:topic-06",
@@ -75,7 +83,8 @@
       "season": 1,
       "episode": 6,
       "bytes": 2932860,
-      "sha256": "dbe713ea8f4a548e84a4be50419a45d5a7e26aa386b4790c387721414124df88"
+      "sha256": "dbe713ea8f4a548e84a4be50419a45d5a7e26aa386b4790c387721414124df88",
+      "spotify_episode_id": "7cbRIHjAnU31gNpxIVkCKI"
     },
     {
       "id": "repeto:swedish-german:topic-07",
@@ -87,7 +96,8 @@
       "season": 1,
       "episode": 7,
       "bytes": 2179673,
-      "sha256": "ab3c30bc93a3d176d5c42235fd1c0417f7dde9c4c38fdbf728e66aad003dcd07"
+      "sha256": "ab3c30bc93a3d176d5c42235fd1c0417f7dde9c4c38fdbf728e66aad003dcd07",
+      "spotify_episode_id": "0tYmBp4GWcy09u0v4uBiBD"
     },
     {
       "id": "repeto:swedish-german:topic-08",
@@ -99,7 +109,8 @@
       "season": 1,
       "episode": 8,
       "bytes": 1905136,
-      "sha256": "4e10dbadfad45536b5ec0d1054833839c93bb0b8c6d9e18f226832b7810698d6"
+      "sha256": "4e10dbadfad45536b5ec0d1054833839c93bb0b8c6d9e18f226832b7810698d6",
+      "spotify_episode_id": "06bwqDiTkEQoTOnXvw0rJF"
     },
     {
       "id": "repeto:swedish-german:topic-09",
@@ -111,7 +122,8 @@
       "season": 1,
       "episode": 9,
       "bytes": 2341535,
-      "sha256": "8a7e3c437bbabb82bb6c67e0dc0be1fd7ed8361eb63a217d0f4830a3fa221ce5"
+      "sha256": "8a7e3c437bbabb82bb6c67e0dc0be1fd7ed8361eb63a217d0f4830a3fa221ce5",
+      "spotify_episode_id": "6WIz7llGfBkYSs3WTPVjLd"
     },
     {
       "id": "repeto:swedish-german:topic-10",
@@ -123,7 +135,8 @@
       "season": 1,
       "episode": 10,
       "bytes": 2663931,
-      "sha256": "990ef1065fbfcf9f83365f69e251f102679d426c5cbc90c62fe3a2b90f5107c4"
+      "sha256": "990ef1065fbfcf9f83365f69e251f102679d426c5cbc90c62fe3a2b90f5107c4",
+      "spotify_episode_id": "5MLbJZY7nZgNhBm6ddw4xv"
     },
     {
       "id": "repeto:swedish-german:topic-11",
@@ -135,7 +148,8 @@
       "season": 1,
       "episode": 11,
       "bytes": 1534408,
-      "sha256": "715dacb6b4a06f3d0baf7ddf7853b7d8c4f9f37e3fb42cc20b085755fa67f473"
+      "sha256": "715dacb6b4a06f3d0baf7ddf7853b7d8c4f9f37e3fb42cc20b085755fa67f473",
+      "spotify_episode_id": "2GMSWK3bJgqUOSwMqvftQR"
     },
     {
       "id": "repeto:swedish-german:topic-12",
@@ -147,7 +161,8 @@
       "season": 1,
       "episode": 12,
       "bytes": 1319279,
-      "sha256": "8d416dcc0b6dc4980516e3ffeb2027c8d59a5078ae8fad7c9b1ac64242a1f7e3"
+      "sha256": "8d416dcc0b6dc4980516e3ffeb2027c8d59a5078ae8fad7c9b1ac64242a1f7e3",
+      "spotify_episode_id": "4AzcKTn0nCHLX3Wu3CtwrP"
     },
     {
       "id": "repeto:swedish-german:topic-13",
@@ -159,7 +174,8 @@
       "season": 1,
       "episode": 13,
       "bytes": 1863650,
-      "sha256": "6df14ea54ed62b8fade70b2ab76b62483c61600764f67ca64f00b97f4ffae4d5"
+      "sha256": "6df14ea54ed62b8fade70b2ab76b62483c61600764f67ca64f00b97f4ffae4d5",
+      "spotify_episode_id": "3CbC4Y6Qy14pizgfZswNx5"
     },
     {
       "id": "repeto:swedish-german:topic-14",
@@ -171,7 +187,8 @@
       "season": 1,
       "episode": 14,
       "bytes": 2268758,
-      "sha256": "316ec20a778c1cf8d5a5173509bedf6e03430e1c941de8cfb7b584c133e7830a"
+      "sha256": "316ec20a778c1cf8d5a5173509bedf6e03430e1c941de8cfb7b584c133e7830a",
+      "spotify_episode_id": "78KPDPqSHgsLti4HDPvHFd"
     },
     {
       "id": "repeto:swedish-german:topic-15",
@@ -183,7 +200,8 @@
       "season": 1,
       "episode": 15,
       "bytes": 1711244,
-      "sha256": "00f39b9feeace1114fff6192a4cf60c8720c910e74d456cfb0411f8d9bfaaf26"
+      "sha256": "00f39b9feeace1114fff6192a4cf60c8720c910e74d456cfb0411f8d9bfaaf26",
+      "spotify_episode_id": "4jmA6z07PrDJcY3BCfPQn4"
     },
     {
       "id": "repeto:swedish-german:topic-16",
@@ -195,7 +213,8 @@
       "season": 1,
       "episode": 16,
       "bytes": 2038929,
-      "sha256": "18970f4e1aa23438c24f8a434ca430e96756181ed75e7271c1982bdfe707ee6e"
+      "sha256": "18970f4e1aa23438c24f8a434ca430e96756181ed75e7271c1982bdfe707ee6e",
+      "spotify_episode_id": "3bbpRrTReiyhv23kFpMev0"
     },
     {
       "id": "repeto:swedish-german:topic-17",
@@ -207,7 +226,8 @@
       "season": 1,
       "episode": 17,
       "bytes": 2012916,
-      "sha256": "d53b66287407dcb3f284609bfdd9bf5c684ccf7d4733c390757d7cc306136670"
+      "sha256": "d53b66287407dcb3f284609bfdd9bf5c684ccf7d4733c390757d7cc306136670",
+      "spotify_episode_id": "0kgMzbnhfqeXfPvDiPXZo9"
     },
     {
       "id": "repeto:swedish-german:topic-18",
@@ -219,7 +239,8 @@
       "season": 1,
       "episode": 18,
       "bytes": 1931354,
-      "sha256": "ea909ee06f21f370dc6e80dd8e9c688f19d378332a0418a6c882aad3cbb8831b"
+      "sha256": "ea909ee06f21f370dc6e80dd8e9c688f19d378332a0418a6c882aad3cbb8831b",
+      "spotify_episode_id": "4EahSg1wvZlyap75ayARwh"
     },
     {
       "id": "repeto:swedish-german:topic-19",
@@ -231,7 +252,8 @@
       "season": 1,
       "episode": 19,
       "bytes": 1685438,
-      "sha256": "388649f7f5b059f25eedbef09eeb70324dc9b23588f80f121877daad4561be7a"
+      "sha256": "388649f7f5b059f25eedbef09eeb70324dc9b23588f80f121877daad4561be7a",
+      "spotify_episode_id": "3lIqtyeqRHoyRJRHlIokSI"
     },
     {
       "id": "repeto:swedish-german:topic-20",
@@ -243,7 +265,8 @@
       "season": 1,
       "episode": 20,
       "bytes": 1604184,
-      "sha256": "3439b9756d9363066c7a474d79d4af71974d11a8d0399e7afd17cfeeb082a0b7"
+      "sha256": "3439b9756d9363066c7a474d79d4af71974d11a8d0399e7afd17cfeeb082a0b7",
+      "spotify_episode_id": "2T4dHqhcNZG9sh8jQcCAZ6"
     },
     {
       "id": "repeto:swedish-german:topic-21",
@@ -255,7 +278,8 @@
       "season": 1,
       "episode": 21,
       "bytes": 1710498,
-      "sha256": "bcb6e02d674f5edd362a3b50ef8b869696523e795e3b8e5686224c74f5ea1431"
+      "sha256": "bcb6e02d674f5edd362a3b50ef8b869696523e795e3b8e5686224c74f5ea1431",
+      "spotify_episode_id": "7roiUVu0FF7zxVZvRj2hOV"
     },
     {
       "id": "repeto:swedish-german:topic-22",
@@ -267,7 +291,8 @@
       "season": 1,
       "episode": 22,
       "bytes": 2117513,
-      "sha256": "2dd91670aed8fcd7e1e8f74498e877c4e97793d0398f3f18e518e93b1aa30f57"
+      "sha256": "2dd91670aed8fcd7e1e8f74498e877c4e97793d0398f3f18e518e93b1aa30f57",
+      "spotify_episode_id": "7DPjQ9SmQo0RTbqMdrV8qD"
     },
     {
       "id": "repeto:swedish-german:topic-23",
@@ -279,7 +304,8 @@
       "season": 1,
       "episode": 23,
       "bytes": 1711634,
-      "sha256": "f3333de63031cb522728cdb3972f2c6ee405a18de6d01331c10a7799ddf68d07"
+      "sha256": "f3333de63031cb522728cdb3972f2c6ee405a18de6d01331c10a7799ddf68d07",
+      "spotify_episode_id": "4MgmiHJUdiUnQIjPwxM7M2"
     },
     {
       "id": "repeto:swedish-german:topic-24",
@@ -291,7 +317,8 @@
       "season": 1,
       "episode": 24,
       "bytes": 1695085,
-      "sha256": "89a2c4338824bcc1db411f2446ac8888b04b630c5331833f8126e7ec3f7f95b2"
+      "sha256": "89a2c4338824bcc1db411f2446ac8888b04b630c5331833f8126e7ec3f7f95b2",
+      "spotify_episode_id": "6lkCMUf4bgY1Rq97CL6ip4"
     },
     {
       "id": "repeto:swedish-german:topic-25",
@@ -303,7 +330,8 @@
       "season": 1,
       "episode": 25,
       "bytes": 2493203,
-      "sha256": "a7a6051433d3c8efa5787e18a72009437269c00a3561681e2f57a453d9a7f5fb"
+      "sha256": "a7a6051433d3c8efa5787e18a72009437269c00a3561681e2f57a453d9a7f5fb",
+      "spotify_episode_id": "3ZVt1bVmw0UiGCBQWvvkQj"
     },
     {
       "id": "repeto:swedish-german:topic-26",
@@ -315,7 +343,8 @@
       "season": 1,
       "episode": 26,
       "bytes": 1669380,
-      "sha256": "579385f690c00224559544408dd055a873abb6136fb5c7d1f4a13a3e3226bbc2"
+      "sha256": "579385f690c00224559544408dd055a873abb6136fb5c7d1f4a13a3e3226bbc2",
+      "spotify_episode_id": "5SZOflrQhP2atLBTTjQNwx"
     },
     {
       "id": "repeto:swedish-german:topic-27",
@@ -327,7 +356,8 @@
       "season": 1,
       "episode": 27,
       "bytes": 1571260,
-      "sha256": "af83975e97c6792df18b3dae45991aa49aefb6e45f59251c1d68677f138f5dbc"
+      "sha256": "af83975e97c6792df18b3dae45991aa49aefb6e45f59251c1d68677f138f5dbc",
+      "spotify_episode_id": "1iUeMkel2PgdW445cWmnHA"
     },
     {
       "id": "repeto:swedish-german:topic-28",
@@ -339,7 +369,8 @@
       "season": 1,
       "episode": 28,
       "bytes": 1540178,
-      "sha256": "e8ff2152ed98c38a2b90046c9e24abf5ae85693caf06a6cf816b497c2a1b64bf"
+      "sha256": "e8ff2152ed98c38a2b90046c9e24abf5ae85693caf06a6cf816b497c2a1b64bf",
+      "spotify_episode_id": "0vtqHrdzlUxwT4FefVm8r5"
     },
     {
       "id": "repeto:swedish-german:topic-29",
@@ -351,7 +382,8 @@
       "season": 1,
       "episode": 29,
       "bytes": 1071978,
-      "sha256": "2f7c8d66113d2d4c0e7a1efc84abe4129c7f60c1041b27a8b54a449f4fd74614"
+      "sha256": "2f7c8d66113d2d4c0e7a1efc84abe4129c7f60c1041b27a8b54a449f4fd74614",
+      "spotify_episode_id": "1yXPJ5jhBhmRBhUeiy458V"
     },
     {
       "id": "repeto:swedish-german:topic-30",
@@ -363,7 +395,8 @@
       "season": 1,
       "episode": 30,
       "bytes": 829746,
-      "sha256": "99fc3858d39c0923ac5cbb5595c39f352a700060687958dac25a08ccc3cbb526"
+      "sha256": "99fc3858d39c0923ac5cbb5595c39f352a700060687958dac25a08ccc3cbb526",
+      "spotify_episode_id": "1bQZEHd6FP0FMd66DclV9W"
     },
     {
       "id": "repeto:swedish-german:topic-31",
@@ -375,7 +408,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2112098,
-      "sha256": "ebb7f49785e30b170efb166af1cfc345eedc4442c3e26fb6f971d3efa60363a8"
+      "sha256": "ebb7f49785e30b170efb166af1cfc345eedc4442c3e26fb6f971d3efa60363a8",
+      "spotify_episode_id": "7i0nHEtThkdbpyIQVdgYeK"
     },
     {
       "id": "repeto:swedish-german:topic-32",
@@ -387,7 +421,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 2010351,
-      "sha256": "4e515857476905d188a92495cf73262f9ed8a030c969545d536d336f7da33c18"
+      "sha256": "4e515857476905d188a92495cf73262f9ed8a030c969545d536d336f7da33c18",
+      "spotify_episode_id": "7KV6xXZfDLgVYce47d8oDH"
     },
     {
       "id": "repeto:swedish-german:topic-33",
@@ -399,7 +434,8 @@
       "season": 1,
       "episode": 33,
       "bytes": 3550245,
-      "sha256": "5756ee727a5b75d833ac36cd32e54fc8c83ebb7bb3bbab9ae7aadc78900ed057"
+      "sha256": "5756ee727a5b75d833ac36cd32e54fc8c83ebb7bb3bbab9ae7aadc78900ed057",
+      "spotify_episode_id": "6HASQecBkhFpL1UxLcr6b4"
     },
     {
       "id": "magical_radio:sv:de:chapter-01",
@@ -412,7 +448,8 @@
       "season": 2,
       "episode": 1,
       "bytes": 2110458,
-      "sha256": "f0d7e87212326a3b841bfeb02084ecb1b052c8195d0259e0d7b53ac80c862bcf"
+      "sha256": "f0d7e87212326a3b841bfeb02084ecb1b052c8195d0259e0d7b53ac80c862bcf",
+      "spotify_episode_id": "1t4nYPfz3piNWMqoYYCfdx"
     },
     {
       "id": "magical_radio:sv:de:chapter-02",
@@ -425,7 +462,8 @@
       "season": 2,
       "episode": 2,
       "bytes": 1797943,
-      "sha256": "ac12bac2d0338b282f94b573375a3fee07e2c6003c0e2c298b54721c9abe0a14"
+      "sha256": "ac12bac2d0338b282f94b573375a3fee07e2c6003c0e2c298b54721c9abe0a14",
+      "spotify_episode_id": "6nTc1pKu8C0FDyOj25jmkj"
     },
     {
       "id": "magical_radio:sv:de:chapter-03",
@@ -438,7 +476,8 @@
       "season": 2,
       "episode": 3,
       "bytes": 2476298,
-      "sha256": "3c91b16ed6e41cfd6bb9dd8c71e72e3059aab88f1b7b8ec5065c178a22b598b2"
+      "sha256": "3c91b16ed6e41cfd6bb9dd8c71e72e3059aab88f1b7b8ec5065c178a22b598b2",
+      "spotify_episode_id": "3v1sOVZ5rHS5nhmfzxC1TK"
     },
     {
       "id": "magical_radio:sv:de:chapter-04",
@@ -451,7 +490,8 @@
       "season": 2,
       "episode": 4,
       "bytes": 1714976,
-      "sha256": "35d7a9a7cc8a0b88b704bf930e9aebafc2eb781ff0190762374b03625d5822f1"
+      "sha256": "35d7a9a7cc8a0b88b704bf930e9aebafc2eb781ff0190762374b03625d5822f1",
+      "spotify_episode_id": "7BlwCRS10KqALQBW8RBKTc"
     },
     {
       "id": "magical_radio:sv:de:chapter-05",
@@ -464,7 +504,8 @@
       "season": 2,
       "episode": 5,
       "bytes": 1784723,
-      "sha256": "b9450f325ffbb8e962c2413c11c35a05b06c9a0169d0b057b89e61094660b4ea"
+      "sha256": "b9450f325ffbb8e962c2413c11c35a05b06c9a0169d0b057b89e61094660b4ea",
+      "spotify_episode_id": "1eYsQZB4tt18iFNG33mC8L"
     },
     {
       "id": "magical_radio:sv:de:chapter-06",
@@ -477,7 +518,8 @@
       "season": 2,
       "episode": 6,
       "bytes": 1445231,
-      "sha256": "cc3d5e407208c0b2be5f2074d8f1d44b469636b043c4dbcbdcd83ff8ef660826"
+      "sha256": "cc3d5e407208c0b2be5f2074d8f1d44b469636b043c4dbcbdcd83ff8ef660826",
+      "spotify_episode_id": "4ZVafdiXkSJI8bDwnC1b9L"
     },
     {
       "id": "magical_radio:sv:de:chapter-07",
@@ -490,7 +532,8 @@
       "season": 2,
       "episode": 7,
       "bytes": 2544835,
-      "sha256": "cd74666de3147eb4f497d323dc8225e296646c86369c89b0add3f4baed1a075e"
+      "sha256": "cd74666de3147eb4f497d323dc8225e296646c86369c89b0add3f4baed1a075e",
+      "spotify_episode_id": "1hSuwU2LqgtHDUQE8q8zVy"
     },
     {
       "id": "magical_radio:sv:de:chapter-08",
@@ -503,7 +546,8 @@
       "season": 2,
       "episode": 8,
       "bytes": 1563014,
-      "sha256": "6eef80dc15d3c4f7d9cb51fb73baad1fb27b513d58763b9f25bf8ce977fde0e4"
+      "sha256": "6eef80dc15d3c4f7d9cb51fb73baad1fb27b513d58763b9f25bf8ce977fde0e4",
+      "spotify_episode_id": "1vfHyZli3qgbDmdkhJCIZR"
     }
   ],
   "seasons": {
@@ -511,5 +555,6 @@
     "2": "Den magiska radion"
   },
   "title": "Repeto.stream – Jag lär mig tyska",
-  "description": "Lär dig tyska genom att lyssna och prata – med svenska som stöd. Repeto.stream är en lyssningskurs för nybörjare i alla åldrar: barn, föräldrar, mor- och farföräldrar och alla som vill komma igång med tyska. Ingen förkunskap och ingen bok behövs.\n\nSå fungerar det: du hör ett ord eller en mening på svenska och får en paus att säga det på tyska. Sedan kommer svaret – två gånger, med pauser så att du hinner härma uttalet.\n\nDet här ingår:\n• Fraser: 33 korta ämnen, från hälsningar och siffror till mat, känslor och vardag.\n• Berättelsen ”Den magiska radion” (Das magische Radio): ett kapitel per avsnitt. Du hör kapitlet på tyska, övar orden och hör kapitlet igen.\n• Fler berättelser är på väg – vi lägger till nya löpande. Följ podden så missar du inget.\n\nSå använder du kursen:\n• Börja med det första avsnittet med fraser och lyssna i ordning.\n• Säg svaret högt i pausen – öva på att själv komma på orden.\n• Lyssna på avsnittet igen tills du hinner svara före rösten.\n• Bakgrundslyssning kan hjälpa dig att bli bekant med språkets ljud och melodi. Öva också aktivt genom att härma och svara i pauserna.\n\nGillar du upplägget? Repeto.stream finns även på andra språk – samma format, så du känner igen dig direkt. Sök på ”Repeto.stream” där du lyssnar på poddar.\n\nHör gärna av dig! Önskemål om nya språk, rättelser och idéer till nya berättelser är varmt välkomna: repeto.stream@gmail.com\n\nRösterna är AI-genererade (Microsoft Azure)."
+  "description": "Lär dig tyska genom att lyssna och prata – med svenska som stöd. Repeto.stream är en lyssningskurs för nybörjare i alla åldrar: barn, föräldrar, mor- och farföräldrar och alla som vill komma igång med tyska. Ingen förkunskap och ingen bok behövs.\n\nSå fungerar det: du hör ett ord eller en mening på svenska och får en paus att säga det på tyska. Sedan kommer svaret – två gånger, med pauser så att du hinner härma uttalet.\n\nDet här ingår:\n• Fraser: 33 korta ämnen, från hälsningar och siffror till mat, känslor och vardag.\n• Berättelsen ”Den magiska radion” (Das magische Radio): ett kapitel per avsnitt. Du hör kapitlet på tyska, övar orden och hör kapitlet igen.\n• Fler berättelser är på väg – vi lägger till nya löpande. Följ podden så missar du inget.\n\nSå använder du kursen:\n• Börja med det första avsnittet med fraser och lyssna i ordning.\n• Säg svaret högt i pausen – öva på att själv komma på orden.\n• Lyssna på avsnittet igen tills du hinner svara före rösten.\n• Bakgrundslyssning kan hjälpa dig att bli bekant med språkets ljud och melodi. Öva också aktivt genom att härma och svara i pauserna.\n\nGillar du upplägget? Repeto.stream finns även på andra språk – samma format, så du känner igen dig direkt. Sök på ”Repeto.stream” där du lyssnar på poddar.\n\nHör gärna av dig! Önskemål om nya språk, rättelser och idéer till nya berättelser är varmt välkomna: repeto.stream@gmail.com\n\nRösterna är AI-genererade (Microsoft Azure).",
+  "spotify_show_id": "7GPjbmoXtE21nWasArGYFA"
 }

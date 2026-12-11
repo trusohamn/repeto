@@ -2,6 +2,9 @@
   "language": "pl",
   "source_language": "pl",
   "target_language": "fr",
+  "links": {
+    "Spotify": "https://open.spotify.com/show/3sAS3XIR0Hsp0MMYXBgSkQ"
+  },
   "author": "Repeto.stream",
   "email": "repeto.stream@gmail.com",
   "episodes": [
@@ -15,7 +18,8 @@
       "season": 1,
       "episode": 1,
       "bytes": 2155915,
-      "sha256": "6182b3531449facf897c87d6d0f91a0d4260859a3ec0189bdf843d421902a206"
+      "sha256": "6182b3531449facf897c87d6d0f91a0d4260859a3ec0189bdf843d421902a206",
+      "spotify_episode_id": "1XHS5dleyOUDMTgBtQlgVO"
     },
     {
       "id": "repeto:polish-french:topic-02",
@@ -27,7 +31,8 @@
       "season": 1,
       "episode": 2,
       "bytes": 1914004,
-      "sha256": "a96b315d5c1b85a2d0f0eebb72d690d532f30a407548fc5d49a3db4f99affd36"
+      "sha256": "a96b315d5c1b85a2d0f0eebb72d690d532f30a407548fc5d49a3db4f99affd36",
+      "spotify_episode_id": "6Don71F6zhSonGlOZykudd"
     },
     {
       "id": "repeto:polish-french:topic-03",
@@ -39,7 +44,8 @@
       "season": 1,
       "episode": 3,
       "bytes": 1835575,
-      "sha256": "7d7c6a95f75d82960d9bc8e273af6716ef80e5b74a276b4233f1b9225130168b"
+      "sha256": "7d7c6a95f75d82960d9bc8e273af6716ef80e5b74a276b4233f1b9225130168b",
+      "spotify_episode_id": "7Ii45yBRvvXjBJ8ftPs8qH"
     },
     {
       "id": "repeto:polish-french:topic-04",
@@ -51,7 +57,8 @@
       "season": 1,
       "episode": 4,
       "bytes": 2452531,
-      "sha256": "58e1e4d225e90ffe3519ccdd439f0e77020c563f9e197eb7d8aa13d1e99d29f3"
+      "sha256": "58e1e4d225e90ffe3519ccdd439f0e77020c563f9e197eb7d8aa13d1e99d29f3",
+      "spotify_episode_id": "6b2SgGEizyFKBvZMVLmF0h"
     },
     {
       "id": "repeto:polish-french:topic-05",
@@ -63,7 +70,8 @@
       "season": 1,
       "episode": 5,
       "bytes": 1810339,
-      "sha256": "615685215f2518d06f0bc62d96ea62f41c1ecfcb116f52e89acd33b75d410540"
+      "sha256": "615685215f2518d06f0bc62d96ea62f41c1ecfcb116f52e89acd33b75d410540",
+      "spotify_episode_id": "4c7zjJFk51tJt2Shz08yEA"
     },
     {
       "id": "repeto:polish-french:topic-06",
@@ -75,7 +83,8 @@
       "season": 1,
       "episode": 6,
       "bytes": 2990800,
-      "sha256": "95b6286fb83c6e11af74dab0364127f93004f23eb72c9f1bcf83f1f252672d4f"
+      "sha256": "95b6286fb83c6e11af74dab0364127f93004f23eb72c9f1bcf83f1f252672d4f",
+      "spotify_episode_id": "7JiMJ82GZ9o4ukHguQr2KA"
     },
     {
       "id": "repeto:polish-french:topic-07",
@@ -87,7 +96,8 @@
       "season": 1,
       "episode": 7,
       "bytes": 2188523,
-      "sha256": "b5585cd86e91f9e7aea313931c52d5205e3d1449d80213730fba2a63a692596a"
+      "sha256": "b5585cd86e91f9e7aea313931c52d5205e3d1449d80213730fba2a63a692596a",
+      "spotify_episode_id": "1QdTlCCNBKRHFJeUnC3YVB"
     },
     {
       "id": "repeto:polish-french:topic-08",
@@ -99,7 +109,8 @@
       "season": 1,
       "episode": 8,
       "bytes": 1904640,
-      "sha256": "a2b582f57f6bdd5feb759ead201885851c7f5b8c4808e84033f8fdf9d62b8a88"
+      "sha256": "a2b582f57f6bdd5feb759ead201885851c7f5b8c4808e84033f8fdf9d62b8a88",
+      "spotify_episode_id": "7JuE8Au9MMpYpgLPwrP3lD"
     },
     {
       "id": "repeto:polish-french:topic-09",
@@ -111,7 +122,8 @@
       "season": 1,
       "episode": 9,
       "bytes": 2401024,
-      "sha256": "8ab696f0d3ce4f8be51111dd310ea94285f7a0476c8bd669a059e4edbb874604"
+      "sha256": "8ab696f0d3ce4f8be51111dd310ea94285f7a0476c8bd669a059e4edbb874604",
+      "spotify_episode_id": "2WHy6wGXHwnhSNUdy96PHB"
     },
     {
       "id": "repeto:polish-french:topic-10",
@@ -123,7 +135,8 @@
       "season": 1,
       "episode": 10,
       "bytes": 2657122,
-      "sha256": "96343f4ec04ce38366669aa351ded035eda070f3d171834c2a881b38d19e3505"
+      "sha256": "96343f4ec04ce38366669aa351ded035eda070f3d171834c2a881b38d19e3505",
+      "spotify_episode_id": "6ANtSsX70Sh9IeXuOSHC9t"
     },
     {
       "id": "repeto:polish-french:topic-11",
@@ -135,7 +148,8 @@
       "season": 1,
       "episode": 11,
       "bytes": 1531207,
-      "sha256": "276df0d5a0c48ec552971652bf4e05c175093e6c61b747d0f1909046c42ffc95"
+      "sha256": "276df0d5a0c48ec552971652bf4e05c175093e6c61b747d0f1909046c42ffc95",
+      "spotify_episode_id": "4qyMktqqvVWUSfZ8TWIU6U"
     },
     {
       "id": "repeto:polish-french:topic-12",
@@ -147,7 +161,8 @@
       "season": 1,
       "episode": 12,
       "bytes": 1297235,
-      "sha256": "86bfdb8da9fbcbf55aaae3e296daead1880d64730511ffab20dd7e65d848f864"
+      "sha256": "86bfdb8da9fbcbf55aaae3e296daead1880d64730511ffab20dd7e65d848f864",
+      "spotify_episode_id": "4Pptji1SPxRAwnZaCbjxKX"
     },
     {
       "id": "repeto:polish-french:topic-13",
@@ -159,7 +174,8 @@
       "season": 1,
       "episode": 13,
       "bytes": 1894751,
-      "sha256": "6e88e9ac6060495b710f351c62eafc4723a1b7e205b0799ec6c56e6a6c018250"
+      "sha256": "6e88e9ac6060495b710f351c62eafc4723a1b7e205b0799ec6c56e6a6c018250",
+      "spotify_episode_id": "2UEPdNdc4lYFMwjOMLNMKu"
     },
     {
       "id": "repeto:polish-french:topic-14",
@@ -171,7 +187,8 @@
       "season": 1,
       "episode": 14,
       "bytes": 2302103,
-      "sha256": "8fd7e4e30f3638ad24b0767b16b9ac6b1e8fc07c5fc0605d841d320a3ac46082"
+      "sha256": "8fd7e4e30f3638ad24b0767b16b9ac6b1e8fc07c5fc0605d841d320a3ac46082",
+      "spotify_episode_id": "2eAU9TmHMTveRDZqKD54hA"
     },
     {
       "id": "repeto:polish-french:topic-15",
@@ -183,7 +200,8 @@
       "season": 1,
       "episode": 15,
       "bytes": 1806872,
-      "sha256": "caac52004b48b90f93c629c602fce1c4449a2145fbad3df6eb159875b44d1850"
+      "sha256": "caac52004b48b90f93c629c602fce1c4449a2145fbad3df6eb159875b44d1850",
+      "spotify_episode_id": "3vbqF28szNqcxQXyQeKIiK"
     },
     {
       "id": "repeto:polish-french:topic-16",
@@ -195,7 +213,8 @@
       "season": 1,
       "episode": 16,
       "bytes": 2103731,
-      "sha256": "d6224def4192474532c7b10835770f4d9e6537763bb2d57d04d482be64cf2b4a"
+      "sha256": "d6224def4192474532c7b10835770f4d9e6537763bb2d57d04d482be64cf2b4a",
+      "spotify_episode_id": "5kKL78BfYi0by3wdMLBTXd"
     },
     {
       "id": "repeto:polish-french:topic-17",
@@ -207,7 +226,8 @@
       "season": 1,
       "episode": 17,
       "bytes": 1907207,
-      "sha256": "518bfb4608cfc15c870d7609b9711b37920d1e7f4358395fe7e72938511fb133"
+      "sha256": "518bfb4608cfc15c870d7609b9711b37920d1e7f4358395fe7e72938511fb133",
+      "spotify_episode_id": "3RwfHbPX8wuuxvwgVDWIhD"
     },
     {
       "id": "repeto:polish-french:topic-18",
@@ -219,7 +239,8 @@
       "season": 1,
       "episode": 18,
       "bytes": 1911763,
-      "sha256": "fe8c28a344e08c702befdf0a86c571396730522eb02963499b8902409bedeef3"
+      "sha256": "fe8c28a344e08c702befdf0a86c571396730522eb02963499b8902409bedeef3",
+      "spotify_episode_id": "5SJtABfUtPJtLsUw6Qkxw1"
     },
     {
       "id": "repeto:polish-french:topic-19",
@@ -231,7 +252,8 @@
       "season": 1,
       "episode": 19,
       "bytes": 1647151,
-      "sha256": "1f9283b082a1bbb1dfdc0a36cee10ad8928b3c65115a9c2d78ef944aefe5f5c6"
+      "sha256": "1f9283b082a1bbb1dfdc0a36cee10ad8928b3c65115a9c2d78ef944aefe5f5c6",
+      "spotify_episode_id": "7qpXJjhRlZ6AhAw5CzUtWD"
     },
     {
       "id": "repeto:polish-french:topic-20",
@@ -243,7 +265,8 @@
       "season": 1,
       "episode": 20,
       "bytes": 1613422,
-      "sha256": "c175090e29469d1e2cb7f3158cc398557e6da1c963787ab64680d189fd8dabfc"
+      "sha256": "c175090e29469d1e2cb7f3158cc398557e6da1c963787ab64680d189fd8dabfc",
+      "spotify_episode_id": "69r559e7njLPCt8RnxiLkk"
     },
     {
       "id": "repeto:polish-french:topic-21",
@@ -255,7 +278,8 @@
       "season": 1,
       "episode": 21,
       "bytes": 1637853,
-      "sha256": "b4ce8b65b5cdc3c50a96824747ed6b5fc45de5fbec4c3b8e63831a4bdd44b10c"
+      "sha256": "b4ce8b65b5cdc3c50a96824747ed6b5fc45de5fbec4c3b8e63831a4bdd44b10c",
+      "spotify_episode_id": "3CbnquPHx4fNB2nMVa7rOM"
     },
     {
       "id": "repeto:polish-french:topic-22",
@@ -267,7 +291,8 @@
       "season": 1,
       "episode": 22,
       "bytes": 2026233,
-      "sha256": "f37ead45faa5f145849d82fc6c1c15654190f5a973f190f72fb851000372af00"
+      "sha256": "f37ead45faa5f145849d82fc6c1c15654190f5a973f190f72fb851000372af00",
+      "spotify_episode_id": "68Q1i9kE2C4xE02q3bdYak"
     },
     {
       "id": "repeto:polish-french:topic-23",
@@ -279,7 +304,8 @@
       "season": 1,
       "episode": 23,
       "bytes": 1648856,
-      "sha256": "ded9b408ee6f05d2ae48fd447aa2392200873fe0b40d30dde7e226fbb5867163"
+      "sha256": "ded9b408ee6f05d2ae48fd447aa2392200873fe0b40d30dde7e226fbb5867163",
+      "spotify_episode_id": "26Xw3sObv9BURsQukYND2b"
     },
     {
       "id": "repeto:polish-french:topic-24",
@@ -291,7 +317,8 @@
       "season": 1,
       "episode": 24,
       "bytes": 1642523,
-      "sha256": "2c8a5b2bb07ce555025bf1611a2b504176521e9c2ec4b24973fe0f1c5c3b51b3"
+      "sha256": "2c8a5b2bb07ce555025bf1611a2b504176521e9c2ec4b24973fe0f1c5c3b51b3",
+      "spotify_episode_id": "6mcKB5IC6GJOnPog2fNjUR"
     },
     {
       "id": "repeto:polish-french:topic-25",
@@ -303,7 +330,8 @@
       "season": 1,
       "episode": 25,
       "bytes": 2538864,
-      "sha256": "974537e62a8ba7e6b133e8843700b31e98d8e1add5a17941542526cdea802cee"
+      "sha256": "974537e62a8ba7e6b133e8843700b31e98d8e1add5a17941542526cdea802cee",
+      "spotify_episode_id": "3JdYSIHQoXpj4SzuCKupAD"
     },
     {
       "id": "repeto:polish-french:topic-26",
@@ -315,7 +343,8 @@
       "season": 1,
       "episode": 26,
       "bytes": 1556766,
-      "sha256": "dccfa15f1983552258cb90c5f286bd852fec956ee595fa0573484914a67941e4"
+      "sha256": "dccfa15f1983552258cb90c5f286bd852fec956ee595fa0573484914a67941e4",
+      "spotify_episode_id": "2ixwxvp3d3ijJcCcSXxw3s"
     },
     {
       "id": "repeto:polish-french:topic-27",
@@ -327,7 +356,8 @@
       "season": 1,
       "episode": 27,
       "bytes": 1561131,
-      "sha256": "e179383b8015c102dd0f2d914c13a843d7a5bef60fef200ede7cb3649f312e05"
+      "sha256": "e179383b8015c102dd0f2d914c13a843d7a5bef60fef200ede7cb3649f312e05",
+      "spotify_episode_id": "2KoQtc5oAvcK0yS9OvzJiA"
     },
     {
       "id": "repeto:polish-french:topic-28",
@@ -339,7 +369,8 @@
       "season": 1,
       "episode": 28,
       "bytes": 1515598,
-      "sha256": "cbfba45cbb3cfffd84c8d75007ae8b1f1e57af530ea833a4aada4cad63917084"
+      "sha256": "cbfba45cbb3cfffd84c8d75007ae8b1f1e57af530ea833a4aada4cad63917084",
+      "spotify_episode_id": "3SHjIir6CxTVp9eapOcXA2"
     },
     {
       "id": "repeto:polish-french:topic-29",
@@ -351,7 +382,8 @@
       "season": 1,
       "episode": 29,
       "bytes": 1069290,
-      "sha256": "50b011be18dce1907829b0dad2c7e9e56e6a3e88d92bfe77b4d315980dee7bc4"
+      "sha256": "50b011be18dce1907829b0dad2c7e9e56e6a3e88d92bfe77b4d315980dee7bc4",
+      "spotify_episode_id": "2HsWChq1nbGfFaOMUQmEES"
     },
     {
       "id": "repeto:polish-french:topic-30",
@@ -363,7 +395,8 @@
       "season": 1,
       "episode": 30,
       "bytes": 839254,
-      "sha256": "b5bd1fbd126badd1f3412c8af202064b9820aadd3edab2f3baae368d17469ced"
+      "sha256": "b5bd1fbd126badd1f3412c8af202064b9820aadd3edab2f3baae368d17469ced",
+      "spotify_episode_id": "0apwRTnvCosmUcMGwxICIV"
     },
     {
       "id": "repeto:polish-french:topic-31",
@@ -375,7 +408,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2027784,
-      "sha256": "9d9e24ac31c3a42be4ed6be1178ee011e96dbb4b167fa2c691ad3b2398ca6a90"
+      "sha256": "9d9e24ac31c3a42be4ed6be1178ee011e96dbb4b167fa2c691ad3b2398ca6a90",
+      "spotify_episode_id": "6cIfTPPFTJs1Db6jcz5tCO"
     },
     {
       "id": "repeto:polish-french:topic-32",
@@ -387,7 +421,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 1943038,
-      "sha256": "1910fd7fa7980e722947ab658d9effd9bd92c7214e593e6d305e39c9c5ecf3ed"
+      "sha256": "1910fd7fa7980e722947ab658d9effd9bd92c7214e593e6d305e39c9c5ecf3ed",
+      "spotify_episode_id": "3BFLWe766MeHIeCBpyKQ8n"
     },
     {
       "id": "repeto:polish-french:topic-33",
@@ -399,7 +434,8 @@
       "season": 1,
       "episode": 33,
       "bytes": 3598499,
-      "sha256": "514101e3e2ffca49b147d8b067edbca0283ea1105a2e9f2add2a462e817064a7"
+      "sha256": "514101e3e2ffca49b147d8b067edbca0283ea1105a2e9f2add2a462e817064a7",
+      "spotify_episode_id": "1L4Jr7fTWxlRxIpIaMpZ5u"
     },
     {
       "id": "magical_radio:pl:fr:chapter-01",
@@ -412,7 +448,8 @@
       "season": 2,
       "episode": 1,
       "bytes": 1933035,
-      "sha256": "764d3a7eaf06491c1f988a41dfe831e541c369016d2721a8d2659f5a39aedbe9"
+      "sha256": "764d3a7eaf06491c1f988a41dfe831e541c369016d2721a8d2659f5a39aedbe9",
+      "spotify_episode_id": "1nqfcWeqIq5AtL8BeJXuN8"
     },
     {
       "id": "magical_radio:pl:fr:chapter-02",
@@ -425,7 +462,8 @@
       "season": 2,
       "episode": 2,
       "bytes": 1761981,
-      "sha256": "5df01fc85c891379b0fb9e2c1a7709da03b1865384d66e629e5deb23418eb36b"
+      "sha256": "5df01fc85c891379b0fb9e2c1a7709da03b1865384d66e629e5deb23418eb36b",
+      "spotify_episode_id": "6ealrm4wRXQMHrCLZYh9ni"
     },
     {
       "id": "magical_radio:pl:fr:chapter-03",
@@ -438,7 +476,8 @@
       "season": 2,
       "episode": 3,
       "bytes": 2385336,
-      "sha256": "903cd7008556cc631c8939c985733f76f8fb66702e1f263cb95df00c73c5134f"
+      "sha256": "903cd7008556cc631c8939c985733f76f8fb66702e1f263cb95df00c73c5134f",
+      "spotify_episode_id": "37Udy65qB5j3pK7gH3I9WT"
     },
     {
       "id": "magical_radio:pl:fr:chapter-04",
@@ -451,7 +490,8 @@
       "season": 2,
       "episode": 4,
       "bytes": 1737194,
-      "sha256": "a9629d8220bf16caf9b7a4a7a108af603518e3d158438512122e1c0743875416"
+      "sha256": "a9629d8220bf16caf9b7a4a7a108af603518e3d158438512122e1c0743875416",
+      "spotify_episode_id": "6wNlzKfQHQ8YAIFlB57tvr"
     },
     {
       "id": "magical_radio:pl:fr:chapter-05",
@@ -464,7 +504,8 @@
       "season": 2,
       "episode": 5,
       "bytes": 1666133,
-      "sha256": "ffcf221a09f610c6f01c73ab1d6dfa73db840d1f5bacf41846384bfb72f32405"
+      "sha256": "ffcf221a09f610c6f01c73ab1d6dfa73db840d1f5bacf41846384bfb72f32405",
+      "spotify_episode_id": "2Z0d7u9teNYHhlLxXNJ0ap"
     },
     {
       "id": "magical_radio:pl:fr:chapter-06",
@@ -477,7 +518,8 @@
       "season": 2,
       "episode": 6,
       "bytes": 1367881,
-      "sha256": "e5566a297b51bd603ec10c8c492d1296621ec0c31e1b50ed0bf2608f8a68782f"
+      "sha256": "e5566a297b51bd603ec10c8c492d1296621ec0c31e1b50ed0bf2608f8a68782f",
+      "spotify_episode_id": "14Fj92HofdnPFzEDMbduoB"
     },
     {
       "id": "magical_radio:pl:fr:chapter-07",
@@ -490,7 +532,8 @@
       "season": 2,
       "episode": 7,
       "bytes": 2338529,
-      "sha256": "c3c76f997cfa7c34f2b9aa6b657297c3df2fcae4e93219571d45e030b5d33006"
+      "sha256": "c3c76f997cfa7c34f2b9aa6b657297c3df2fcae4e93219571d45e030b5d33006",
+      "spotify_episode_id": "05vaZZU0vcFF5gDVOM88z5"
     },
     {
       "id": "magical_radio:pl:fr:chapter-08",
@@ -503,7 +546,8 @@
       "season": 2,
       "episode": 8,
       "bytes": 1476212,
-      "sha256": "6f14984c5a9295f9106a4b2c65ba0b5d2cee3ad10df51355e89c01294eeb404e"
+      "sha256": "6f14984c5a9295f9106a4b2c65ba0b5d2cee3ad10df51355e89c01294eeb404e",
+      "spotify_episode_id": "4gylLverID152fYgFjv7NL"
     }
   ],
   "seasons": {
@@ -511,5 +555,6 @@
     "2": "Magiczne Radio"
   },
   "title": "Repeto.stream – Uczę się francuskiego",
-  "description": "Ucz się francuskiego, słuchając i mówiąc – z polskim jako wsparciem. Repeto.stream to kurs audio dla początkujących w każdym wieku: dzieci, rodziców, dziadków i wszystkich, którzy chcą zacząć naukę francuskiego. Nie potrzebujesz wcześniejszej wiedzy ani podręcznika.\n\nJak to działa: słyszysz słowo lub zdanie po polsku, a potem masz chwilę, by powiedzieć je po francusku. Następnie usłyszysz odpowiedź dwa razy i będziesz mieć czas, by powtórzyć wymowę.\n\nW kursie znajdziesz:\n• Frazy: 33 krótkie tematy, od powitań i liczb po jedzenie, emocje i codzienne sytuacje.\n• Opowieść „Magiczne Radio” (La radio magique): jeden rozdział w każdym odcinku. Najpierw słuchasz rozdziału po francusku, ćwiczysz słownictwo, a potem słuchasz go ponownie.\n• Kolejne opowieści są w przygotowaniu – nowe odcinki będą dodawane regularnie. Obserwuj podcast, żeby ich nie przegapić.\n\nJak korzystać z kursu:\n• Zacznij od pierwszego odcinka z frazami i słuchaj po kolei.\n• Odpowiadaj na głos w przerwie – spróbuj samodzielnie przypomnieć sobie słowa.\n• Odtwórz odcinek ponownie, aż zdążysz odpowiedzieć przed głosem lektora.\n• Słuchanie w tle może pomóc oswoić się z brzmieniem i melodią języka. Ćwicz też aktywnie, powtarzając i odpowiadając w przerwach.\n\nPodoba Ci się ten format? Repeto.stream jest dostępne także w innych językach – ten sam układ pozwoli Ci od razu poczuć się swobodnie. Wyszukaj „Repeto.stream” w swojej aplikacji do podcastów.\n\nNapisz do nas! Sugestie dotyczące nowych języków, poprawki i pomysły na opowieści są mile widziane: repeto.stream@gmail.com\n\nGłosy zostały wygenerowane przez AI (Microsoft Azure)."
+  "description": "Ucz się francuskiego, słuchając i mówiąc – z podpowiedziami po polsku. Repeto.stream to kurs audio dla początkujących w każdym wieku: dzieci, rodziców, dziadków i wszystkich, którzy chcą zacząć naukę francuskiego. Nie potrzebujesz wcześniejszej wiedzy ani podręcznika.\n\nJak to działa: słyszysz słowo lub zdanie po polsku, a potem masz chwilę, by powiedzieć je po francusku. Następnie usłyszysz odpowiedź dwa razy i będziesz mieć czas, by powtórzyć wymowę.\n\nW kursie znajdziesz:\n• Frazy: 33 krótkie tematy, od powitań i liczb po jedzenie, emocje i codzienne sytuacje.\n• Opowieść „Magiczne Radio” (La radio magique): jeden rozdział w każdym odcinku. Najpierw słuchasz rozdziału po francusku, ćwiczysz słownictwo, a potem słuchasz go ponownie.\n• Kolejne opowieści są w przygotowaniu – nowe odcinki będą dodawane regularnie. Obserwuj podcast, żeby ich nie przegapić.\n\nJak korzystać z kursu:\n• Zacznij od pierwszego odcinka z frazami i słuchaj po kolei.\n• Odpowiadaj na głos w przerwie – spróbuj samodzielnie przypomnieć sobie słowa.\n• Odtwórz odcinek ponownie, aż zdążysz odpowiedzieć przed głosem lektora.\n• Słuchanie w tle może pomóc oswoić się z brzmieniem i melodią języka. Ćwicz też aktywnie, powtarzając i odpowiadając w przerwach.\n\nPodoba Ci się ten format? Repeto.stream jest dostępne także w innych językach – ten sam układ pozwoli Ci od razu poczuć się swobodnie. Wyszukaj „Repeto.stream” w swojej aplikacji do podcastów.\n\nNapisz do nas! Sugestie dotyczące nowych języków, poprawki i pomysły na opowieści są mile widziane: repeto.stream@gmail.com\n\nGłosy zostały wygenerowane przez AI (Microsoft Azure).",
+  "spotify_show_id": "3sAS3XIR0Hsp0MMYXBgSkQ"
 }
