@@ -1,0 +1,2062 @@
+{
+  "schema_version": 1,
+  "pull_request": 65,
+  "approved_sha": "f8022af240b3bc66568bb81b0cff0ff386356794",
+  "input_sha256": "dbfa190f8c085566ab0b64315543d599f2d4ea2d25d56b89e69e93af8ad9f621",
+  "targets": [
+    {
+      "kind": "practice",
+      "course": "french-english",
+      "source": "fr",
+      "target": "en",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "french-german",
+      "source": "fr",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "french-polish",
+      "source": "fr",
+      "target": "pl",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "french-russian",
+      "source": "fr",
+      "target": "ru",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "french-spanish",
+      "source": "fr",
+      "target": "es",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "french-swedish",
+      "source": "fr",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "story",
+      "course": "french-english",
+      "source": "fr",
+      "target": "en",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "french-german",
+      "source": "fr",
+      "target": "de",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "french-polish",
+      "source": "fr",
+      "target": "pl",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "french-russian",
+      "source": "fr",
+      "target": "ru",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "french-spanish",
+      "source": "fr",
+      "target": "es",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "french-swedish",
+      "source": "fr",
+      "target": "sv",
+      "story_id": "magical_radio"
+    }
+  ],
+  "items": [
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-01",
+      "file": "practice/01_greetings_fr_en_double_2026-12-12_08-34-43.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/01_greetings_fr_en_double_2026-12-12_08-34-43.mp3",
+      "size": 2137160,
+      "sha256": "b2c971d860c17422dd02704a43b332329d6988c0ccec3a47c3a408fa48ba9d85"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-02",
+      "file": "practice/02_numbers_fr_en_double_2026-12-12_08-35-10.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/02_numbers_fr_en_double_2026-12-12_08-35-10.mp3",
+      "size": 1903871,
+      "sha256": "f422f777dd171ce402a63fd81e4d7895163f89ccce7c282e397fd83e392ecde7"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-03",
+      "file": "practice/03_colors_fr_en_double_2026-12-12_08-35-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/03_colors_fr_en_double_2026-12-12_08-35-36.mp3",
+      "size": 1775937,
+      "sha256": "23bb3127ce78bfb3f1dd5942a4d5196412844a175e89788ef8ba53e5cc023b73"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-04",
+      "file": "practice/04_animals_fr_en_double_2026-12-12_08-35-57.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/04_animals_fr_en_double_2026-12-12_08-35-57.mp3",
+      "size": 2461411,
+      "sha256": "cd64d04a04127dbc57fa8ecb400822350dcebadf7154ff0db6b5d54a2359564e"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-05",
+      "file": "practice/05_family_fr_en_double_2026-12-12_08-36-28.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/05_family_fr_en_double_2026-12-12_08-36-28.mp3",
+      "size": 1744714,
+      "sha256": "98066cfa98394c9310eedd103561eeb29a4cbc39cbbd6f7a554ddfe97d1d2eb3"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-06",
+      "file": "practice/06_food_fr_en_double_2026-12-12_08-36-46.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/06_food_fr_en_double_2026-12-12_08-36-46.mp3",
+      "size": 2921601,
+      "sha256": "745ea7c5f29bba35332359f727eeb439cee28ede0ebcaa2f2dd5b011de313939"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-07",
+      "file": "practice/07_body_fr_en_double_2026-12-12_08-37-22.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/07_body_fr_en_double_2026-12-12_08-37-22.mp3",
+      "size": 2130424,
+      "sha256": "66fbfe83563f160e44e16b18e45a356c4e46d4a1dd78db66c8932a1a47ff5af8"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-08",
+      "file": "practice/08_clothing_fr_en_double_2026-12-12_08-37-49.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/08_clothing_fr_en_double_2026-12-12_08-37-49.mp3",
+      "size": 1882850,
+      "sha256": "b9b72f36ca4a84e80cd2db469cb0fd47382c30745164ee6c8f27b811aabfc4ce"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-09",
+      "file": "practice/09_home_fr_en_double_2026-12-12_08-38-09.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/09_home_fr_en_double_2026-12-12_08-38-09.mp3",
+      "size": 2292596,
+      "sha256": "325ddb60a7456478808546cd0ba95e3d6335b5fd6d3ebca4d6e11fe6e5f1bb12"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-10",
+      "file": "practice/10_school_fr_en_double_2026-12-12_08-38-37.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/10_school_fr_en_double_2026-12-12_08-38-37.mp3",
+      "size": 2598921,
+      "sha256": "df2cab67f3cb4f81c6323943590139f29c3269e8437fce34af120bf943202099"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-11",
+      "file": "practice/11_weather_fr_en_double_2026-12-12_08-39-07.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/11_weather_fr_en_double_2026-12-12_08-39-07.mp3",
+      "size": 1504129,
+      "sha256": "054e9c317f6ce03617e2fc6aec936972ab096a7023578be7eb7bb647661688e7"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-12",
+      "file": "practice/12_seasons_fr_en_double_2026-12-12_08-39-25.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/12_seasons_fr_en_double_2026-12-12_08-39-25.mp3",
+      "size": 1280960,
+      "sha256": "b9c4988108e4fe8100d23f4053e2ea54750a46efa627697a01939aaa4d0e811e"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-13",
+      "file": "practice/13_days_and_time_fr_en_double_2026-12-12_08-39-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/13_days_and_time_fr_en_double_2026-12-12_08-39-38.mp3",
+      "size": 1881802,
+      "sha256": "2a093d0246ffb1c681b503b8a2eb365714ba551e77147bc436aa683d6a02e16c"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-14",
+      "file": "practice/14_toys_and_play_fr_en_double_2026-12-12_08-39-59.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/14_toys_and_play_fr_en_double_2026-12-12_08-39-59.mp3",
+      "size": 2171540,
+      "sha256": "c57cd111370ec9c4b7b0f0c799d8ebef0ac74f1d5dfda07cc044bf8ca984bde4"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-15",
+      "file": "practice/15_sports_and_activities_fr_en_double_2026-12-12_08-40-24.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/15_sports_and_activities_fr_en_double_2026-12-12_08-40-24.mp3",
+      "size": 1698548,
+      "sha256": "364cd90de67b9459687ce4a5d41258b9fc076c80422d9166f9ef307f27f49474"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-16",
+      "file": "practice/16_i_want_i_need_fr_en_double_2026-12-12_08-40-42.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/16_i_want_i_need_fr_en_double_2026-12-12_08-40-42.mp3",
+      "size": 2024965,
+      "sha256": "3613a6ba5125f863f878351d3e2ceb1fb8f9badfdd43ea948fcbee22dee23bc8"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-17",
+      "file": "practice/17_where_is_fr_en_double_2026-12-12_08-41-01.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/17_where_is_fr_en_double_2026-12-12_08-41-01.mp3",
+      "size": 1913248,
+      "sha256": "4c919c5cc4aab57c349c4cbc360cf62d1fe096c9e0fd0d771433403c87329a03"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-18",
+      "file": "practice/18_feelings_and_emotions_fr_en_double_2026-12-12_08-41-21.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/18_feelings_and_emotions_fr_en_double_2026-12-12_08-41-21.mp3",
+      "size": 1824750,
+      "sha256": "adee8997058f8ce8a1f5ddf4d2fb025f64063106e6cc6ea2ad024e6fd166bd9a"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-19",
+      "file": "practice/19_transport_fr_en_double_2026-12-12_08-41-41.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/19_transport_fr_en_double_2026-12-12_08-41-41.mp3",
+      "size": 1621415,
+      "sha256": "23f92d8a8a5b2c133739cb0b7b1b1b59be98e3cc759c5786512802ecf3265040"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-20",
+      "file": "practice/20_nature_fr_en_double_2026-12-12_08-41-58.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/20_nature_fr_en_double_2026-12-12_08-41-58.mp3",
+      "size": 1619981,
+      "sha256": "34aad844436e4e700cfe4639d1988bc43761644af8a3247874a658ba2100e597"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-21",
+      "file": "practice/21_holidays_and_celebrations_fr_en_double_2026-12-12_08-42-18.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/21_holidays_and_celebrations_fr_en_double_2026-12-12_08-42-18.mp3",
+      "size": 1561865,
+      "sha256": "8347ba56446500c9320d7041a9e6d5c05444caf18a406cce95a79a38664c227e"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-22",
+      "file": "practice/22_daily_routine_fr_en_double_2026-12-12_08-42-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/22_daily_routine_fr_en_double_2026-12-12_08-42-34.mp3",
+      "size": 2027354,
+      "sha256": "f9276d70add790c0885bd71fc1870a0cbcf09c3987ef77fd9c5321a527fed702"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-23",
+      "file": "practice/23_asking_and_requests_fr_en_double_2026-12-12_08-42-54.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/23_asking_and_requests_fr_en_double_2026-12-12_08-42-54.mp3",
+      "size": 1594757,
+      "sha256": "7fbebbeead34e7497fc712f3aaeed5e2bdfba9d831b09558069d7002d0613f1b"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-24",
+      "file": "practice/24_opposites_fr_en_double_2026-12-12_08-43-12.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/24_opposites_fr_en_double_2026-12-12_08-43-12.mp3",
+      "size": 1595484,
+      "sha256": "aad601031b2e57b2a18c13c7713d2338ca8a90c8911100dfdee275ab2f107600"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-25",
+      "file": "practice/25_actions_and_verbs_fr_en_double_2026-12-12_08-43-31.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/25_actions_and_verbs_fr_en_double_2026-12-12_08-43-31.mp3",
+      "size": 2381336,
+      "sha256": "0e0dd5ac096a49558ab13618ac04d02ba789849c1c3b0908608c1d1ad65d4e60"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-26",
+      "file": "practice/26_places_in_town_fr_en_double_2026-12-12_08-44-01.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/26_places_in_town_fr_en_double_2026-12-12_08-44-01.mp3",
+      "size": 1545047,
+      "sha256": "ffb3791f092d13d887b7eee194d61f4dedb6272349c20ef5b069ca7652842d79"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-27",
+      "file": "practice/27_technology_fr_en_double_2026-12-12_08-44-17.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/27_technology_fr_en_double_2026-12-12_08-44-17.mp3",
+      "size": 1489136,
+      "sha256": "44843b44e7eef6a447c4a4b5816d09f808dc0d74b40151251c6aaf550d232663"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-28",
+      "file": "practice/28_music_and_art_fr_en_double_2026-12-12_08-44-33.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/28_music_and_art_fr_en_double_2026-12-12_08-44-33.mp3",
+      "size": 1489011,
+      "sha256": "5096e31d2a1cda77d3b749e4e9b4113843e14050608fbddf3b761a296cda4b57"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-29",
+      "file": "practice/29_polite_phrases_fr_en_double_2026-12-12_08-44-49.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/29_polite_phrases_fr_en_double_2026-12-12_08-44-49.mp3",
+      "size": 1032006,
+      "sha256": "04bad0d186ae3d8f7984542ef7c4f1b51de9129c195cb04f813072a973083cd1"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-30",
+      "file": "practice/30_review_and_recap_fr_en_double_2026-12-12_08-45-00.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/30_review_and_recap_fr_en_double_2026-12-12_08-45-00.mp3",
+      "size": 802834,
+      "sha256": "9f325597bdaa7e55e66e6c7d4a3f991e2fa900ce88aa532cb64401e435c1d8f9"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-31",
+      "file": "practice/31_winter_is_here_fr_en_double_2026-12-12_08-45-08.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/31_winter_is_here_fr_en_double_2026-12-12_08-45-08.mp3",
+      "size": 1995183,
+      "sha256": "b79892cb62c25b3562b1ecbfe604b4d3bc83bb25356e405694dcf8b7a435cc86"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-32",
+      "file": "practice/32_at_the_christmas_market_fr_en_double_2026-12-12_08-45-25.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/32_at_the_christmas_market_fr_en_double_2026-12-12_08-45-25.mp3",
+      "size": 1920297,
+      "sha256": "a1f15a15fd15b4f21235a32fb9afcf47c71b5c9fdf3998ed1b603e14f8da5716"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "repeto:french-english:topic-33",
+      "file": "practice/33_on_the_slopes_fr_en_double_2026-12-12_08-45-43.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/practice/33_on_the_slopes_fr_en_double_2026-12-12_08-45-43.mp3",
+      "size": 3356070,
+      "sha256": "20214e18b3b8033011fc5b1c5618273183435c5b92d950449d2a8f85582ff0a2"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "magical_radio:fr:en:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_fr_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/stories/magical_radio/01_chapter_01_fr_en_2026-12-12_09-30-34.mp3",
+      "size": 1962101,
+      "sha256": "7e9adba30340613807a3884affded4d5f2862d9beb8bbcefc721585093d25160"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "magical_radio:fr:en:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_fr_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/stories/magical_radio/02_chapter_02_fr_en_2026-12-12_09-30-34.mp3",
+      "size": 1705892,
+      "sha256": "981581c687b080bfcc4f492b609a0055265327723170f2cc0977ca6379b035a1"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "magical_radio:fr:en:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_fr_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/stories/magical_radio/03_chapter_03_fr_en_2026-12-12_09-30-34.mp3",
+      "size": 2308469,
+      "sha256": "a0d50457ef7a26c33336233bc4ff86f80ecc63e370c8e3f5b7c95cf71624127a"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "magical_radio:fr:en:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_fr_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/stories/magical_radio/04_chapter_04_fr_en_2026-12-12_09-30-34.mp3",
+      "size": 1667572,
+      "sha256": "bbbf645af458ef3fb7feedfb00551958158b1f7e0af9981a54fa11eac0c32209"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "magical_radio:fr:en:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_fr_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/stories/magical_radio/05_chapter_05_fr_en_2026-12-12_09-30-34.mp3",
+      "size": 1686705,
+      "sha256": "4131361ff21855923f6ec42325d77474cfef931335087bfe9d39761ec2fb1f75"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "magical_radio:fr:en:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_fr_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/stories/magical_radio/06_chapter_06_fr_en_2026-12-12_09-30-34.mp3",
+      "size": 1390096,
+      "sha256": "11858ba26761298d6d966d6c17b7b607ac0fda22e2389bb3e78da484468ff756"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "magical_radio:fr:en:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_fr_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/stories/magical_radio/07_chapter_07_fr_en_2026-12-12_09-30-34.mp3",
+      "size": 2330904,
+      "sha256": "8c238f8e676d1af14dd1cf6ae4a7d04d858037d58ae762e633282d2abf0d0c94"
+    },
+    {
+      "course": "french-english",
+      "episode_id": "magical_radio:fr:en:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_fr_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-english/audio/stories/magical_radio/08_chapter_08_fr_en_2026-12-12_09-30-34.mp3",
+      "size": 1463642,
+      "sha256": "09ab85200e6755879c5d249be081d92fc718c0452a95a1da271f5e0b394c3513"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-01",
+      "file": "practice/01_greetings_fr_de_double_2026-12-12_08-46-18.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/01_greetings_fr_de_double_2026-12-12_08-46-18.mp3",
+      "size": 2179845,
+      "sha256": "bc131e7b364dde7c539e428edbd3bb30d7e8d4e23d5a0e2ca5a24ff5e6241d1d"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-02",
+      "file": "practice/02_numbers_fr_de_double_2026-12-12_08-46-35.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/02_numbers_fr_de_double_2026-12-12_08-46-35.mp3",
+      "size": 1918891,
+      "sha256": "d129dbd96713649030e6baf855d5dceaccfd43ad37115fe74a24cb7de4e2422a"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-03",
+      "file": "practice/03_colors_fr_de_double_2026-12-12_08-46-52.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/03_colors_fr_de_double_2026-12-12_08-46-52.mp3",
+      "size": 1858424,
+      "sha256": "24a31149dea0e445af12765d7dcfb10605c308f946e5068cba9d3cafef041f26"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-04",
+      "file": "practice/04_animals_fr_de_double_2026-12-12_08-47-06.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/04_animals_fr_de_double_2026-12-12_08-47-06.mp3",
+      "size": 2496126,
+      "sha256": "16ac87b97f70110dad2291c500f1b475e0832460282b318761c815e6dc9b1221"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-05",
+      "file": "practice/05_family_fr_de_double_2026-12-12_08-47-27.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/05_family_fr_de_double_2026-12-12_08-47-27.mp3",
+      "size": 1815837,
+      "sha256": "0f23a99c636d35192751ce62ac261059087c4b942f81760b1fbfac9b93d4ca57"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-06",
+      "file": "practice/06_food_fr_de_double_2026-12-12_08-47-39.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/06_food_fr_de_double_2026-12-12_08-47-39.mp3",
+      "size": 2938557,
+      "sha256": "e761de4ce30d4827ce3c22126189e85458e13268f998aa8b1ef595e06b527a63"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-07",
+      "file": "practice/07_body_fr_de_double_2026-12-12_08-48-03.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/07_body_fr_de_double_2026-12-12_08-48-03.mp3",
+      "size": 2183695,
+      "sha256": "140f76e67aa0bddae7666bc7573e31029bb0c52c8fb73d4766a4c538f0f4c40f"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-08",
+      "file": "practice/08_clothing_fr_de_double_2026-12-12_08-48-21.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/08_clothing_fr_de_double_2026-12-12_08-48-21.mp3",
+      "size": 1898590,
+      "sha256": "02a3afeb4b9471c81375d7645402de905c2651893dcd7ff1941be67c239fbef7"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-09",
+      "file": "practice/09_home_fr_de_double_2026-12-12_08-48-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/09_home_fr_de_double_2026-12-12_08-48-36.mp3",
+      "size": 2366032,
+      "sha256": "bbb34f55eb302cc2f1ed40416cd1fff9937450807d530030d88b67d7aa2ea38e"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-10",
+      "file": "practice/10_school_fr_de_double_2026-12-12_08-48-55.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/10_school_fr_de_double_2026-12-12_08-48-55.mp3",
+      "size": 2670011,
+      "sha256": "83f22bcf3e9b9f5ea54f9538d46d6efe6c46663511b21408aeb745067a22e031"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-11",
+      "file": "practice/11_weather_fr_de_double_2026-12-12_08-49-15.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/11_weather_fr_de_double_2026-12-12_08-49-15.mp3",
+      "size": 1533662,
+      "sha256": "b416d433bac132fae750022647444a7457222a1a2f4b837a89b963d1edf7a279"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-12",
+      "file": "practice/12_seasons_fr_de_double_2026-12-12_08-49-27.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/12_seasons_fr_de_double_2026-12-12_08-49-27.mp3",
+      "size": 1310283,
+      "sha256": "55a604376f88de39e8f08d94e7a7e1fa232eba88cdc65349527ee29d432eeb99"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-13",
+      "file": "practice/13_days_and_time_fr_de_double_2026-12-12_08-49-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/13_days_and_time_fr_de_double_2026-12-12_08-49-36.mp3",
+      "size": 1865844,
+      "sha256": "a0a0b0e1a9db632f0b4d88a0274fd6849c1715d18fd4244dd427cb69071628ae"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-14",
+      "file": "practice/14_toys_and_play_fr_de_double_2026-12-12_08-49-50.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/14_toys_and_play_fr_de_double_2026-12-12_08-49-50.mp3",
+      "size": 2288506,
+      "sha256": "84470e836c62ebe7571b551ebaad06fc8aeafffb63a7bffc1fce9e998c8f98fb"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-15",
+      "file": "practice/15_sports_and_activities_fr_de_double_2026-12-12_08-50-06.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/15_sports_and_activities_fr_de_double_2026-12-12_08-50-06.mp3",
+      "size": 1732818,
+      "sha256": "c861e92ace45a364a51a0ccd89dadc6b18d5ae1059970e4eeb4499ce567040aa"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-16",
+      "file": "practice/16_i_want_i_need_fr_de_double_2026-12-12_08-50-18.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/16_i_want_i_need_fr_de_double_2026-12-12_08-50-18.mp3",
+      "size": 2067131,
+      "sha256": "435c7905c7a412b27af030ef1e3db582bbca1069100d9e1312cf0ebbda97d212"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-17",
+      "file": "practice/17_where_is_fr_de_double_2026-12-12_08-50-32.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/17_where_is_fr_de_double_2026-12-12_08-50-32.mp3",
+      "size": 1976186,
+      "sha256": "74878ad8d6d868517200542ae6c53dabcf92be4dd65b607da1f448a135f78376"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-18",
+      "file": "practice/18_feelings_and_emotions_fr_de_double_2026-12-12_08-50-46.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/18_feelings_and_emotions_fr_de_double_2026-12-12_08-50-46.mp3",
+      "size": 1941455,
+      "sha256": "485750518119469df4c4c7fbbebba9dc1816d29458a730531e2492b8691d13d4"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-19",
+      "file": "practice/19_transport_fr_de_double_2026-12-12_08-50-59.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/19_transport_fr_de_double_2026-12-12_08-50-59.mp3",
+      "size": 1674866,
+      "sha256": "abe56e8837d71cb0e1544c900524e95c49cd32973242a2ec29f5fc42fa5d911c"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-20",
+      "file": "practice/20_nature_fr_de_double_2026-12-12_08-51-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/20_nature_fr_de_double_2026-12-12_08-51-11.mp3",
+      "size": 1588058,
+      "sha256": "5f00564d7b065d89469682d4c095550ab9d2b360f7c298c8add3bbc689b97ac3"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-21",
+      "file": "practice/21_holidays_and_celebrations_fr_de_double_2026-12-12_08-51-24.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/21_holidays_and_celebrations_fr_de_double_2026-12-12_08-51-24.mp3",
+      "size": 1704738,
+      "sha256": "cb9a659cfde84982fffce395be8ac01df221c808a14931a5d2956f52f29ac607"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-22",
+      "file": "practice/22_daily_routine_fr_de_double_2026-12-12_08-51-35.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/22_daily_routine_fr_de_double_2026-12-12_08-51-35.mp3",
+      "size": 2101877,
+      "sha256": "2783f42a8cba6fd50bfd1e50cc790b4a27735069da9d5b53588a6d8bc0a34d52"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-23",
+      "file": "practice/23_asking_and_requests_fr_de_double_2026-12-12_08-51-50.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/23_asking_and_requests_fr_de_double_2026-12-12_08-51-50.mp3",
+      "size": 1704671,
+      "sha256": "71ae3fa885acd0444d6ebb9282df4709509a7b0a045514ef94fdad40123eed0e"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-24",
+      "file": "practice/24_opposites_fr_de_double_2026-12-12_08-52-02.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/24_opposites_fr_de_double_2026-12-12_08-52-02.mp3",
+      "size": 1662869,
+      "sha256": "417e06e2088de8f3a8b3b8f607a723a774ec4a4655577813da3f430366411d85"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-25",
+      "file": "practice/25_actions_and_verbs_fr_de_double_2026-12-12_08-52-15.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/25_actions_and_verbs_fr_de_double_2026-12-12_08-52-15.mp3",
+      "size": 2494531,
+      "sha256": "dda27d20b5adbad227c890564b578144a39a7d320f429d062323cf474ec12193"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-26",
+      "file": "practice/26_places_in_town_fr_de_double_2026-12-12_08-52-35.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/26_places_in_town_fr_de_double_2026-12-12_08-52-35.mp3",
+      "size": 1661308,
+      "sha256": "bf9da3da9d2db8448b5100c4fcfeb9c6bbb4146d649e8629b29042cbc0932c87"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-27",
+      "file": "practice/27_technology_fr_de_double_2026-12-12_08-52-46.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/27_technology_fr_de_double_2026-12-12_08-52-46.mp3",
+      "size": 1582046,
+      "sha256": "42ad3e6a5dadeb68dbf0b43695f5193135bbf11f37ec0a95f10c59b9502b3dbe"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-28",
+      "file": "practice/28_music_and_art_fr_de_double_2026-12-12_08-52-57.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/28_music_and_art_fr_de_double_2026-12-12_08-52-57.mp3",
+      "size": 1543397,
+      "sha256": "a704de15af2b0413808f801c2fc3c27683273c2df8e5957ab1858d5fd94402f8"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-29",
+      "file": "practice/29_polite_phrases_fr_de_double_2026-12-12_08-53-08.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/29_polite_phrases_fr_de_double_2026-12-12_08-53-08.mp3",
+      "size": 1079906,
+      "sha256": "6f8a53bbe4447dd2241600c22e32ad39c4354cfe19995e7f8d60c40a22ea83d9"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-30",
+      "file": "practice/30_review_and_recap_fr_de_double_2026-12-12_08-53-15.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/30_review_and_recap_fr_de_double_2026-12-12_08-53-15.mp3",
+      "size": 825630,
+      "sha256": "6ae7f91b7817db95e86df6ce5aeb8ec532d2dfb743dd06a40eb365029cdff4a2"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-31",
+      "file": "practice/31_winter_is_here_fr_de_double_2026-12-12_08-53-21.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/31_winter_is_here_fr_de_double_2026-12-12_08-53-21.mp3",
+      "size": 2105037,
+      "sha256": "de151aa0768f53c1a68ff3e92f9320819e0ce230526d096452affe1e41113235"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-32",
+      "file": "practice/32_at_the_christmas_market_fr_de_double_2026-12-12_08-53-33.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/32_at_the_christmas_market_fr_de_double_2026-12-12_08-53-33.mp3",
+      "size": 2021871,
+      "sha256": "e81dfb0e6942a43b7573cde284ac2dfd3dbb6ee1649b2cc477fa85c725e6f901"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "repeto:french-german:topic-33",
+      "file": "practice/33_on_the_slopes_fr_de_double_2026-12-12_08-53-44.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/practice/33_on_the_slopes_fr_de_double_2026-12-12_08-53-44.mp3",
+      "size": 3641274,
+      "sha256": "3c996dff9ea64b17a1242af2c84cd2c8293137f2bcb5f933629c2bfe2c9154b2"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "magical_radio:fr:de:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_fr_de_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/stories/magical_radio/01_chapter_01_fr_de_2026-12-12_09-32-38.mp3",
+      "size": 2072902,
+      "sha256": "dea06ac1a5fe8d9ef66fb1cab9420204cf5f424bc39f1b636b7c949d699a67db"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "magical_radio:fr:de:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_fr_de_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/stories/magical_radio/02_chapter_02_fr_de_2026-12-12_09-32-38.mp3",
+      "size": 1793549,
+      "sha256": "9d51adb028d551257e0191269085cbbbd85b458c415a8940a8a4b4d69853492c"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "magical_radio:fr:de:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_fr_de_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/stories/magical_radio/03_chapter_03_fr_de_2026-12-12_09-32-38.mp3",
+      "size": 2471176,
+      "sha256": "5a8eb53feb0bbf0ed4fb523f8989241a099aff04a28c6c0d1e6c905bbca252b6"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "magical_radio:fr:de:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_fr_de_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/stories/magical_radio/04_chapter_04_fr_de_2026-12-12_09-32-38.mp3",
+      "size": 1695248,
+      "sha256": "9c06de2598b5e9ba0e76c11411b5da675bbb5f49e56405372709316839278e87"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "magical_radio:fr:de:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_fr_de_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/stories/magical_radio/05_chapter_05_fr_de_2026-12-12_09-32-38.mp3",
+      "size": 1745658,
+      "sha256": "eee67fe9dd53c906f31d1873123ee42106cdc6aba1e4950c9f682e0f09837a59"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "magical_radio:fr:de:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_fr_de_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/stories/magical_radio/06_chapter_06_fr_de_2026-12-12_09-32-38.mp3",
+      "size": 1429610,
+      "sha256": "ace66cb97189f8a73d1c1aec2e93f3910735f5cf3d3e1e901b141f6f0be65013"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "magical_radio:fr:de:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_fr_de_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/stories/magical_radio/07_chapter_07_fr_de_2026-12-12_09-32-38.mp3",
+      "size": 2489934,
+      "sha256": "932f01c459bcec4fb6b674e5f2e8bf61db5f66b40db8851e6876b68841017560"
+    },
+    {
+      "course": "french-german",
+      "episode_id": "magical_radio:fr:de:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_fr_de_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-german/audio/stories/magical_radio/08_chapter_08_fr_de_2026-12-12_09-32-38.mp3",
+      "size": 1548951,
+      "sha256": "4c6312edd952296381ca5f8b06334f3f8fa9f6dda4e1b84ec12a9f1784b0ac56"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-01",
+      "file": "practice/01_greetings_fr_pl_double_2026-12-12_08-54-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/01_greetings_fr_pl_double_2026-12-12_08-54-11.mp3",
+      "size": 2222312,
+      "sha256": "1b3c92d67f5921515e8524b493132c1b5521861dc59575d611c77612883558cf"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-02",
+      "file": "practice/02_numbers_fr_pl_double_2026-12-12_08-54-29.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/02_numbers_fr_pl_double_2026-12-12_08-54-29.mp3",
+      "size": 2023865,
+      "sha256": "422e35b409004c2bb2b29a25924d87df67815916a34cf5502bfd418e58f82313"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-03",
+      "file": "practice/03_colors_fr_pl_double_2026-12-12_08-54-45.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/03_colors_fr_pl_double_2026-12-12_08-54-45.mp3",
+      "size": 1941845,
+      "sha256": "16db1d22978516fa61863546155e1848c8c5d074da7f66b3a4161d53d020ff81"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-04",
+      "file": "practice/04_animals_fr_pl_double_2026-12-12_08-55-00.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/04_animals_fr_pl_double_2026-12-12_08-55-00.mp3",
+      "size": 2409875,
+      "sha256": "5b623a5a8a64a9b9f89fd85b5e338a9771458322535e38878724f4af1bcbb84a"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-05",
+      "file": "practice/05_family_fr_pl_double_2026-12-12_08-55-21.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/05_family_fr_pl_double_2026-12-12_08-55-21.mp3",
+      "size": 1859890,
+      "sha256": "064c39ee5703b11c53e626f9e31869ccd614159e0a96dd89e0de8723cb564e55"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-06",
+      "file": "practice/06_food_fr_pl_double_2026-12-12_08-55-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/06_food_fr_pl_double_2026-12-12_08-55-34.mp3",
+      "size": 2991889,
+      "sha256": "0bfdce8374ea0ec38161a70570c3732b130ab5202bac6d876e70814f3c8eec06"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-07",
+      "file": "practice/07_body_fr_pl_double_2026-12-12_08-55-59.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/07_body_fr_pl_double_2026-12-12_08-55-59.mp3",
+      "size": 2205979,
+      "sha256": "815d673d1bc434275e7d5c785a482725eb93ab74f65f6d0f0ac18a565d0b41f4"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-08",
+      "file": "practice/08_clothing_fr_pl_double_2026-12-12_08-56-17.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/08_clothing_fr_pl_double_2026-12-12_08-56-17.mp3",
+      "size": 1960518,
+      "sha256": "ebae5e0cea1b431cf8df38a98081293dc6acf4768f009b7688b46b101c2a2c3c"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-09",
+      "file": "practice/09_home_fr_pl_double_2026-12-12_08-56-31.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/09_home_fr_pl_double_2026-12-12_08-56-31.mp3",
+      "size": 2376963,
+      "sha256": "204cb04909c9d9c3fbf1c13da43b96d3e89e3d00ac32d8463e6111e9f1cb65e7"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-10",
+      "file": "practice/10_school_fr_pl_double_2026-12-12_08-56-50.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/10_school_fr_pl_double_2026-12-12_08-56-50.mp3",
+      "size": 2705371,
+      "sha256": "ce0577fa5c38cb9eca11392538cd440daaf4e9b04f0805d3fb5a8b465bd07041"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-11",
+      "file": "practice/11_weather_fr_pl_double_2026-12-12_08-57-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/11_weather_fr_pl_double_2026-12-12_08-57-11.mp3",
+      "size": 1562149,
+      "sha256": "3b5e414042281f1ad52954bb842b5440c91a68609cc939a83c2f0cff0bd8abcb"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-12",
+      "file": "practice/12_seasons_fr_pl_double_2026-12-12_08-57-24.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/12_seasons_fr_pl_double_2026-12-12_08-57-24.mp3",
+      "size": 1311183,
+      "sha256": "d6c976f4383e9bc3a98e2f4d5387fdb54a06b936be3138f311949fa6e9292a7c"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-13",
+      "file": "practice/13_days_and_time_fr_pl_double_2026-12-12_08-57-33.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/13_days_and_time_fr_pl_double_2026-12-12_08-57-33.mp3",
+      "size": 1929122,
+      "sha256": "e4f6f5215e0738fd99431790245715f9a2ccd9c488d04509d007374360984b45"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-14",
+      "file": "practice/14_toys_and_play_fr_pl_double_2026-12-12_08-57-47.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/14_toys_and_play_fr_pl_double_2026-12-12_08-57-47.mp3",
+      "size": 2347335,
+      "sha256": "c9ed60d831547db1f304b94fb3e1ce03646f26f172ee9d88838b917cbf43c879"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-15",
+      "file": "practice/15_sports_and_activities_fr_pl_double_2026-12-12_08-58-03.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/15_sports_and_activities_fr_pl_double_2026-12-12_08-58-03.mp3",
+      "size": 1825575,
+      "sha256": "c50cb56acd9b9a754512cd5f9954a35969b4960b9ec594b700e6294802ab8fc4"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-16",
+      "file": "practice/16_i_want_i_need_fr_pl_double_2026-12-12_08-58-16.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/16_i_want_i_need_fr_pl_double_2026-12-12_08-58-16.mp3",
+      "size": 2126690,
+      "sha256": "c59093ba24bec0b5ecca9ba848191eda49453f5ade16e2b9b228be300a2d58ea"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-17",
+      "file": "practice/17_where_is_fr_pl_double_2026-12-12_08-58-29.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/17_where_is_fr_pl_double_2026-12-12_08-58-29.mp3",
+      "size": 2007877,
+      "sha256": "13450a6493deabffc4df93a5ac2b0a4fd01f34c729b03095c340ba9d8396de0d"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-18",
+      "file": "practice/18_feelings_and_emotions_fr_pl_double_2026-12-12_08-58-43.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/18_feelings_and_emotions_fr_pl_double_2026-12-12_08-58-43.mp3",
+      "size": 1956024,
+      "sha256": "3280aadea97fd335a13b8e7b860a95f47fea9b6177ca9b23b18096c2cf674822"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-19",
+      "file": "practice/19_transport_fr_pl_double_2026-12-12_08-58-57.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/19_transport_fr_pl_double_2026-12-12_08-58-57.mp3",
+      "size": 1682363,
+      "sha256": "68aee2abd33f4267182c0607659075516cfc946a5264a11f22b31f9156429ddf"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-20",
+      "file": "practice/20_nature_fr_pl_double_2026-12-12_08-59-08.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/20_nature_fr_pl_double_2026-12-12_08-59-08.mp3",
+      "size": 1650297,
+      "sha256": "9423e1d4bfdc423484d0a5040212b39cfe692cac581128cc049881c8dfa2e58d"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-21",
+      "file": "practice/21_holidays_and_celebrations_fr_pl_double_2026-12-12_08-59-21.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/21_holidays_and_celebrations_fr_pl_double_2026-12-12_08-59-21.mp3",
+      "size": 1720301,
+      "sha256": "3e680a30331d3c66a68bfc0c60ea87d3427f0b510ab5b9296c66cc46c7586ebf"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-22",
+      "file": "practice/22_daily_routine_fr_pl_double_2026-12-12_08-59-33.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/22_daily_routine_fr_pl_double_2026-12-12_08-59-33.mp3",
+      "size": 2052762,
+      "sha256": "76b2a934dbff8e8e0f8aabdb13c6066d5caef351acab18881812f5ed45f8379d"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-23",
+      "file": "practice/23_asking_and_requests_fr_pl_double_2026-12-12_08-59-46.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/23_asking_and_requests_fr_pl_double_2026-12-12_08-59-46.mp3",
+      "size": 1694325,
+      "sha256": "81a039756cf11b6320a5da5922be82c53d959952e9bd330fa3244be6c295b740"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-24",
+      "file": "practice/24_opposites_fr_pl_double_2026-12-12_08-59-58.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/24_opposites_fr_pl_double_2026-12-12_08-59-58.mp3",
+      "size": 1691916,
+      "sha256": "e97e00f29b64f25a8fa5109c56857f13a040d7b2f678f6db22426265cd391a20"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-25",
+      "file": "practice/25_actions_and_verbs_fr_pl_double_2026-12-12_09-00-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/25_actions_and_verbs_fr_pl_double_2026-12-12_09-00-11.mp3",
+      "size": 2595925,
+      "sha256": "68de5d9131243e0f197d5fd9b0cdbff651c8f05db47f4ef2a98cc7623237670e"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-26",
+      "file": "practice/26_places_in_town_fr_pl_double_2026-12-12_09-00-32.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/26_places_in_town_fr_pl_double_2026-12-12_09-00-32.mp3",
+      "size": 1603034,
+      "sha256": "003e5f1bc13e0de3298d4b7f1aa52994b6c848a8b9405e3b2090ce1598fde49b"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-27",
+      "file": "practice/27_technology_fr_pl_double_2026-12-12_09-00-43.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/27_technology_fr_pl_double_2026-12-12_09-00-43.mp3",
+      "size": 1591614,
+      "sha256": "23c717383fc841a96c1c4efeebf849eb96a94947400e80e9f58f6bb416257f11"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-28",
+      "file": "practice/28_music_and_art_fr_pl_double_2026-12-12_09-00-54.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/28_music_and_art_fr_pl_double_2026-12-12_09-00-54.mp3",
+      "size": 1526641,
+      "sha256": "dbc079ce164e7fcbb29cbe8d02127a7b0ee6ec87a29e3d23e373d8d1927f36ad"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-29",
+      "file": "practice/29_polite_phrases_fr_pl_double_2026-12-12_09-01-04.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/29_polite_phrases_fr_pl_double_2026-12-12_09-01-04.mp3",
+      "size": 1079895,
+      "sha256": "2fe304a12912ed84a9f19f04686f4d20f570bf14de1de1b9af2ddad5edd24b85"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-30",
+      "file": "practice/30_review_and_recap_fr_pl_double_2026-12-12_09-01-12.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/30_review_and_recap_fr_pl_double_2026-12-12_09-01-12.mp3",
+      "size": 859666,
+      "sha256": "30b54da0ac812a1e0eae0c40db12c4dcf61798f4f6f3387775674026d4f19335"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-31",
+      "file": "practice/31_winter_is_here_fr_pl_double_2026-12-12_09-01-18.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/31_winter_is_here_fr_pl_double_2026-12-12_09-01-18.mp3",
+      "size": 2040571,
+      "sha256": "ace87c2928ed0a879bf6161d3f45a02c3c1cf262ed2d8ae9fb9cb8c831ec808c"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-32",
+      "file": "practice/32_at_the_christmas_market_fr_pl_double_2026-12-12_09-01-29.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/32_at_the_christmas_market_fr_pl_double_2026-12-12_09-01-29.mp3",
+      "size": 1946978,
+      "sha256": "0275e9d01dd228c5d5d818ac31053a0e50a59865a89a4c4bb34a5c7adb0b65f1"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "repeto:french-polish:topic-33",
+      "file": "practice/33_on_the_slopes_fr_pl_double_2026-12-12_09-01-41.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/practice/33_on_the_slopes_fr_pl_double_2026-12-12_09-01-41.mp3",
+      "size": 3685025,
+      "sha256": "c5062915cd1b36a1bc9e76efc11a3335fb2baa0e7d69e09652708338491def4f"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "magical_radio:fr:pl:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_fr_pl_2026-12-12_09-33-56.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/stories/magical_radio/01_chapter_01_fr_pl_2026-12-12_09-33-56.mp3",
+      "size": 2039320,
+      "sha256": "64308c59f8f34d6c0c8709ed1ffecba38f8b4592f64ff53338cc55543ab648f6"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "magical_radio:fr:pl:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_fr_pl_2026-12-12_09-33-56.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/stories/magical_radio/02_chapter_02_fr_pl_2026-12-12_09-33-56.mp3",
+      "size": 1837050,
+      "sha256": "5b60f6608e9c2b74034e6488cd5269ad00f13e295b23174b93e8be2eaae2cdb8"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "magical_radio:fr:pl:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_fr_pl_2026-12-12_09-33-56.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/stories/magical_radio/03_chapter_03_fr_pl_2026-12-12_09-33-56.mp3",
+      "size": 2330200,
+      "sha256": "66695a2b5fce1a9a5264821918940c746e8ea449621f4ed2fce257624565f60a"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "magical_radio:fr:pl:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_fr_pl_2026-12-12_09-33-56.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/stories/magical_radio/04_chapter_04_fr_pl_2026-12-12_09-33-56.mp3",
+      "size": 1780003,
+      "sha256": "cea6fb815c787ea0f25a2dbe7a206b3f2b18ad38ed4774a30863acfb0f556893"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "magical_radio:fr:pl:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_fr_pl_2026-12-12_09-33-56.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/stories/magical_radio/05_chapter_05_fr_pl_2026-12-12_09-33-56.mp3",
+      "size": 1746417,
+      "sha256": "1c98be033756f2a242c7c78ff592b4aaa2f66239c3bfa4cb809f85b92997f9a5"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "magical_radio:fr:pl:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_fr_pl_2026-12-12_09-33-56.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/stories/magical_radio/06_chapter_06_fr_pl_2026-12-12_09-33-56.mp3",
+      "size": 1429023,
+      "sha256": "588de7ce3bdbb3d5d65c3c6087b21be229c01554f526a227bc979fb49e3f3346"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "magical_radio:fr:pl:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_fr_pl_2026-12-12_09-33-56.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/stories/magical_radio/07_chapter_07_fr_pl_2026-12-12_09-33-56.mp3",
+      "size": 2487161,
+      "sha256": "fc5cb90dda3c53bd8fa5630bd5b647d23c2c43f90fe09284912a9e9065cb7d9a"
+    },
+    {
+      "course": "french-polish",
+      "episode_id": "magical_radio:fr:pl:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_fr_pl_2026-12-12_09-33-56.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-polish/audio/stories/magical_radio/08_chapter_08_fr_pl_2026-12-12_09-33-56.mp3",
+      "size": 1558509,
+      "sha256": "598ec923900c6f7c2001d12123f4c795be30d698901cca32ed8f2141cd5d09a3"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-01",
+      "file": "practice/01_greetings_fr_ru_double_2026-12-12_09-02-08.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/01_greetings_fr_ru_double_2026-12-12_09-02-08.mp3",
+      "size": 2304163,
+      "sha256": "c1af6c9123d40bb615981e59d736b40cabf11fdbef4afc11219f59065f20c1ea"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-02",
+      "file": "practice/02_numbers_fr_ru_double_2026-12-12_09-02-26.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/02_numbers_fr_ru_double_2026-12-12_09-02-26.mp3",
+      "size": 2087245,
+      "sha256": "d8bf6e255588ca36b175ebeb2c6b52b69961d705f0164e3621932a1016c71847"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-03",
+      "file": "practice/03_colors_fr_ru_double_2026-12-12_09-02-43.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/03_colors_fr_ru_double_2026-12-12_09-02-43.mp3",
+      "size": 1948652,
+      "sha256": "dd2e9d7f53e4a5515fc77d1f923dc057a21e49307704091cef25fe3436cdd044"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-04",
+      "file": "practice/04_animals_fr_ru_double_2026-12-12_09-02-57.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/04_animals_fr_ru_double_2026-12-12_09-02-57.mp3",
+      "size": 2600706,
+      "sha256": "c9f65cea7017c490b4213600667066f6307cfe1b700b9af1bfd9fb8f19c7c0d8"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-05",
+      "file": "practice/05_family_fr_ru_double_2026-12-12_09-03-17.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/05_family_fr_ru_double_2026-12-12_09-03-17.mp3",
+      "size": 1952058,
+      "sha256": "09253b7ae985d09d44087d130f0328faba73e150df2b083770a085d122723a03"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-06",
+      "file": "practice/06_food_fr_ru_double_2026-12-12_09-03-30.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/06_food_fr_ru_double_2026-12-12_09-03-30.mp3",
+      "size": 3057568,
+      "sha256": "25c39f6e1caec845a81705cf69e291c7c6a2f6d70a4d2549bdaa325ba0ec0c6d"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-07",
+      "file": "practice/07_body_fr_ru_double_2026-12-12_09-03-54.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/07_body_fr_ru_double_2026-12-12_09-03-54.mp3",
+      "size": 2292979,
+      "sha256": "651b5443b2e11e4de5abdc8b144c7d137ecc9a75f1837ce1b7163731ffb02658"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-08",
+      "file": "practice/08_clothing_fr_ru_double_2026-12-12_09-04-12.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/08_clothing_fr_ru_double_2026-12-12_09-04-12.mp3",
+      "size": 1958325,
+      "sha256": "879340ba2151277d2f0f5f7be047d9925a1c6385ac1c3ee57b25ba0c5d9a0254"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-09",
+      "file": "practice/09_home_fr_ru_double_2026-12-12_09-04-26.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/09_home_fr_ru_double_2026-12-12_09-04-26.mp3",
+      "size": 2415979,
+      "sha256": "1ff4d9a9427e7e4fbc578b7daefba9e4352bc1e6dcfacf122cb5ab24709e02fa"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-10",
+      "file": "practice/10_school_fr_ru_double_2026-12-12_09-04-45.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/10_school_fr_ru_double_2026-12-12_09-04-45.mp3",
+      "size": 2784339,
+      "sha256": "a45d71a9d22af06b5dc068bb9deb77fd09d83254481aa9c3e6260ae225ef6410"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-11",
+      "file": "practice/11_weather_fr_ru_double_2026-12-12_09-05-06.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/11_weather_fr_ru_double_2026-12-12_09-05-06.mp3",
+      "size": 1593763,
+      "sha256": "d399abeb61f0e5ad21be0925ae5ec5cc1c5de54d61c4a6e2e1da5a1e4168f1c6"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-12",
+      "file": "practice/12_seasons_fr_ru_double_2026-12-12_09-05-18.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/12_seasons_fr_ru_double_2026-12-12_09-05-18.mp3",
+      "size": 1374329,
+      "sha256": "6e2f55c59b038f300eefef800941a2c5c9690dba65fe9e6be5c9ce18299dc6de"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-13",
+      "file": "practice/13_days_and_time_fr_ru_double_2026-12-12_09-05-27.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/13_days_and_time_fr_ru_double_2026-12-12_09-05-27.mp3",
+      "size": 1996881,
+      "sha256": "c2950d5f96c1eaa86ff885af68cf969c90eb80397be1bfd7f6c9586cbddabb9c"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-14",
+      "file": "practice/14_toys_and_play_fr_ru_double_2026-12-12_09-05-41.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/14_toys_and_play_fr_ru_double_2026-12-12_09-05-41.mp3",
+      "size": 2461361,
+      "sha256": "fc09a1df8d3674a214c3a2273048449dcddc7f760e366ed9a814e9bd86ba54b2"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-15",
+      "file": "practice/15_sports_and_activities_fr_ru_double_2026-12-12_09-05-58.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/15_sports_and_activities_fr_ru_double_2026-12-12_09-05-58.mp3",
+      "size": 1903859,
+      "sha256": "289cb454941c223345d209ac2a6abcfc95a6270516a6ae6e8c20582c0ff43f06"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-16",
+      "file": "practice/16_i_want_i_need_fr_ru_double_2026-12-12_09-06-10.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/16_i_want_i_need_fr_ru_double_2026-12-12_09-06-10.mp3",
+      "size": 2223126,
+      "sha256": "123186bdf465c311b5959cd5fe21c6c00182c867821ca2d8594c6772380d4ebc"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-17",
+      "file": "practice/17_where_is_fr_ru_double_2026-12-12_09-06-24.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/17_where_is_fr_ru_double_2026-12-12_09-06-24.mp3",
+      "size": 1967068,
+      "sha256": "7e8fce45803a72215e33c1d3e5a8245e7238f810b373de48ad2d179788d0a107"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-18",
+      "file": "practice/18_feelings_and_emotions_fr_ru_double_2026-12-12_09-06-38.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/18_feelings_and_emotions_fr_ru_double_2026-12-12_09-06-38.mp3",
+      "size": 1937756,
+      "sha256": "8cd361bd02a11cf15ed93ff12ce940b5361891ee68b0d980647b03a88a7ab5f7"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-19",
+      "file": "practice/19_transport_fr_ru_double_2026-12-12_09-06-51.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/19_transport_fr_ru_double_2026-12-12_09-06-51.mp3",
+      "size": 1737356,
+      "sha256": "dc2cb6f8a638716305aeed8e0fc56b8c3b0df8c59165c0b31ee8d0b7738217bb"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-20",
+      "file": "practice/20_nature_fr_ru_double_2026-12-12_09-07-03.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/20_nature_fr_ru_double_2026-12-12_09-07-03.mp3",
+      "size": 1663163,
+      "sha256": "7b517f000d42c6f6b6518d63b4fce2d8ebc81a6aee570977722fc85ff929d2c5"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-21",
+      "file": "practice/21_holidays_and_celebrations_fr_ru_double_2026-12-12_09-07-17.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/21_holidays_and_celebrations_fr_ru_double_2026-12-12_09-07-17.mp3",
+      "size": 1685469,
+      "sha256": "45c7c036b9aed8f07520616c897ec8b9ccd41548331f6a83eb76b1b831827366"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-22",
+      "file": "practice/22_daily_routine_fr_ru_double_2026-12-12_09-07-28.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/22_daily_routine_fr_ru_double_2026-12-12_09-07-28.mp3",
+      "size": 2094123,
+      "sha256": "b5f173f30463a7551e1891d5af140e983a810a669c67f9848478ec61449ccf14"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-23",
+      "file": "practice/23_asking_and_requests_fr_ru_double_2026-12-12_09-07-42.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/23_asking_and_requests_fr_ru_double_2026-12-12_09-07-42.mp3",
+      "size": 1794122,
+      "sha256": "edc1673402f2612dcdc733d58654d788b1493523e76dfe9d681e850cb3487be6"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-24",
+      "file": "practice/24_opposites_fr_ru_double_2026-12-12_09-07-55.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/24_opposites_fr_ru_double_2026-12-12_09-07-55.mp3",
+      "size": 1751395,
+      "sha256": "6f825ca368df7887fd585ec4b6923b740a61574bbe012526cf2aeb62656c788e"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-25",
+      "file": "practice/25_actions_and_verbs_fr_ru_double_2026-12-12_09-08-08.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/25_actions_and_verbs_fr_ru_double_2026-12-12_09-08-08.mp3",
+      "size": 2687712,
+      "sha256": "34cda5a851344c0201c11efdb40fd4883bb6547fd9542969e20669f534879c34"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-26",
+      "file": "practice/26_places_in_town_fr_ru_double_2026-12-12_09-08-29.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/26_places_in_town_fr_ru_double_2026-12-12_09-08-29.mp3",
+      "size": 1642257,
+      "sha256": "28e132df1a3697b33f8c75e26a38090cf35921afce6efc9d47d4c0a15c0a3831"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-27",
+      "file": "practice/27_technology_fr_ru_double_2026-12-12_09-08-40.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/27_technology_fr_ru_double_2026-12-12_09-08-40.mp3",
+      "size": 1632170,
+      "sha256": "5cc3d32fbd6b12946fce56d7b034626037cc2b18e6b3571e63831b1ea4caa04e"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-28",
+      "file": "practice/28_music_and_art_fr_ru_double_2026-12-12_09-08-51.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/28_music_and_art_fr_ru_double_2026-12-12_09-08-51.mp3",
+      "size": 1600920,
+      "sha256": "253ed44488d45a6e4fcab5d70ef68b0e72ed8d51f1d20a919301a72ea9585e75"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-29",
+      "file": "practice/29_polite_phrases_fr_ru_double_2026-12-12_09-09-02.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/29_polite_phrases_fr_ru_double_2026-12-12_09-09-02.mp3",
+      "size": 1128254,
+      "sha256": "97941de275b0f0ed5d89b2de20231462ccabee569de25cb00416419538285098"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-30",
+      "file": "practice/30_review_and_recap_fr_ru_double_2026-12-12_09-09-10.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/30_review_and_recap_fr_ru_double_2026-12-12_09-09-10.mp3",
+      "size": 898896,
+      "sha256": "1b4fd3596db559d7e4a3fa197009e9a3bd5d1cf1f8468473575ab534c3d4fab3"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-31",
+      "file": "practice/31_winter_is_here_fr_ru_double_2026-12-12_09-09-15.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/31_winter_is_here_fr_ru_double_2026-12-12_09-09-15.mp3",
+      "size": 2161629,
+      "sha256": "41c5ccd40ac2c9112f7f0f6ab9e37ac62154816d6ce6af5c6f79e05f02284fa1"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-32",
+      "file": "practice/32_at_the_christmas_market_fr_ru_double_2026-12-12_09-09-28.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/32_at_the_christmas_market_fr_ru_double_2026-12-12_09-09-28.mp3",
+      "size": 2119921,
+      "sha256": "132ca90e63e4291a122a6333e944247282c2fc32076b42f7f98f12ceeba0899b"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "repeto:french-russian:topic-33",
+      "file": "practice/33_on_the_slopes_fr_ru_double_2026-12-12_09-09-40.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/practice/33_on_the_slopes_fr_ru_double_2026-12-12_09-09-40.mp3",
+      "size": 3759765,
+      "sha256": "2211a0390fe29a07feff2a5053ad7a83f741eedd29c0d38e674b26d98466584d"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "magical_radio:fr:ru:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_fr_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/stories/magical_radio/01_chapter_01_fr_ru_2026-12-12_09-35-14.mp3",
+      "size": 2050736,
+      "sha256": "fbc0d754a5dba78ce37ffa5631e7b9db76ad5a3d916ed9b329ebb867b9e1bf99"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "magical_radio:fr:ru:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_fr_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/stories/magical_radio/02_chapter_02_fr_ru_2026-12-12_09-35-14.mp3",
+      "size": 1899146,
+      "sha256": "655ddd7247e4c25b195a933f236e98b16921b48c3cabb2fc7f046be1ac6858fc"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "magical_radio:fr:ru:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_fr_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/stories/magical_radio/03_chapter_03_fr_ru_2026-12-12_09-35-14.mp3",
+      "size": 2404463,
+      "sha256": "d35b71123180539eae7b3325573777014aded12d68f93893a7169cecd38bd33c"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "magical_radio:fr:ru:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_fr_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/stories/magical_radio/04_chapter_04_fr_ru_2026-12-12_09-35-14.mp3",
+      "size": 1916526,
+      "sha256": "0c4456dd3f16a64dc34bec83e69f5e4e279d45f11d8e339da7f019e86627e59b"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "magical_radio:fr:ru:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_fr_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/stories/magical_radio/05_chapter_05_fr_ru_2026-12-12_09-35-14.mp3",
+      "size": 1802506,
+      "sha256": "a992f136219b2942889fd8de3735b51cf3a2952d3862928b67b7c6da06740bc3"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "magical_radio:fr:ru:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_fr_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/stories/magical_radio/06_chapter_06_fr_ru_2026-12-12_09-35-14.mp3",
+      "size": 1459989,
+      "sha256": "c45139ee972eab68b42b143b0c7ad857944c94fae1cfad1de1738e63ec55ae60"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "magical_radio:fr:ru:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_fr_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/stories/magical_radio/07_chapter_07_fr_ru_2026-12-12_09-35-14.mp3",
+      "size": 2480716,
+      "sha256": "5b2a628e9c0b4aec0158f3c1943a27965da36061ee8f65280103ffe85db6022e"
+    },
+    {
+      "course": "french-russian",
+      "episode_id": "magical_radio:fr:ru:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_fr_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-russian/audio/stories/magical_radio/08_chapter_08_fr_ru_2026-12-12_09-35-14.mp3",
+      "size": 1642087,
+      "sha256": "f3a98f61f7a614668c6daf3fa260090382d5a4f5b4a85d425dcc65968aa1c924"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-01",
+      "file": "practice/01_greetings_fr_es_double_2026-12-12_09-10-07.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/01_greetings_fr_es_double_2026-12-12_09-10-07.mp3",
+      "size": 2296508,
+      "sha256": "ae2792d94657774f456b0d9af95ee0e47e842ccd39416575cd955213eaa3640d"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-02",
+      "file": "practice/02_numbers_fr_es_double_2026-12-12_09-10-25.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/02_numbers_fr_es_double_2026-12-12_09-10-25.mp3",
+      "size": 2025669,
+      "sha256": "b600fae7b78c39707f76553261782079c86cc955d270ed07381f9391feca612a"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-03",
+      "file": "practice/03_colors_fr_es_double_2026-12-12_09-10-47.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/03_colors_fr_es_double_2026-12-12_09-10-47.mp3",
+      "size": 1900005,
+      "sha256": "58d17b1ed050578df047802b5660b2a6b37ff133390e6be0217cceb9b85c73ce"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-04",
+      "file": "practice/04_animals_fr_es_double_2026-12-12_09-11-05.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/04_animals_fr_es_double_2026-12-12_09-11-05.mp3",
+      "size": 2638607,
+      "sha256": "de7d4884a01cd09ef1ca6db151eca459fd5458adf8ec97bed092e6474a928b56"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-05",
+      "file": "practice/05_family_fr_es_double_2026-12-12_09-11-31.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/05_family_fr_es_double_2026-12-12_09-11-31.mp3",
+      "size": 1837431,
+      "sha256": "fcae3ee4d9db601ac7e69ffa061a4b07ba9b4a7f4014334ed19389afa3e1a8e7"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-06",
+      "file": "practice/06_food_fr_es_double_2026-12-12_09-11-48.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/06_food_fr_es_double_2026-12-12_09-11-48.mp3",
+      "size": 3027859,
+      "sha256": "b8be9dc6d78de271dc7c4ce87ac167336e3c02bc17a8c0a10fa08fd3bf5dadda"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-07",
+      "file": "practice/07_body_fr_es_double_2026-12-12_09-12-19.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/07_body_fr_es_double_2026-12-12_09-12-19.mp3",
+      "size": 2373458,
+      "sha256": "f8ce698f5bb4069274cb5c404204a2cfb802d84baaaacf7a50c2abac129c9725"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-08",
+      "file": "practice/08_clothing_fr_es_double_2026-12-12_09-12-42.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/08_clothing_fr_es_double_2026-12-12_09-12-42.mp3",
+      "size": 2068238,
+      "sha256": "d5375c6cc705d4cca1bc73f0cd164a11ab333c40dafeeb7c97afd3a370aecd7e"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-09",
+      "file": "practice/09_home_fr_es_double_2026-12-12_09-13-02.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/09_home_fr_es_double_2026-12-12_09-13-02.mp3",
+      "size": 2473298,
+      "sha256": "d083883c8f253965d09e0996faf2f722e807f0609f93a837d2d0e1ede18f0c62"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-10",
+      "file": "practice/10_school_fr_es_double_2026-12-12_09-13-26.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/10_school_fr_es_double_2026-12-12_09-13-26.mp3",
+      "size": 2735951,
+      "sha256": "d1ce0e74f31b503ef8f1c3d9782017dc9b85e5711e72bfca39ef2c8dc59ba263"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-11",
+      "file": "practice/11_weather_fr_es_double_2026-12-12_09-13-52.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/11_weather_fr_es_double_2026-12-12_09-13-52.mp3",
+      "size": 1567787,
+      "sha256": "c4efccfee9800c197b935f71fa8c5ef8a7f1f7c505b5de9dafff8a1bb1af0f25"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-12",
+      "file": "practice/12_seasons_fr_es_double_2026-12-12_09-14-09.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/12_seasons_fr_es_double_2026-12-12_09-14-09.mp3",
+      "size": 1393685,
+      "sha256": "69b8adbf1dc19bb8b9df475b86db3d53defb26c3e92757544487f64d4db3a7cf"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-13",
+      "file": "practice/13_days_and_time_fr_es_double_2026-12-12_09-14-21.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/13_days_and_time_fr_es_double_2026-12-12_09-14-21.mp3",
+      "size": 1958551,
+      "sha256": "4ca2907a19fe8b19611c729616df1a4fd25d8c4645b9bcf7786e20b2d73b1e2a"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-14",
+      "file": "practice/14_toys_and_play_fr_es_double_2026-12-12_09-14-40.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/14_toys_and_play_fr_es_double_2026-12-12_09-14-40.mp3",
+      "size": 2345795,
+      "sha256": "6168b6afa7d48dc37b6c7c51556f4537148ca9bfa7009aff83bb348e41eda87b"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-15",
+      "file": "practice/15_sports_and_activities_fr_es_double_2026-12-12_09-15-03.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/15_sports_and_activities_fr_es_double_2026-12-12_09-15-03.mp3",
+      "size": 1796308,
+      "sha256": "753733d24558a06905056626b8adfc38e95604829ef073aec0ec018c445bd6b9"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-16",
+      "file": "practice/16_i_want_i_need_fr_es_double_2026-12-12_09-15-19.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/16_i_want_i_need_fr_es_double_2026-12-12_09-15-19.mp3",
+      "size": 2086046,
+      "sha256": "9537a475c026d326be48f3b737542e8fcded25248b2fdf92b4cefd2c4ae7ccb9"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-17",
+      "file": "practice/17_where_is_fr_es_double_2026-12-12_09-15-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/17_where_is_fr_es_double_2026-12-12_09-15-36.mp3",
+      "size": 2088376,
+      "sha256": "f6f98d58b2b0de34ba7959c76822d82d1431bbc43b40cee06340668e710f6916"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-18",
+      "file": "practice/18_feelings_and_emotions_fr_es_double_2026-12-12_09-15-54.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/18_feelings_and_emotions_fr_es_double_2026-12-12_09-15-54.mp3",
+      "size": 2009367,
+      "sha256": "902d6f0bfcf09cc8b826bfa23434efcf41c6b03d40052cd1a20287d557ea8a2f"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-19",
+      "file": "practice/19_transport_fr_es_double_2026-12-12_09-16-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/19_transport_fr_es_double_2026-12-12_09-16-11.mp3",
+      "size": 1702213,
+      "sha256": "4ec755915fe3acb751d2e18fcf83615d919148253af2cf2c9d4a7c0983e8a01c"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-20",
+      "file": "practice/20_nature_fr_es_double_2026-12-12_09-16-27.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/20_nature_fr_es_double_2026-12-12_09-16-27.mp3",
+      "size": 1666698,
+      "sha256": "c12842a074db551f8e91d15b98f38a08cf6035557226386fcf0de97ed6365889"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-21",
+      "file": "practice/21_holidays_and_celebrations_fr_es_double_2026-12-12_09-16-44.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/21_holidays_and_celebrations_fr_es_double_2026-12-12_09-16-44.mp3",
+      "size": 1681789,
+      "sha256": "d075d149ac9e4dabf8137d5ea505abb02dca64798c2c69641368a71c9a2062fb"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-22",
+      "file": "practice/22_daily_routine_fr_es_double_2026-12-12_09-16-58.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/22_daily_routine_fr_es_double_2026-12-12_09-16-58.mp3",
+      "size": 2134823,
+      "sha256": "e3c8574a192a0d34e1678530d4cac7378759abf499ce2e54271a3430edbfc63a"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-23",
+      "file": "practice/23_asking_and_requests_fr_es_double_2026-12-12_09-17-17.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/23_asking_and_requests_fr_es_double_2026-12-12_09-17-17.mp3",
+      "size": 1691136,
+      "sha256": "a55eb4a73b27fe2ae7c26a5324bd08bde70b779ba0ef4c0c30df76fb9619bd4a"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-24",
+      "file": "practice/24_opposites_fr_es_double_2026-12-12_09-17-32.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/24_opposites_fr_es_double_2026-12-12_09-17-32.mp3",
+      "size": 1727784,
+      "sha256": "ce0cf0e8505f2dfe1fb3b944bd6ae0fd6547c82b7b9f27a62544b7373c706586"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-25",
+      "file": "practice/25_actions_and_verbs_fr_es_double_2026-12-12_09-17-49.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/25_actions_and_verbs_fr_es_double_2026-12-12_09-17-49.mp3",
+      "size": 2599185,
+      "sha256": "ce1ad8661f8d81e0c33a9cf4ac285e1222005b87d7ebe01ccef4e732796ff8e4"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-26",
+      "file": "practice/26_places_in_town_fr_es_double_2026-12-12_09-18-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/26_places_in_town_fr_es_double_2026-12-12_09-18-14.mp3",
+      "size": 1594181,
+      "sha256": "df19db2da31625616fbed177389de2133d1e72a4f4999e14cf4468932f45bbc1"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-27",
+      "file": "practice/27_technology_fr_es_double_2026-12-12_09-18-29.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/27_technology_fr_es_double_2026-12-12_09-18-29.mp3",
+      "size": 1543348,
+      "sha256": "1808551a9c9cc190a3eed7073e9f6c95f31baaa8bd613d66f18c57be91dbcf06"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-28",
+      "file": "practice/28_music_and_art_fr_es_double_2026-12-12_09-18-43.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/28_music_and_art_fr_es_double_2026-12-12_09-18-43.mp3",
+      "size": 1549517,
+      "sha256": "3489167fafb1193ce14d72e5bf41d21343f79d55a8ff4455071e872693f51885"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-29",
+      "file": "practice/29_polite_phrases_fr_es_double_2026-12-12_09-18-57.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/29_polite_phrases_fr_es_double_2026-12-12_09-18-57.mp3",
+      "size": 1079639,
+      "sha256": "20798a1549b43cf7932664f09d19c03b625263cc6b7efe6c7731c9b4c27bfb20"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-30",
+      "file": "practice/30_review_and_recap_fr_es_double_2026-12-12_09-19-07.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/30_review_and_recap_fr_es_double_2026-12-12_09-19-07.mp3",
+      "size": 848507,
+      "sha256": "49aea4f934c9717c907a58978dfee58f54e317614bdb82fcf33a04021b45e5e5"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-31",
+      "file": "practice/31_winter_is_here_fr_es_double_2026-12-12_09-19-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/31_winter_is_here_fr_es_double_2026-12-12_09-19-14.mp3",
+      "size": 2118527,
+      "sha256": "7085a4a8c988b99e50e18785546d1dabe9457405c9907b97eb5a81a586653bcf"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-32",
+      "file": "practice/32_at_the_christmas_market_fr_es_double_2026-12-12_09-19-26.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/32_at_the_christmas_market_fr_es_double_2026-12-12_09-19-26.mp3",
+      "size": 1996510,
+      "sha256": "0edffe79e538539d7b59b02d8f2d53b4d1964e2d6c47f43afd5542584a78058e"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "repeto:french-spanish:topic-33",
+      "file": "practice/33_on_the_slopes_fr_es_double_2026-12-12_09-19-39.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/practice/33_on_the_slopes_fr_es_double_2026-12-12_09-19-39.mp3",
+      "size": 3669191,
+      "sha256": "feddf903a047b5e58e233f452934da6cd412e999e1d9905c0012d42a5067265a"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "magical_radio:fr:es:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_fr_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/stories/magical_radio/01_chapter_01_fr_es_2026-12-12_09-36-36.mp3",
+      "size": 2099383,
+      "sha256": "5abad8e77d51f71e81d66967d7c0d77416888ba950f6790e9b0e78d989bbe8b7"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "magical_radio:fr:es:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_fr_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/stories/magical_radio/02_chapter_02_fr_es_2026-12-12_09-36-36.mp3",
+      "size": 1799022,
+      "sha256": "4a45e2285848809c78b912ebf167429f4db6a9006d2ae47dd1236726c7fed193"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "magical_radio:fr:es:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_fr_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/stories/magical_radio/03_chapter_03_fr_es_2026-12-12_09-36-36.mp3",
+      "size": 2470181,
+      "sha256": "251e43e989ae6f785223dd75a80d05dc9225f13a8219737efdc6d3dc0725c09a"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "magical_radio:fr:es:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_fr_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/stories/magical_radio/04_chapter_04_fr_es_2026-12-12_09-36-36.mp3",
+      "size": 1865700,
+      "sha256": "55441d409a4356fa1684095340551936b600cba43c886734317cb535a2cb46c1"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "magical_radio:fr:es:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_fr_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/stories/magical_radio/05_chapter_05_fr_es_2026-12-12_09-36-36.mp3",
+      "size": 1727092,
+      "sha256": "ba286f316a8ef7ee9cc41dd29a763780e28e390b9f5837826e97d8e19039770c"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "magical_radio:fr:es:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_fr_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/stories/magical_radio/06_chapter_06_fr_es_2026-12-12_09-36-36.mp3",
+      "size": 1455146,
+      "sha256": "fef22be0eed62de92bad81ccef4c1cfec2d35dcf077c7db112581a89550b9bdd"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "magical_radio:fr:es:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_fr_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/stories/magical_radio/07_chapter_07_fr_es_2026-12-12_09-36-36.mp3",
+      "size": 2400975,
+      "sha256": "b4e7689fc67c39627332ce23ecbb589257513e7ad22ae7fd9a3f45e44f65791a"
+    },
+    {
+      "course": "french-spanish",
+      "episode_id": "magical_radio:fr:es:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_fr_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-spanish/audio/stories/magical_radio/08_chapter_08_fr_es_2026-12-12_09-36-36.mp3",
+      "size": 1595263,
+      "sha256": "5baa46621f10c92bf76fd6cbbd480b45dae1e0f0dc9370981c12c1d259e5984e"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-01",
+      "file": "practice/01_greetings_fr_se_double_2026-12-12_09-20-08.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/01_greetings_fr_se_double_2026-12-12_09-20-08.mp3",
+      "size": 2155603,
+      "sha256": "50d85fa94be62a319c5144a9b5a07bf47ac74ffbca2a061945c70032560ddaf1"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-02",
+      "file": "practice/02_numbers_fr_se_double_2026-12-12_09-20-31.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/02_numbers_fr_se_double_2026-12-12_09-20-31.mp3",
+      "size": 1918192,
+      "sha256": "6d75a707da986d38b2a92205445e63b4f053863a6aa8c222ddbb31916a2b173d"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-03",
+      "file": "practice/03_colors_fr_se_double_2026-12-12_09-20-54.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/03_colors_fr_se_double_2026-12-12_09-20-54.mp3",
+      "size": 1808380,
+      "sha256": "cf3e4553a39eb025a523be8bcde09bde429f77ea2323c746ce95480c43a8fd4e"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-04",
+      "file": "practice/04_animals_fr_se_double_2026-12-12_09-21-14.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/04_animals_fr_se_double_2026-12-12_09-21-14.mp3",
+      "size": 2474222,
+      "sha256": "f12cd3436b500071f644fd5e461419ff3a0f3af26b51a3201379d702836cb4be"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-05",
+      "file": "practice/05_family_fr_se_double_2026-12-12_09-21-42.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/05_family_fr_se_double_2026-12-12_09-21-42.mp3",
+      "size": 1806376,
+      "sha256": "6c63c83b72ec39ed96e0a5537a910d864cc9ca9c49def74c3e83fbf0ce6bf7f4"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-06",
+      "file": "practice/06_food_fr_se_double_2026-12-12_09-21-59.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/06_food_fr_se_double_2026-12-12_09-21-59.mp3",
+      "size": 2988575,
+      "sha256": "645fbc7d70b3ce1a1c69cdfcc5e732511044cd24222c3046e3874e23d0a4b6e1"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-07",
+      "file": "practice/07_body_fr_se_double_2026-12-12_09-22-32.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/07_body_fr_se_double_2026-12-12_09-22-32.mp3",
+      "size": 2164171,
+      "sha256": "9048464c26d2c26c1c1969e2d640089d3a6175e03dd013e7f6678a1da71046da"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-08",
+      "file": "practice/08_clothing_fr_se_double_2026-12-12_09-22-55.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/08_clothing_fr_se_double_2026-12-12_09-22-55.mp3",
+      "size": 1871065,
+      "sha256": "1fa7699b3fa299873b99893c252537def52c54e6eac8ff635a0b3f955e4b1ce5"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-09",
+      "file": "practice/09_home_fr_se_double_2026-12-12_09-23-15.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/09_home_fr_se_double_2026-12-12_09-23-15.mp3",
+      "size": 2379164,
+      "sha256": "5bec64a21a6bb505ab78e815896899774be8d52e66329c00fa6eb5564bc7632f"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-10",
+      "file": "practice/10_school_fr_se_double_2026-12-12_09-23-39.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/10_school_fr_se_double_2026-12-12_09-23-39.mp3",
+      "size": 2604265,
+      "sha256": "6078646ba8c4ffd7da003492361e9556283aae109a998220065dc3e3c2c5c371"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-11",
+      "file": "practice/11_weather_fr_se_double_2026-12-12_09-24-06.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/11_weather_fr_se_double_2026-12-12_09-24-06.mp3",
+      "size": 1514084,
+      "sha256": "52f1f5a06cdfc627e317645ef2e850e9f626feccff94666206137e12cca9b95b"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-12",
+      "file": "practice/12_seasons_fr_se_double_2026-12-12_09-24-22.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/12_seasons_fr_se_double_2026-12-12_09-24-22.mp3",
+      "size": 1292733,
+      "sha256": "5fbc6f40de8cb342c0f6341dff8434e215aa668b13cc987d4f32d609b905d4d1"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-13",
+      "file": "practice/13_days_and_time_fr_se_double_2026-12-12_09-24-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/13_days_and_time_fr_se_double_2026-12-12_09-24-34.mp3",
+      "size": 1854711,
+      "sha256": "b44dde6c62c03f853a94df87342a4579f6743d5791c7f519368dcac3c753ace5"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-14",
+      "file": "practice/14_toys_and_play_fr_se_double_2026-12-12_09-24-53.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/14_toys_and_play_fr_se_double_2026-12-12_09-24-53.mp3",
+      "size": 2222442,
+      "sha256": "72bfd9870d42c741f33adca6d14e8aadc0e92a5f21cac7f285a5905a0b8e58b0"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-15",
+      "file": "practice/15_sports_and_activities_fr_se_double_2026-12-12_09-25-15.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/15_sports_and_activities_fr_se_double_2026-12-12_09-25-15.mp3",
+      "size": 1744689,
+      "sha256": "28e0fc66bca71d61c9e5f1bab5a6f5ea29832667e0216127dcca0e10be9da3d4"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-16",
+      "file": "practice/16_i_want_i_need_fr_se_double_2026-12-12_09-25-32.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/16_i_want_i_need_fr_se_double_2026-12-12_09-25-32.mp3",
+      "size": 2016937,
+      "sha256": "44c1234af606244a08c2aa819e72a750bbdf3010fbc0c18441fcd48b406a13a9"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-17",
+      "file": "practice/17_where_is_fr_se_double_2026-12-12_09-25-51.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/17_where_is_fr_se_double_2026-12-12_09-25-51.mp3",
+      "size": 1902810,
+      "sha256": "4d95c87890145930d0f636a92d1d2ea0a956d166003bd00349128caca897213c"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-18",
+      "file": "practice/18_feelings_and_emotions_fr_se_double_2026-12-12_09-26-10.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/18_feelings_and_emotions_fr_se_double_2026-12-12_09-26-10.mp3",
+      "size": 1840440,
+      "sha256": "39137a554cd9586c2549dcbd15dc98f2f74bbf77ff7f829af8d283a7250af6ec"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-19",
+      "file": "practice/19_transport_fr_se_double_2026-12-12_09-26-28.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/19_transport_fr_se_double_2026-12-12_09-26-28.mp3",
+      "size": 1621702,
+      "sha256": "da46cc2289f7f2e8d952261f80981d7347ceff9c43ebd93efc3e527203a6294d"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-20",
+      "file": "practice/20_nature_fr_se_double_2026-12-12_09-26-43.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/20_nature_fr_se_double_2026-12-12_09-26-43.mp3",
+      "size": 1604703,
+      "sha256": "5bd76653646d0a8143697862e9ec4151946708ee7b8b2bdc21fb851be4441b08"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-21",
+      "file": "practice/21_holidays_and_celebrations_fr_se_double_2026-12-12_09-27-00.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/21_holidays_and_celebrations_fr_se_double_2026-12-12_09-27-00.mp3",
+      "size": 1567752,
+      "sha256": "1eca4b8af0aecc9b613531a473c2e615e0eda4306e1c36938d27c1e690e48827"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-22",
+      "file": "practice/22_daily_routine_fr_se_double_2026-12-12_09-27-16.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/22_daily_routine_fr_se_double_2026-12-12_09-27-16.mp3",
+      "size": 2035082,
+      "sha256": "a44e78f386611932f409252a1cc9925729681da725b26223ba6134355cb4217c"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-23",
+      "file": "practice/23_asking_and_requests_fr_se_double_2026-12-12_09-27-34.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/23_asking_and_requests_fr_se_double_2026-12-12_09-27-34.mp3",
+      "size": 1620526,
+      "sha256": "4055a08249ac82b557c6797d6656d00d651b6cbffd000f77a04f157a5e01db40"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-24",
+      "file": "practice/24_opposites_fr_se_double_2026-12-12_09-27-50.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/24_opposites_fr_se_double_2026-12-12_09-27-50.mp3",
+      "size": 1658677,
+      "sha256": "b4028ca505cd6cd32db60bb13cf59a2e3ab41f7f437755b5868ccf09fde095ec"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-25",
+      "file": "practice/25_actions_and_verbs_fr_se_double_2026-12-12_09-28-08.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/25_actions_and_verbs_fr_se_double_2026-12-12_09-28-08.mp3",
+      "size": 2480982,
+      "sha256": "85141c633c3a53796316aa5c64b39b3b783d318b17262950954cca515e663685"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-26",
+      "file": "practice/26_places_in_town_fr_se_double_2026-12-12_09-28-37.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/26_places_in_town_fr_se_double_2026-12-12_09-28-37.mp3",
+      "size": 1523275,
+      "sha256": "ce448bca22ad2b39ab2825bc2e0c1ba1e45de99787dd317b60f8319f44f3ba5e"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-27",
+      "file": "practice/27_technology_fr_se_double_2026-12-12_09-28-52.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/27_technology_fr_se_double_2026-12-12_09-28-52.mp3",
+      "size": 1509354,
+      "sha256": "8a4af715980948e8a9d3ee005e2cf7f6a5cde18905dc17dc9152e62f9c738396"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-28",
+      "file": "practice/28_music_and_art_fr_se_double_2026-12-12_09-29-06.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/28_music_and_art_fr_se_double_2026-12-12_09-29-06.mp3",
+      "size": 1500420,
+      "sha256": "fb72ff8bbb7dfc63d2bb822ec9659a530b6c8c30f57913009f8de6f2f9763d7e"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-29",
+      "file": "practice/29_polite_phrases_fr_se_double_2026-12-12_09-29-20.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/29_polite_phrases_fr_se_double_2026-12-12_09-29-20.mp3",
+      "size": 1051765,
+      "sha256": "b710577cfef8969fba8813112eb19b65656afb8aeeee1f57ce7dbf3c14626070"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-30",
+      "file": "practice/30_review_and_recap_fr_se_double_2026-12-12_09-29-30.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/30_review_and_recap_fr_se_double_2026-12-12_09-29-30.mp3",
+      "size": 825743,
+      "sha256": "bee32803f3e1f0637baa7e7f7c46937d0667188dd0b0526e7434bf217b409d6a"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-31",
+      "file": "practice/31_winter_is_here_fr_se_double_2026-12-12_09-29-37.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/31_winter_is_here_fr_se_double_2026-12-12_09-29-37.mp3",
+      "size": 2016924,
+      "sha256": "a90fdcb9b2e50f70a874b7e86c39418194eb99119ddbc5bf8a044885d794f002"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-32",
+      "file": "practice/32_at_the_christmas_market_fr_se_double_2026-12-12_09-29-50.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/32_at_the_christmas_market_fr_se_double_2026-12-12_09-29-50.mp3",
+      "size": 1902605,
+      "sha256": "232ed191310975da436dd12ec0495cdc988e69dfcd72a48995bda89a86137669"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "repeto:french-swedish:topic-33",
+      "file": "practice/33_on_the_slopes_fr_se_double_2026-12-12_09-30-03.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/practice/33_on_the_slopes_fr_se_double_2026-12-12_09-30-03.mp3",
+      "size": 3324926,
+      "sha256": "1bfac266f3840a4a6bc0a2da9b61ed16a77b0c510df196cf70955dc1701955c0"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "magical_radio:fr:sv:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_fr_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/stories/magical_radio/01_chapter_01_fr_sv_2026-12-12_09-41-11.mp3",
+      "size": 2034480,
+      "sha256": "190376d816f9f58e6540c4fd3909e837f9c4d1092c359436d2b86f11d48cb113"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "magical_radio:fr:sv:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_fr_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/stories/magical_radio/02_chapter_02_fr_sv_2026-12-12_09-41-11.mp3",
+      "size": 1759466,
+      "sha256": "ae9cb878aeb34d2d146c4db41fb278ea21fade9781e29ab64caa446879053aac"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "magical_radio:fr:sv:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_fr_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/stories/magical_radio/03_chapter_03_fr_sv_2026-12-12_09-41-11.mp3",
+      "size": 2345166,
+      "sha256": "0d5f65347ade664b5e42ef7a668f8e708b2830f9114c0c0749a07b2349e3b6a9"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "magical_radio:fr:sv:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_fr_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/stories/magical_radio/04_chapter_04_fr_sv_2026-12-12_09-41-11.mp3",
+      "size": 1764160,
+      "sha256": "075cfb52e3667e51256e9a61e8befae1b78ca0f0dad100d11efdde6a321e61d4"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "magical_radio:fr:sv:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_fr_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/stories/magical_radio/05_chapter_05_fr_sv_2026-12-12_09-41-11.mp3",
+      "size": 1791238,
+      "sha256": "593921b0be66f6ed8e03a061521e9b99ad8c2759133508e7f9ea1c8827166ca9"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "magical_radio:fr:sv:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_fr_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/stories/magical_radio/06_chapter_06_fr_sv_2026-12-12_09-41-11.mp3",
+      "size": 1427286,
+      "sha256": "ca364d9dc9e20dfd056339f57e4b840212503838fc924f41af2b4d030f6c2c1a"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "magical_radio:fr:sv:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_fr_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/stories/magical_radio/07_chapter_07_fr_sv_2026-12-12_09-41-11.mp3",
+      "size": 2516106,
+      "sha256": "50f3578476ba07af682d17c0861b677dec0aa487dbb30bd069267f1969cfc3d7"
+    },
+    {
+      "course": "french-swedish",
+      "episode_id": "magical_radio:fr:sv:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_fr_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-65/f8022af240b3bc66568bb81b0cff0ff386356794/french-swedish/audio/stories/magical_radio/08_chapter_08_fr_sv_2026-12-12_09-41-11.mp3",
+      "size": 1555926,
+      "sha256": "b12e21f77682e0653ab3fb21581f16dbf5af5af63d246858cf7b2a86b749cba8"
+    }
+  ]
+}
