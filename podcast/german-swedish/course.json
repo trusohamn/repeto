@@ -1,0 +1,392 @@
+{
+  "language": "de",
+  "source_language": "de",
+  "target_language": "sv",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:german-swedish:topic-01",
+      "title": "Begrüßungen — Hälsningar",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 1 von 33: Begrüßungen (Hälsningar) – 36 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Hallo! → Hej!\n• Guten Morgen! → God morgon!\n• Guten Tag! → God eftermiddag!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:german-swedish:topic-02",
+      "title": "Zahlen — Tal",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 2 von 33: Zahlen (Tal) – 35 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Eins → Ett\n• Zwei → Två\n• Drei → Tre\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:german-swedish:topic-03",
+      "title": "Farben — Färger",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 3 von 33: Farben (Färger) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Rot → Röd\n• Blau → Blå\n• Gelb → Gul\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:german-swedish:topic-04",
+      "title": "Tiere — Djur",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 4 von 33: Tiere (Djur) – 42 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Hund → Hund\n• Katze → Katt\n• Vogel → Fågel\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:german-swedish:topic-05",
+      "title": "Familie — Familj",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 5 von 33: Familie (Familj) – 26 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Mama → Mamma\n• Papa → Pappa\n• Schwester → Syster\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:german-swedish:topic-06",
+      "title": "Essen — Mat",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 6 von 33: Essen (Mat) – 49 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Brot → Bröd\n• Milch → Mjölk\n• Ei → Ägg\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:german-swedish:topic-07",
+      "title": "Körper — Kroppen",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 7 von 33: Körper (Kroppen) – 37 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Kopf → Huvud\n• Haare → Hår\n• Auge → Öga\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:german-swedish:topic-08",
+      "title": "Kleidung — Kläder",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 8 von 33: Kleidung (Kläder) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Pullover → Tröja\n• T-Shirt → T-shirt\n• Hemd → Skjorta\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:german-swedish:topic-09",
+      "title": "Zu Hause — Hemma",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 9 von 33: Zu Hause (Hemma) – 38 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Haus → Hus\n• Wohnung → Lägenhet\n• Zimmer → Rum\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:german-swedish:topic-10",
+      "title": "Schule — Skolan",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 10 von 33: Schule (Skolan) – 41 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Schule → Skola\n• Klassenzimmer → Klassrum\n• Lehrer → Lärare\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:german-swedish:topic-11",
+      "title": "Wetter — Väder",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 11 von 33: Wetter (Väder) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wetter → Väder\n• Sonne → Sol\n• Regen → Regn\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:german-swedish:topic-12",
+      "title": "Jahreszeiten — Årstider",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 12 von 33: Jahreszeiten (Årstider) – 18 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Frühling → Vår\n• Sommer → Sommar\n• Herbst → Höst\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:german-swedish:topic-13",
+      "title": "Tage und Zeit — Dagar och tid",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 13 von 33: Tage und Zeit (Dagar och tid) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Montag → Måndag\n• Dienstag → Tisdag\n• Mittwoch → Onsdag\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:german-swedish:topic-14",
+      "title": "Spielzeug und Spiele — Leksaker och lek",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 14 von 33: Spielzeug und Spiele (Leksaker och lek) – 34 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Spielzeug → Leksak\n• Ball → Boll\n• Puppe → Docka\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:german-swedish:topic-15",
+      "title": "Sport und Aktivitäten — Sport och aktiviteter",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 15 von 33: Sport und Aktivitäten (Sport och aktiviteter) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Fußball → Fotboll\n• Schwimmen → Simning\n• Radfahren → Cykling\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:german-swedish:topic-16",
+      "title": "Ich will und ich brauche — Jag vill ha och jag behöver",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 16 von 33: Ich will und ich brauche (Jag vill ha och jag behöver) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Ich will nach draußen gehen. → Jag vill gå ut.\n• Ich will einen Ball. → Jag vill ha en boll.\n• Ich will essen. → Jag vill äta.\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:german-swedish:topic-17",
+      "title": "Wo ist es? — Var är?",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 17 von 33: Wo ist es? (Var är?) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wo ist der Teddybär? → Var är nallen?\n• Wo ist mein Handy? → Var är min mobil?\n• Wo ist meine Tasche? → Var är min väska?\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:german-swedish:topic-18",
+      "title": "Gefühle — Känslor",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 18 von 33: Gefühle (Känslor) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• fröhlich → Glad\n• traurig → Ledsen\n• wütend → Arg\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:german-swedish:topic-19",
+      "title": "Verkehrsmittel — Färdmedel",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 19 von 33: Verkehrsmittel (Färdmedel) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Auto → Bil\n• Bus → Buss\n• Zug → Tåg\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:german-swedish:topic-20",
+      "title": "Natur — Naturen",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 20 von 33: Natur (Naturen) – 27 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wald → Skog\n• Meer → Hav\n• See → Sjö\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:german-swedish:topic-21",
+      "title": "Feiertage und Feste — Högtider och firande",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 21 von 33: Feiertage und Feste (Högtider och firande) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Geburtstag → Födelsedag\n• Alles Gute zum Geburtstag! → Grattis på födelsedagen!\n• Weihnachten → Jul\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:german-swedish:topic-22",
+      "title": "Tagesablauf — Vardagsrutiner",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 22 von 33: Tagesablauf (Vardagsrutiner) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• aufwachen → Vakna\n• aufstehen → Stiga upp\n• sich die Zähne putzen → Borsta tänderna\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:german-swedish:topic-23",
+      "title": "Fragen und Bitten — Fråga och be om hjälp",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 23 von 33: Fragen und Bitten (Fråga och be om hjälp) – 26 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Kannst du mir helfen? → Kan du hjälpa mig?\n• Hilfe! → Hjälp!\n• Bitte! → Snälla!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:german-swedish:topic-24",
+      "title": "Gegensätze — Motsatser",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 24 von 33: Gegensätze (Motsatser) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• groß → Stor\n• klein → Liten\n• lang → Lång\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:german-swedish:topic-25",
+      "title": "Handlungen und Verben — Handlingar och verb",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 25 von 33: Handlungen und Verben (Handlingar och verb) – 41 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• gehen → Gå\n• laufen → Springa\n• springen → Hoppa\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:german-swedish:topic-26",
+      "title": "Orte in der Stadt — Platser i staden",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 26 von 33: Orte in der Stadt (Platser i staden) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• der Park → Park\n• der Spielplatz → Lekplats\n• der Laden → Affär\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:german-swedish:topic-27",
+      "title": "Technik — Teknik",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 27 von 33: Technik (Teknik) – 22 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• das Telefon → Telefon\n• das Handy → Mobiltelefon\n• der Computer → Dator\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:german-swedish:topic-28",
+      "title": "Musik und Kunst — Musik och konst",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 28 von 33: Musik und Kunst (Musik och konst) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• die Musik → Musik\n• das Lied → Sång\n• das Tanzen → Dans\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:german-swedish:topic-29",
+      "title": "Höfliche Ausdrücke — Artiga fraser",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 29 von 33: Höfliche Ausdrücke (Artiga fraser) – 17 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Bitte. → Snälla.\n• Danke! → Tack!\n• Vielen Dank! → Tack så mycket!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:german-swedish:topic-30",
+      "title": "Wiederholung — Repetition",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 30 von 33: Wiederholung (Repetition) – 11 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Gut gemacht! → Bra gjort!\n• Du lernst eine neue Sprache! → Du lär dig ett nytt språk!\n• Lass uns üben! → Nu övar vi!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:german-swedish:topic-31",
+      "title": "Der Winter ist da! — Nu är vintern här!",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 31 von 33: Der Winter ist da! (Nu är vintern här!) – 24 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Der Winter ist da! → Nu är vintern här!\n• Draußen ist es kalt. → Det är kallt ute.\n• Es schneit. → Det snöar.\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:german-swedish:topic-32",
+      "title": "Auf dem Weihnachtsmarkt — På julmarknaden",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 32 von 33: Auf dem Weihnachtsmarkt (På julmarknaden) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Ein Weihnachtsmarkt → En julmarknad\n• Wir gehen zum Weihnachtsmarkt. → Vi går till julmarknaden.\n• Schau dir die Lichter an! → Titta på ljusen!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:german-swedish:topic-33",
+      "title": "Auf der Skipiste — I skidbacken",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Thema 33 von 33: Auf der Skipiste (I skidbacken) – 35 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Schwedisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Auf der Skipiste → I skidbacken\n• Meine Skier müssen gewachst werden. → Mina skidor behöver vallas.\n• Können Sie auch die Kanten schleifen? → Kan du slipa kanterna också?\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:de:sv:chapter-01",
+      "title": "Das magische Radio: Der alte Tisch — Det gamla bordet",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Kapitel 1 von 8 der Geschichte „Das magische Radio“ (Den magiska radion). Auf einem Flohmarkt beginnt ein altes Radio plötzlich zu rauschen und zeigt eine goldene Botschaft.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Schwedisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Schwedisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:de:sv:chapter-02",
+      "title": "Das magische Radio: Eine Stimme aus dem Radio — En röst ur radion",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Kapitel 2 von 8 der Geschichte „Das magische Radio“ (Den magiska radion). Eine fröhliche Stimme aus dem Radio erzählt von einer Maus mit einem wichtigen Schlüssel.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Schwedisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Schwedisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:de:sv:chapter-03",
+      "title": "Das magische Radio: Die Maus unter dem Baum — En mus under trädet",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Kapitel 3 von 8 der Geschichte „Das magische Radio“ (Den magiska radion). Mit Käse gewinnen die Kinder einen Schlüssel und entdecken zwischen den Baumwurzeln eine Tür.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Schwedisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Schwedisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:de:sv:chapter-04",
+      "title": "Das magische Radio: Die Treppe hinunter — Trappan ner",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Kapitel 4 von 8 der Geschichte „Das magische Radio“ (Den magiska radion). Hinter einer alten Tür führen Steinstufen zu einer geheimnisvollen Bibliothek mit fliegenden Büchern.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Schwedisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Schwedisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:de:sv:chapter-05",
+      "title": "Das magische Radio: Das fliegende Buch — Den flygande boken",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Kapitel 5 von 8 der Geschichte „Das magische Radio“ (Den magiska radion). Ein goldenes Buch verrät einen Zauberspruch, der kaputte Dinge reparieren kann.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Schwedisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Schwedisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:de:sv:chapter-06",
+      "title": "Das magische Radio: Der erste Zauberspruch — Den första trollformeln",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Kapitel 6 von 8 der Geschichte „Das magische Radio“ (Den magiska radion). Ein Zauberspruch repariert den Kompass. Seine Nadel zeigt auf eine grüne Tür.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Schwedisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Schwedisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:de:sv:chapter-07",
+      "title": "Das magische Radio: Der goldene Vogel — Den gyllene fågeln",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Kapitel 7 von 8 der Geschichte „Das magische Radio“ (Den magiska radion). In einem unterirdischen Garten entdecken die Kinder, warum ein blauer Stein in einem Flügel fehlt.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Schwedisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Schwedisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:de:sv:chapter-08",
+      "title": "Das magische Radio: Das große Konzert — Den stora konserten",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:10+00:00",
+      "description": "Kapitel 8 von 8 der Geschichte „Das magische Radio“ (Den magiska radion). Der goldene Vogel singt wieder. Schon wartet ein neues Abenteuer.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Schwedisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Schwedisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Übungen",
+    "2": "Das magische Radio"
+  },
+  "title": "Repeto.stream – Ich lerne Schwedisch",
+  "description": "Lerne Schwedisch durch Zuhören und Sprechen, mit Hinweisen auf Deutsch. Repeto.stream ist ein Audiokurs für Anfängerinnen und Anfänger jeden Alters. Du brauchst weder Vorkenntnisse noch ein Lehrbuch.\n\nDu hörst ein Wort oder einen Satz auf Deutsch und kannst ihn in der Pause auf Schwedisch sagen. Danach hörst du die Antwort zweimal und kannst sie wiederholen.\n\nDas erwartet dich:\n• Übungen: 33 kurze Themen mit Wörtern und Sätzen für den Alltag.\n• Geschichte „Das magische Radio“ (Den magiska radion): Höre ein Kapitel auf Schwedisch, übe die Wörter und höre es noch einmal.\n\nBeginne mit der ersten Übung und antworte in den Pausen laut. Höre die Folgen auch mehrmals.\n\nFragen, Korrekturen und Ideen sind willkommen: repeto.stream@gmail.com\n\nDie Stimmen sind KI-generiert (Microsoft Azure)."
+}

@@ -1,0 +1,392 @@
+{
+  "language": "de",
+  "source_language": "de",
+  "target_language": "pl",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:german-polish:topic-01",
+      "title": "Begrüßungen — Powitania",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 1 von 33: Begrüßungen (Powitania) – 36 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Hallo! → Cześć!\n• Guten Morgen! → Dzień dobry!\n• Guten Tag! → Dzień dobry!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:german-polish:topic-02",
+      "title": "Zahlen — Liczby",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 2 von 33: Zahlen (Liczby) – 35 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Eins → Jeden\n• Zwei → Dwa\n• Drei → Trzy\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:german-polish:topic-03",
+      "title": "Farben — Kolory",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 3 von 33: Farben (Kolory) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Rot → Czerwony\n• Blau → Niebieski\n• Gelb → Żółty\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:german-polish:topic-04",
+      "title": "Tiere — Zwierzęta",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 4 von 33: Tiere (Zwierzęta) – 42 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Hund → Pies\n• Katze → Kot\n• Vogel → Ptak\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:german-polish:topic-05",
+      "title": "Familie — Rodzina",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 5 von 33: Familie (Rodzina) – 26 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Mama → Mama\n• Papa → Tata\n• Schwester → Siostra\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:german-polish:topic-06",
+      "title": "Essen — Jedzenie",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 6 von 33: Essen (Jedzenie) – 49 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Brot → Chleb\n• Milch → Mleko\n• Ei → Jajko\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:german-polish:topic-07",
+      "title": "Körper — Ciało",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 7 von 33: Körper (Ciało) – 37 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Kopf → Głowa\n• Haare → Włosy\n• Auge → Oko\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:german-polish:topic-08",
+      "title": "Kleidung — Ubrania",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 8 von 33: Kleidung (Ubrania) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Pullover → Sweter\n• T-Shirt → Koszulka\n• Hemd → Koszula\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:german-polish:topic-09",
+      "title": "Zu Hause — W domu",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 9 von 33: Zu Hause (W domu) – 38 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Haus → Dom\n• Wohnung → Mieszkanie\n• Zimmer → Pokój\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:german-polish:topic-10",
+      "title": "Schule — Szkoła",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 10 von 33: Schule (Szkoła) – 41 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Schule → Szkoła\n• Klassenzimmer → Klasa\n• Lehrer → Nauczyciel\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:german-polish:topic-11",
+      "title": "Wetter — Pogoda",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 11 von 33: Wetter (Pogoda) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wetter → Pogoda\n• Sonne → Słońce\n• Regen → Deszcz\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:german-polish:topic-12",
+      "title": "Jahreszeiten — Pory roku",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 12 von 33: Jahreszeiten (Pory roku) – 18 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Frühling → Wiosna\n• Sommer → Lato\n• Herbst → Jesień\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:german-polish:topic-13",
+      "title": "Tage und Zeit — Dni i czas",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 13 von 33: Tage und Zeit (Dni i czas) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Montag → Poniedziałek\n• Dienstag → Wtorek\n• Mittwoch → Środa\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:german-polish:topic-14",
+      "title": "Spielzeug und Spiele — Zabawki i zabawa",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 14 von 33: Spielzeug und Spiele (Zabawki i zabawa) – 34 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Spielzeug → Zabawka\n• Ball → Piłka\n• Puppe → Lalka\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:german-polish:topic-15",
+      "title": "Sport und Aktivitäten — Sport i zajęcia",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 15 von 33: Sport und Aktivitäten (Sport i zajęcia) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Fußball → Piłka nożna\n• Schwimmen → Pływanie\n• Radfahren → Jazda na rowerze\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:german-polish:topic-16",
+      "title": "Ich will und ich brauche — Chcę i potrzebuję",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 16 von 33: Ich will und ich brauche (Chcę i potrzebuję) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Ich will nach draußen gehen. → Chcę wyjść na dwór.\n• Ich will einen Ball. → Chcę piłkę.\n• Ich will essen. → Chcę jeść.\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:german-polish:topic-17",
+      "title": "Wo ist es? — Gdzie jest?",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 17 von 33: Wo ist es? (Gdzie jest?) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wo ist der Teddybär? → Gdzie jest miś?\n• Wo ist mein Handy? → Gdzie jest mój telefon?\n• Wo ist meine Tasche? → Gdzie jest moja torba?\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:german-polish:topic-18",
+      "title": "Gefühle — Uczucia i emocje",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 18 von 33: Gefühle (Uczucia i emocje) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• fröhlich → Wesoły\n• traurig → Smutny\n• wütend → Zły\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:german-polish:topic-19",
+      "title": "Verkehrsmittel — Środki transportu",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 19 von 33: Verkehrsmittel (Środki transportu) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Auto → Samochód\n• Bus → Autobus\n• Zug → Pociąg\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:german-polish:topic-20",
+      "title": "Natur — Przyroda",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 20 von 33: Natur (Przyroda) – 27 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wald → Las\n• Meer → Morze\n• See → Jezioro\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:german-polish:topic-21",
+      "title": "Feiertage und Feste — Święta i uroczystości",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 21 von 33: Feiertage und Feste (Święta i uroczystości) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Geburtstag → Urodziny\n• Alles Gute zum Geburtstag! → Wszystkiego najlepszego z okazji urodzin!\n• Weihnachten → Boże Narodzenie\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:german-polish:topic-22",
+      "title": "Tagesablauf — Codzienne czynności",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 22 von 33: Tagesablauf (Codzienne czynności) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• aufwachen → Budzić się\n• aufstehen → Wstawać\n• sich die Zähne putzen → Myć zęby\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:german-polish:topic-23",
+      "title": "Fragen und Bitten — Pytania i prośby",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 23 von 33: Fragen und Bitten (Pytania i prośby) – 26 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Kannst du mir helfen? → Czy możesz mi pomóc?\n• Hilfe! → Pomocy!\n• Bitte! → Proszę!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:german-polish:topic-24",
+      "title": "Gegensätze — Przeciwieństwa",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 24 von 33: Gegensätze (Przeciwieństwa) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• groß → Duży\n• klein → Mały\n• lang → Długi\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:german-polish:topic-25",
+      "title": "Handlungen und Verben — Czynności i czasowniki",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 25 von 33: Handlungen und Verben (Czynności i czasowniki) – 41 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• gehen → Iść\n• laufen → Biegać\n• springen → Skakać\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:german-polish:topic-26",
+      "title": "Orte in der Stadt — Miejsca w mieście",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 26 von 33: Orte in der Stadt (Miejsca w mieście) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• der Park → Park\n• der Spielplatz → Plac zabaw\n• der Laden → Sklep\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:german-polish:topic-27",
+      "title": "Technik — Technologia",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 27 von 33: Technik (Technologia) – 22 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• das Telefon → Telefon\n• das Handy → Telefon komórkowy\n• der Computer → Komputer\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:german-polish:topic-28",
+      "title": "Musik und Kunst — Muzyka i sztuka",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 28 von 33: Musik und Kunst (Muzyka i sztuka) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• die Musik → Muzyka\n• das Lied → Piosenka\n• das Tanzen → Taniec\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:german-polish:topic-29",
+      "title": "Höfliche Ausdrücke — Zwroty grzecznościowe",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 29 von 33: Höfliche Ausdrücke (Zwroty grzecznościowe) – 17 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Bitte. → Proszę.\n• Danke! → Dziękuję!\n• Vielen Dank! → Bardzo dziękuję!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:german-polish:topic-30",
+      "title": "Wiederholung — Powtórka",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 30 von 33: Wiederholung (Powtórka) – 11 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Gut gemacht! → Dobra robota!\n• Du lernst eine neue Sprache! → Uczysz się nowego języka!\n• Lass uns üben! → Ćwiczmy!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:german-polish:topic-31",
+      "title": "Der Winter ist da! — Zima już tu jest!",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 31 von 33: Der Winter ist da! (Zima już tu jest!) – 24 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Der Winter ist da! → Zima już tu jest!\n• Draußen ist es kalt. → Na dworze jest zimno.\n• Es schneit. → Pada śnieg.\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:german-polish:topic-32",
+      "title": "Auf dem Weihnachtsmarkt — Na jarmarku bożonarodzeniowym",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 32 von 33: Auf dem Weihnachtsmarkt (Na jarmarku bożonarodzeniowym) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Ein Weihnachtsmarkt → Jarmark bożonarodzeniowy\n• Wir gehen zum Weihnachtsmarkt. → Idziemy na jarmark bożonarodzeniowy.\n• Schau dir die Lichter an! → Spójrz na światełka!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:german-polish:topic-33",
+      "title": "Auf der Skipiste — Na stoku",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thema 33 von 33: Auf der Skipiste (Na stoku) – 35 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Polnisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Auf der Skipiste → Na stoku\n• Meine Skier müssen gewachst werden. → Moje narty trzeba nasmarować.\n• Können Sie auch die Kanten schleifen? → Czy można też naostrzyć krawędzie?\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:de:pl:chapter-01",
+      "title": "Das magische Radio: Der alte Tisch — Stary stół",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Kapitel 1 von 8 der Geschichte „Das magische Radio“ (Magiczne Radio). Auf einem Flohmarkt beginnt ein altes Radio plötzlich zu rauschen und zeigt eine goldene Botschaft.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Polnisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Polnisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:de:pl:chapter-02",
+      "title": "Das magische Radio: Eine Stimme aus dem Radio — Głos z radia",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Kapitel 2 von 8 der Geschichte „Das magische Radio“ (Magiczne Radio). Eine fröhliche Stimme aus dem Radio erzählt von einer Maus mit einem wichtigen Schlüssel.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Polnisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Polnisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:de:pl:chapter-03",
+      "title": "Das magische Radio: Die Maus unter dem Baum — Mysz pod drzewem",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Kapitel 3 von 8 der Geschichte „Das magische Radio“ (Magiczne Radio). Mit Käse gewinnen die Kinder einen Schlüssel und entdecken zwischen den Baumwurzeln eine Tür.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Polnisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Polnisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:de:pl:chapter-04",
+      "title": "Das magische Radio: Die Treppe hinunter — Schody w dół",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Kapitel 4 von 8 der Geschichte „Das magische Radio“ (Magiczne Radio). Hinter einer alten Tür führen Steinstufen zu einer geheimnisvollen Bibliothek mit fliegenden Büchern.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Polnisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Polnisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:de:pl:chapter-05",
+      "title": "Das magische Radio: Das fliegende Buch — Latająca książka",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Kapitel 5 von 8 der Geschichte „Das magische Radio“ (Magiczne Radio). Ein goldenes Buch verrät einen Zauberspruch, der kaputte Dinge reparieren kann.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Polnisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Polnisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:de:pl:chapter-06",
+      "title": "Das magische Radio: Der erste Zauberspruch — Pierwsze zaklęcie",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Kapitel 6 von 8 der Geschichte „Das magische Radio“ (Magiczne Radio). Ein Zauberspruch repariert den Kompass. Seine Nadel zeigt auf eine grüne Tür.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Polnisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Polnisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:de:pl:chapter-07",
+      "title": "Das magische Radio: Der goldene Vogel — Złoty ptak",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Kapitel 7 von 8 der Geschichte „Das magische Radio“ (Magiczne Radio). In einem unterirdischen Garten entdecken die Kinder, warum ein blauer Stein in einem Flügel fehlt.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Polnisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Polnisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:de:pl:chapter-08",
+      "title": "Das magische Radio: Das große Konzert — Wielki koncert",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Kapitel 8 von 8 der Geschichte „Das magische Radio“ (Magiczne Radio). Der goldene Vogel singt wieder. Schon wartet ein neues Abenteuer.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Polnisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Polnisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Übungen",
+    "2": "Das magische Radio"
+  },
+  "title": "Repeto.stream – Ich lerne Polnisch",
+  "description": "Lerne Polnisch durch Zuhören und Sprechen, mit Hinweisen auf Deutsch. Repeto.stream ist ein Audiokurs für Anfängerinnen und Anfänger jeden Alters. Du brauchst weder Vorkenntnisse noch ein Lehrbuch.\n\nDu hörst ein Wort oder einen Satz auf Deutsch und kannst ihn in der Pause auf Polnisch sagen. Danach hörst du die Antwort zweimal und kannst sie wiederholen.\n\nDas erwartet dich:\n• Übungen: 33 kurze Themen mit Wörtern und Sätzen für den Alltag.\n• Geschichte „Das magische Radio“ (Magiczne Radio): Höre ein Kapitel auf Polnisch, übe die Wörter und höre es noch einmal.\n\nBeginne mit der ersten Übung und antworte in den Pausen laut. Höre die Folgen auch mehrmals.\n\nFragen, Korrekturen und Ideen sind willkommen: repeto.stream@gmail.com\n\nDie Stimmen sind KI-generiert (Microsoft Azure)."
+}
