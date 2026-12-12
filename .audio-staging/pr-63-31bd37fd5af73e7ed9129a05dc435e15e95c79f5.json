@@ -1,0 +1,2062 @@
+{
+  "schema_version": 1,
+  "pull_request": 63,
+  "approved_sha": "31bd37fd5af73e7ed9129a05dc435e15e95c79f5",
+  "input_sha256": "cea762af25958cbd1bf3e413c1eaa45a4e538cbf9d7f19b6fa6e426bdb49d8d0",
+  "targets": [
+    {
+      "kind": "practice",
+      "course": "english-russian",
+      "source": "en",
+      "target": "ru",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "spanish-french",
+      "source": "es",
+      "target": "fr",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "spanish-german",
+      "source": "es",
+      "target": "de",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "spanish-polish",
+      "source": "es",
+      "target": "pl",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "spanish-russian",
+      "source": "es",
+      "target": "ru",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "spanish-swedish",
+      "source": "es",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "story",
+      "course": "english-russian",
+      "source": "en",
+      "target": "ru",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "spanish-french",
+      "source": "es",
+      "target": "fr",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "spanish-german",
+      "source": "es",
+      "target": "de",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "spanish-polish",
+      "source": "es",
+      "target": "pl",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "spanish-russian",
+      "source": "es",
+      "target": "ru",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "spanish-swedish",
+      "source": "es",
+      "target": "sv",
+      "story_id": "magical_radio"
+    }
+  ],
+  "items": [
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-01",
+      "file": "practice/01_greetings_en_ru_double_2026-12-12_08-34-40.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/01_greetings_en_ru_double_2026-12-12_08-34-40.mp3",
+      "size": 2325230,
+      "sha256": "6a352d2e448f650872afba2b77aff38926025d6211961cd4a8a5f96a01a2cd88"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-02",
+      "file": "practice/02_numbers_en_ru_double_2026-12-12_08-35-03.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/02_numbers_en_ru_double_2026-12-12_08-35-03.mp3",
+      "size": 2134628,
+      "sha256": "580570f73d727086f94adaaddac84c568d0412fd8aa50ca467587a2bdac85aa0"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-03",
+      "file": "practice/03_colors_en_ru_double_2026-12-12_08-35-25.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/03_colors_en_ru_double_2026-12-12_08-35-25.mp3",
+      "size": 1965223,
+      "sha256": "39518dee43fccbe6e3411b4502f7d7c64f687705e89aafab5cc297af76b0bdcc"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-04",
+      "file": "practice/04_animals_en_ru_double_2026-12-12_08-35-43.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/04_animals_en_ru_double_2026-12-12_08-35-43.mp3",
+      "size": 2584347,
+      "sha256": "f5b1408f8cb80ea33976a21a6e5ea7e4244a11c0a1143cf3ef88107bf3134fda"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-05",
+      "file": "practice/05_family_en_ru_double_2026-12-12_08-36-09.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/05_family_en_ru_double_2026-12-12_08-36-09.mp3",
+      "size": 1941784,
+      "sha256": "0619f6514d397fd37ad29eddb766a57d61d18d759791244e0581ed415429570a"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-06",
+      "file": "practice/06_food_en_ru_double_2026-12-12_08-36-25.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/06_food_en_ru_double_2026-12-12_08-36-25.mp3",
+      "size": 3021042,
+      "sha256": "03a5311fd6de56779528d19cad7ce9d02a09f700348552e8d86d8c7ec58d43f3"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-07",
+      "file": "practice/07_body_en_ru_double_2026-12-12_08-36-55.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/07_body_en_ru_double_2026-12-12_08-36-55.mp3",
+      "size": 2265304,
+      "sha256": "27eca6599678701dd50c96003aeee8ce84a9e2f978ff5bc6d7279c37bd32e182"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-08",
+      "file": "practice/08_clothing_en_ru_double_2026-12-12_08-37-17.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/08_clothing_en_ru_double_2026-12-12_08-37-17.mp3",
+      "size": 1955195,
+      "sha256": "6fec00351429566476b97c77e90a98419bac4ab601c460a2d7b1b3a8ad4bfb46"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-09",
+      "file": "practice/09_home_en_ru_double_2026-12-12_08-37-36.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/09_home_en_ru_double_2026-12-12_08-37-36.mp3",
+      "size": 2352750,
+      "sha256": "6f8e05e92505b4dd90145d4bf9a10cc5781816cb9fd9b9ed2e135aba0beea2fd"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-10",
+      "file": "practice/10_school_en_ru_double_2026-12-12_08-37-59.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/10_school_en_ru_double_2026-12-12_08-37-59.mp3",
+      "size": 2777631,
+      "sha256": "55a17bfad2ee94557c5c96281caa640804473cf3e1db6e52cc3f62f7eb0e5f00"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-11",
+      "file": "practice/11_weather_en_ru_double_2026-12-12_08-38-25.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/11_weather_en_ru_double_2026-12-12_08-38-25.mp3",
+      "size": 1598111,
+      "sha256": "0a3bb670f36223dd2ec28014249574c5aff39fc6152477371731d4c0758a4556"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-12",
+      "file": "practice/12_seasons_en_ru_double_2026-12-12_08-38-40.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/12_seasons_en_ru_double_2026-12-12_08-38-40.mp3",
+      "size": 1378306,
+      "sha256": "188434a097a8d46ed213043d440bbfcb500f34cd48c0df1087e37899f0666dac"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-13",
+      "file": "practice/13_days_and_time_en_ru_double_2026-12-12_08-38-52.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/13_days_and_time_en_ru_double_2026-12-12_08-38-52.mp3",
+      "size": 2007680,
+      "sha256": "c9a6c6621b652c915e5809711d63875076c4febd455e13be295f67e4c5314258"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-14",
+      "file": "practice/14_toys_and_play_en_ru_double_2026-12-12_08-39-10.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/14_toys_and_play_en_ru_double_2026-12-12_08-39-10.mp3",
+      "size": 2414409,
+      "sha256": "c20041e90a0b6a2c3f3db2915caf5ebf4bc03a99127fe7193148e1bf25fb3413"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-15",
+      "file": "practice/15_sports_and_activities_en_ru_double_2026-12-12_08-39-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/15_sports_and_activities_en_ru_double_2026-12-12_08-39-31.mp3",
+      "size": 1856637,
+      "sha256": "994654845e2deb8fa50943094b961a126573703868597713d77379caebf5cd21"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-16",
+      "file": "practice/16_i_want_i_need_en_ru_double_2026-12-12_08-39-46.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/16_i_want_i_need_en_ru_double_2026-12-12_08-39-46.mp3",
+      "size": 2203167,
+      "sha256": "eb2c7b544d46c8691b08dd8128e2f6749bf26bbd5f4d98203664a3b453c572e2"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-17",
+      "file": "practice/17_where_is_en_ru_double_2026-12-12_08-40-03.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/17_where_is_en_ru_double_2026-12-12_08-40-03.mp3",
+      "size": 2008222,
+      "sha256": "155441f950f97f44f543f4906f282aec9b5b5b29d0190758f2a925f789571cdd"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-18",
+      "file": "practice/18_feelings_and_emotions_en_ru_double_2026-12-12_08-40-20.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/18_feelings_and_emotions_en_ru_double_2026-12-12_08-40-20.mp3",
+      "size": 1922606,
+      "sha256": "eac318f0c31b81356766e4be58ebd9fc96095baabba78f519932ca6500bd1caa"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-19",
+      "file": "practice/19_transport_en_ru_double_2026-12-12_08-40-36.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/19_transport_en_ru_double_2026-12-12_08-40-36.mp3",
+      "size": 1748014,
+      "sha256": "7600ef01a60276c4f41ad86c098faf62aa57d257326ca04f07936298a16529ab"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-20",
+      "file": "practice/20_nature_en_ru_double_2026-12-12_08-40-51.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/20_nature_en_ru_double_2026-12-12_08-40-51.mp3",
+      "size": 1686402,
+      "sha256": "74be73884978f6a1d2bc83a02a642f8db3534e1d021c435b6361fd7258a7e3f5"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-21",
+      "file": "practice/21_holidays_and_celebrations_en_ru_double_2026-12-12_08-41-08.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/21_holidays_and_celebrations_en_ru_double_2026-12-12_08-41-08.mp3",
+      "size": 1686980,
+      "sha256": "fd3b24ad14489ffd0bc5a96459e97e11fd6b9723da0842f57f459a4d7b77989f"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-22",
+      "file": "practice/22_daily_routine_en_ru_double_2026-12-12_08-41-22.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/22_daily_routine_en_ru_double_2026-12-12_08-41-22.mp3",
+      "size": 2113421,
+      "sha256": "fcc803da8bf756e50863c9892be7b026c09cfc7f4f4322703393df0f39beb100"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-23",
+      "file": "practice/23_asking_and_requests_en_ru_double_2026-12-12_08-41-41.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/23_asking_and_requests_en_ru_double_2026-12-12_08-41-41.mp3",
+      "size": 1780821,
+      "sha256": "0e5dd4257d4a0d8815fcf2fe903dc00ca3cfc0feaca90eca5d058b12c488411c"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-24",
+      "file": "practice/24_opposites_en_ru_double_2026-12-12_08-41-56.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/24_opposites_en_ru_double_2026-12-12_08-41-56.mp3",
+      "size": 1755913,
+      "sha256": "297b35f8949de265aa831c5e0b88463045ad7d9306f4fa8d9acc4e59bef6ac48"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-25",
+      "file": "practice/25_actions_and_verbs_en_ru_double_2026-12-12_08-42-13.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/25_actions_and_verbs_en_ru_double_2026-12-12_08-42-13.mp3",
+      "size": 2632044,
+      "sha256": "00b27798135686b64d6ccc2626d7f1ecae583ebdfd4276728a7c0226dda06b82"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-26",
+      "file": "practice/26_places_in_town_en_ru_double_2026-12-12_08-42-37.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/26_places_in_town_en_ru_double_2026-12-12_08-42-37.mp3",
+      "size": 1663850,
+      "sha256": "e51a4252642c80f421afa506c76a1307de6f73a299a968896edb21ce648250bf"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-27",
+      "file": "practice/27_technology_en_ru_double_2026-12-12_08-42-51.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/27_technology_en_ru_double_2026-12-12_08-42-51.mp3",
+      "size": 1609833,
+      "sha256": "1e15ea0bf97acff3181945275a0dc2bafa622bad2b63b9a36bba8725e1f37c7e"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-28",
+      "file": "practice/28_music_and_art_en_ru_double_2026-12-12_08-43-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/28_music_and_art_en_ru_double_2026-12-12_08-43-05.mp3",
+      "size": 1594579,
+      "sha256": "c1cf5f54ca96ef2bd2d40f2a47cb9449864ad41f012aaf69ed28226468352f5e"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-29",
+      "file": "practice/29_polite_phrases_en_ru_double_2026-12-12_08-43-19.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/29_polite_phrases_en_ru_double_2026-12-12_08-43-19.mp3",
+      "size": 1113246,
+      "sha256": "807e94f561a7107329bb31b74cbcc465c1f582561a2f22b6b83246cd69f16d25"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-30",
+      "file": "practice/30_review_and_recap_en_ru_double_2026-12-12_08-43-28.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/30_review_and_recap_en_ru_double_2026-12-12_08-43-28.mp3",
+      "size": 890220,
+      "sha256": "7565eb49ca88ca898e2a2063d55663d6184d5fa41e114048d8b64924b02d93d0"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-31",
+      "file": "practice/31_winter_is_here_en_ru_double_2026-12-12_08-43-34.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/31_winter_is_here_en_ru_double_2026-12-12_08-43-34.mp3",
+      "size": 2153242,
+      "sha256": "3120504acde6bb9aa3e59c25c39816751b45eed8dfd6179f82e0a55a452ff330"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-32",
+      "file": "practice/32_at_the_christmas_market_en_ru_double_2026-12-12_08-43-49.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/32_at_the_christmas_market_en_ru_double_2026-12-12_08-43-49.mp3",
+      "size": 2109587,
+      "sha256": "f608fab2ac0242f1c0f19c2f9c55f9d49c8ca78621a3274089df9c1ededca32a"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "repeto:english-russian:topic-33",
+      "file": "practice/33_on_the_slopes_en_ru_double_2026-12-12_08-44-04.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/practice/33_on_the_slopes_en_ru_double_2026-12-12_08-44-04.mp3",
+      "size": 3673705,
+      "sha256": "93f1e95eeaa170cd533f18a33d501b07b1f9ba2552dbf84aa96aef00fffa585a"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "magical_radio:en:ru:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_en_ru_2026-12-12_09-35-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/stories/magical_radio/01_chapter_01_en_ru_2026-12-12_09-35-05.mp3",
+      "size": 2062635,
+      "sha256": "d90139b7477e162db1c36e293fcd0c88b6b76df0859b6e2d2437aaad3b8b198f"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "magical_radio:en:ru:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_en_ru_2026-12-12_09-35-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/stories/magical_radio/02_chapter_02_en_ru_2026-12-12_09-35-05.mp3",
+      "size": 1880125,
+      "sha256": "56c19bc476b6d519fb54a8ba11949de56c3368982da34f29123fd58b8ddb6b67"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "magical_radio:en:ru:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_en_ru_2026-12-12_09-35-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/stories/magical_radio/03_chapter_03_en_ru_2026-12-12_09-35-05.mp3",
+      "size": 2361761,
+      "sha256": "7223fbb7366f980c2803ed1265748eb89f3c8853eef87a1ba3bffd5995fa5c2a"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "magical_radio:en:ru:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_en_ru_2026-12-12_09-35-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/stories/magical_radio/04_chapter_04_en_ru_2026-12-12_09-35-05.mp3",
+      "size": 1892671,
+      "sha256": "067669aa8bb8563b3a6da8e88bb76515877c99c089ce56b2c64d74b4e16b936c"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "magical_radio:en:ru:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_en_ru_2026-12-12_09-35-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/stories/magical_radio/05_chapter_05_en_ru_2026-12-12_09-35-05.mp3",
+      "size": 1807990,
+      "sha256": "17bfdbb077f5faecbb5c4b13ef2b633a80fb8374ca18d3f5afc776dee0ec6156"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "magical_radio:en:ru:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_en_ru_2026-12-12_09-35-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/stories/magical_radio/06_chapter_06_en_ru_2026-12-12_09-35-05.mp3",
+      "size": 1443798,
+      "sha256": "687b3dd3d9af3cccf359e9e28ceef14a5841568a311a7a40873dc9c9666ec1d6"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "magical_radio:en:ru:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_en_ru_2026-12-12_09-35-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/stories/magical_radio/07_chapter_07_en_ru_2026-12-12_09-35-05.mp3",
+      "size": 2470052,
+      "sha256": "11e5685d19dfdee91e75dcfbf6160f72326542e65105339f442e2489e54e4a2e"
+    },
+    {
+      "course": "english-russian",
+      "episode_id": "magical_radio:en:ru:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_en_ru_2026-12-12_09-35-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/english-russian/audio/stories/magical_radio/08_chapter_08_en_ru_2026-12-12_09-35-05.mp3",
+      "size": 1637476,
+      "sha256": "41b926222dc78334a754fc4e8e9ae281bcf0c601895007a0df8483f0729fe9e6"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-01",
+      "file": "practice/01_greetings_es_fr_double_2026-12-12_08-44-37.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/01_greetings_es_fr_double_2026-12-12_08-44-37.mp3",
+      "size": 2193113,
+      "sha256": "4ec74d42c98f732809d1d828a8ff9d7213757229680d739852ca0b05680dda5d"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-02",
+      "file": "practice/02_numbers_es_fr_double_2026-12-12_08-45-35.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/02_numbers_es_fr_double_2026-12-12_08-45-35.mp3",
+      "size": 1914380,
+      "sha256": "112af2716107771fd7343949048ac903ea145769f1e47898b45bed2db89e7ece"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-03",
+      "file": "practice/03_colors_es_fr_double_2026-12-12_08-46-33.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/03_colors_es_fr_double_2026-12-12_08-46-33.mp3",
+      "size": 1819247,
+      "sha256": "f8b426f86e137d9e7f6b8f96e6eeef9af4f69034d4f55f444091aa39f59e71d1"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-04",
+      "file": "practice/04_animals_es_fr_double_2026-12-12_08-47-22.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/04_animals_es_fr_double_2026-12-12_08-47-22.mp3",
+      "size": 2567212,
+      "sha256": "6b9944ee9081cb17c8b174f3952e44bb875449cf2f25155f81058d7e5020941a"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-05",
+      "file": "practice/05_family_es_fr_double_2026-12-12_08-48-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/05_family_es_fr_double_2026-12-12_08-48-31.mp3",
+      "size": 1794050,
+      "sha256": "8f9e419e0829e2f828386bb3665c404f518537762d2c3ec72a2b2d5e8ba144a6"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-06",
+      "file": "practice/06_food_es_fr_double_2026-12-12_08-49-15.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/06_food_es_fr_double_2026-12-12_08-49-15.mp3",
+      "size": 3011357,
+      "sha256": "53e8e4da86cda732d03e8bab64e4f8569a84953dcb11d6fca67e7a8d03026a45"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-07",
+      "file": "practice/07_body_es_fr_double_2026-12-12_08-50-37.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/07_body_es_fr_double_2026-12-12_08-50-37.mp3",
+      "size": 2273193,
+      "sha256": "aa7a01b58c6d0038509c5dde3eaf8a6b997495a865a16f7ed0b69cc8f8facdb4"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-08",
+      "file": "practice/08_clothing_es_fr_double_2026-12-12_08-51-38.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/08_clothing_es_fr_double_2026-12-12_08-51-38.mp3",
+      "size": 1966353,
+      "sha256": "0d88b19ba2c1504a4bc5ce1276b29fa568a11ae374cc708d26632e1a89593b99"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-09",
+      "file": "practice/09_home_es_fr_double_2026-12-12_08-52-28.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/09_home_es_fr_double_2026-12-12_08-52-28.mp3",
+      "size": 2450385,
+      "sha256": "503c8daf4fb783cdcaa215bacee05bab2644b039662d987a88fe05cc27640144"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-10",
+      "file": "practice/10_school_es_fr_double_2026-12-12_08-53-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/10_school_es_fr_double_2026-12-12_08-53-31.mp3",
+      "size": 2679626,
+      "sha256": "6350b2a2e6f31408afe32cd3f6b2696537225c88a48862ce5451c6b9eafc06e5"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-11",
+      "file": "practice/11_weather_es_fr_double_2026-12-12_08-54-40.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/11_weather_es_fr_double_2026-12-12_08-54-40.mp3",
+      "size": 1531036,
+      "sha256": "4e8212d6fd7774c67a54c5429ff84068e1247959b9740e921b28b6fd22162945"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-12",
+      "file": "practice/12_seasons_es_fr_double_2026-12-12_08-55-22.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/12_seasons_es_fr_double_2026-12-12_08-55-22.mp3",
+      "size": 1337877,
+      "sha256": "d822f3bd6831f3cf00e8b13368cb6250946bcb0dbefadf8d3e85d569ee627ba4"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-13",
+      "file": "practice/13_days_and_time_es_fr_double_2026-12-12_08-55-53.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/13_days_and_time_es_fr_double_2026-12-12_08-55-53.mp3",
+      "size": 1906053,
+      "sha256": "60f0cab8fe66fc691e57195c0e46535da577b4165dc204c43ce210e8da282074"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-14",
+      "file": "practice/14_toys_and_play_es_fr_double_2026-12-12_08-56-38.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/14_toys_and_play_es_fr_double_2026-12-12_08-56-38.mp3",
+      "size": 2304264,
+      "sha256": "9ccfb6994843352a9c5e423671a56a03d8b03cb3806b69723608ac7887188d06"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-15",
+      "file": "practice/15_sports_and_activities_es_fr_double_2026-12-12_08-57-36.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/15_sports_and_activities_es_fr_double_2026-12-12_08-57-36.mp3",
+      "size": 1794388,
+      "sha256": "b0c1dc163fa35da53d6ef2da03bd39f189869afcc8298b8a2b5d448b7453e25e"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-16",
+      "file": "practice/16_i_want_i_need_es_fr_double_2026-12-12_08-58-18.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/16_i_want_i_need_es_fr_double_2026-12-12_08-58-18.mp3",
+      "size": 2080169,
+      "sha256": "ba7b0c6b5260c6641933113bddb6ea6ebfe79df524a8634e8da2d56d0d3a896e"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-17",
+      "file": "practice/17_where_is_es_fr_double_2026-12-12_08-59-03.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/17_where_is_es_fr_double_2026-12-12_08-59-03.mp3",
+      "size": 1956249,
+      "sha256": "3813c5fd73cdc6d5b67d1714ffd31e434ee94759093416b9b903734d5f1e838a"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-18",
+      "file": "practice/18_feelings_and_emotions_es_fr_double_2026-12-12_08-59-49.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/18_feelings_and_emotions_es_fr_double_2026-12-12_08-59-49.mp3",
+      "size": 1927011,
+      "sha256": "f86146636c764d0c2999e287d1177839011df84e32f487c90a6c657e9cc8778a"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-19",
+      "file": "practice/19_transport_es_fr_double_2026-12-12_09-00-36.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/19_transport_es_fr_double_2026-12-12_09-00-36.mp3",
+      "size": 1648327,
+      "sha256": "48dc293f6776ee3846000f5c1f1130767a57e91f408c6055a27fbbfcfb2e925f"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-20",
+      "file": "practice/20_nature_es_fr_double_2026-12-12_09-01-17.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/20_nature_es_fr_double_2026-12-12_09-01-17.mp3",
+      "size": 1614034,
+      "sha256": "8217e749da33205714af9fe9a137b5cc466f77cc05f80c86403a5681bf095e8d"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-21",
+      "file": "practice/21_holidays_and_celebrations_es_fr_double_2026-12-12_09-02-02.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/21_holidays_and_celebrations_es_fr_double_2026-12-12_09-02-02.mp3",
+      "size": 1617240,
+      "sha256": "a0c44549dd62a1b2b249d2ed937f0fbf7963bc19aa70e8178b85930971d719b4"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-22",
+      "file": "practice/22_daily_routine_es_fr_double_2026-12-12_09-02-38.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/22_daily_routine_es_fr_double_2026-12-12_09-02-38.mp3",
+      "size": 2065631,
+      "sha256": "8561a83e13e096347b2d729fbbb63847695b4f7301bef72856dff2dd27159a9a"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-23",
+      "file": "practice/23_asking_and_requests_es_fr_double_2026-12-12_09-03-26.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/23_asking_and_requests_es_fr_double_2026-12-12_09-03-26.mp3",
+      "size": 1647297,
+      "sha256": "988b01fdc69dd31e23131a52a42928b8356c733ceb4227c73f6b5d30208869bc"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-24",
+      "file": "practice/24_opposites_es_fr_double_2026-12-12_09-04-06.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/24_opposites_es_fr_double_2026-12-12_09-04-06.mp3",
+      "size": 1661046,
+      "sha256": "0b10623bad3e1495af855e748c89c516c81786538973d85b59e82363e7baef52"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-25",
+      "file": "practice/25_actions_and_verbs_es_fr_double_2026-12-12_09-04-52.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/25_actions_and_verbs_es_fr_double_2026-12-12_09-04-52.mp3",
+      "size": 2546140,
+      "sha256": "f7bc86443de926a1e16d3c451bf7e08f433d8b11249c717d8f483a95df27cd91"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-26",
+      "file": "practice/26_places_in_town_es_fr_double_2026-12-12_09-05-58.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/26_places_in_town_es_fr_double_2026-12-12_09-05-58.mp3",
+      "size": 1547060,
+      "sha256": "3fd8409c56193ab06241a09b9fd242211e0be91de4e1dc5c0d61cfce8fac5f8d"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-27",
+      "file": "practice/27_technology_es_fr_double_2026-12-12_09-06-37.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/27_technology_es_fr_double_2026-12-12_09-06-37.mp3",
+      "size": 1537309,
+      "sha256": "58aca0b2dd9c529bb9fd5fd178452bd92e7312388f9167b2442ca3c6aada7da7"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-28",
+      "file": "practice/28_music_and_art_es_fr_double_2026-12-12_09-07-13.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/28_music_and_art_es_fr_double_2026-12-12_09-07-13.mp3",
+      "size": 1524902,
+      "sha256": "28cf26597693b1d677e5ac25c7a8a5ff8aad819a25dc3b9bcf6a3c1b82e92a03"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-29",
+      "file": "practice/29_polite_phrases_es_fr_double_2026-12-12_09-07-51.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/29_polite_phrases_es_fr_double_2026-12-12_09-07-51.mp3",
+      "size": 1071387,
+      "sha256": "a6a8cd6948776dfd0b3837d58140a0f4e47336029ef74d529bd7bed5ce03fd73"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-30",
+      "file": "practice/30_review_and_recap_es_fr_double_2026-12-12_09-08-16.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/30_review_and_recap_es_fr_double_2026-12-12_09-08-16.mp3",
+      "size": 833592,
+      "sha256": "2478797024891e9400d155997dfc068f587a647f8393c8214c848a9aa54bcb3d"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-31",
+      "file": "practice/31_winter_is_here_es_fr_double_2026-12-12_09-08-33.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/31_winter_is_here_es_fr_double_2026-12-12_09-08-33.mp3",
+      "size": 2066154,
+      "sha256": "8990cd68a2364e78f2733e786bf20fd1f2aa23ad1370e7494403ff8a3672f534"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-32",
+      "file": "practice/32_at_the_christmas_market_es_fr_double_2026-12-12_09-08-51.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/32_at_the_christmas_market_es_fr_double_2026-12-12_09-08-51.mp3",
+      "size": 1967588,
+      "sha256": "181a66ace03512a18d0da40f0dce202c1efff2382a1b844ced17d8add4e0afd3"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "repeto:spanish-french:topic-33",
+      "file": "practice/33_on_the_slopes_es_fr_double_2026-12-12_09-09-08.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/practice/33_on_the_slopes_es_fr_double_2026-12-12_09-09-08.mp3",
+      "size": 3593764,
+      "sha256": "a8856e1fc93ba2734963d13a0ca16da5c6d64919b58474024a1d685beb0705aa"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "magical_radio:es:fr:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_es_fr_2026-12-12_09-36-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/stories/magical_radio/01_chapter_01_es_fr_2026-12-12_09-36-42.mp3",
+      "size": 1980268,
+      "sha256": "1d65656ea8b8e3b208b1db50072ae4266d017e269acda19d6aa48db95b6fb57a"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "magical_radio:es:fr:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_es_fr_2026-12-12_09-36-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/stories/magical_radio/02_chapter_02_es_fr_2026-12-12_09-36-42.mp3",
+      "size": 1765821,
+      "sha256": "e312bb811513336360ebf588a2e9e3385fcabf8d48341aafd67088e53ecb2e69"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "magical_radio:es:fr:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_es_fr_2026-12-12_09-36-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/stories/magical_radio/03_chapter_03_es_fr_2026-12-12_09-36-42.mp3",
+      "size": 2423885,
+      "sha256": "8aad0840b744d34c917f6431e51586884740c8967e0146e8eafc6395aafecefd"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "magical_radio:es:fr:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_es_fr_2026-12-12_09-36-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/stories/magical_radio/04_chapter_04_es_fr_2026-12-12_09-36-42.mp3",
+      "size": 1750092,
+      "sha256": "b00691ce5adb392b93e6a8c75352861545d9512c28a67e0d14d97b1cbbd17433"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "magical_radio:es:fr:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_es_fr_2026-12-12_09-36-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/stories/magical_radio/05_chapter_05_es_fr_2026-12-12_09-36-42.mp3",
+      "size": 1672261,
+      "sha256": "1793b1b0a6058e19763c10b8ca992b03ccc250c6704fe141eaa0716d9ef32c7e"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "magical_radio:es:fr:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_es_fr_2026-12-12_09-36-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/stories/magical_radio/06_chapter_06_es_fr_2026-12-12_09-36-42.mp3",
+      "size": 1374101,
+      "sha256": "49b57742e3b08fa55598a4ba7e9deb336799bdc91c20894f0b6ebaca24226c52"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "magical_radio:es:fr:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_es_fr_2026-12-12_09-36-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/stories/magical_radio/07_chapter_07_es_fr_2026-12-12_09-36-42.mp3",
+      "size": 2342502,
+      "sha256": "a3ce3a04f412d787a9fff2f0b729dd484e6ff9c4e86a88dcefc4d4aad49cd62c"
+    },
+    {
+      "course": "spanish-french",
+      "episode_id": "magical_radio:es:fr:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_es_fr_2026-12-12_09-36-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-french/audio/stories/magical_radio/08_chapter_08_es_fr_2026-12-12_09-36-42.mp3",
+      "size": 1482882,
+      "sha256": "449c9dc248dc96ae36aea37aa6db2855f1f0b636bcca4285f8b1eb19a7af7104"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-01",
+      "file": "practice/01_greetings_es_de_double_2026-12-12_09-09-44.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/01_greetings_es_de_double_2026-12-12_09-09-44.mp3",
+      "size": 2282215,
+      "sha256": "8f76ea30f60d2006136a0491d86d119702d1b492990d26112849b1f480e509e9"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-02",
+      "file": "practice/02_numbers_es_de_double_2026-12-12_09-09-59.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/02_numbers_es_de_double_2026-12-12_09-09-59.mp3",
+      "size": 2024059,
+      "sha256": "b66d015395370a30773f21ea576a49b0b4fcb347c7dab485ea12d3351f0e810d"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-03",
+      "file": "practice/03_colors_es_de_double_2026-12-12_09-10-15.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/03_colors_es_de_double_2026-12-12_09-10-15.mp3",
+      "size": 1937938,
+      "sha256": "1b368d5b978f2631dabc18a63860b89fc5b3e880e81fc001f4bc5f7fa47cd1a0"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-04",
+      "file": "practice/04_animals_es_de_double_2026-12-12_09-10-28.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/04_animals_es_de_double_2026-12-12_09-10-28.mp3",
+      "size": 2564691,
+      "sha256": "fb91a1b3784ebdd477c978e1ea785acdbe89e5a60071b1514aacc9964fc9dcab"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-05",
+      "file": "practice/05_family_es_de_double_2026-12-12_09-10-46.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/05_family_es_de_double_2026-12-12_09-10-46.mp3",
+      "size": 1854549,
+      "sha256": "85ac8da4e94e311f8abd9991364fa76707435a5ccc77acc70a646782e0386363"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-06",
+      "file": "practice/06_food_es_de_double_2026-12-12_09-10-58.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/06_food_es_de_double_2026-12-12_09-10-58.mp3",
+      "size": 2955660,
+      "sha256": "61e2a7e0783993777bef05043264e34db4dd56923b34eefecf9b5b82a95af6bd"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-07",
+      "file": "practice/07_body_es_de_double_2026-12-12_09-11-19.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/07_body_es_de_double_2026-12-12_09-11-19.mp3",
+      "size": 2283076,
+      "sha256": "0cdae010aba824811ede61a7e39bddcd2d81e507c61966bc556664a33a28d15d"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-08",
+      "file": "practice/08_clothing_es_de_double_2026-12-12_09-11-35.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/08_clothing_es_de_double_2026-12-12_09-11-35.mp3",
+      "size": 2002993,
+      "sha256": "9fdade9186b8f872f3eefadfe439202fda4bd618c32b0c3d39b72a2cf5c1af24"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-09",
+      "file": "practice/09_home_es_de_double_2026-12-12_09-11-49.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/09_home_es_de_double_2026-12-12_09-11-49.mp3",
+      "size": 2386609,
+      "sha256": "f44a7c39534f8f6ae655590cdbdb4643c487ae5cd759f1ec4e2d3a219ff863df"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-10",
+      "file": "practice/10_school_es_de_double_2026-12-12_09-12-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/10_school_es_de_double_2026-12-12_09-12-05.mp3",
+      "size": 2726892,
+      "sha256": "4ea27ad2e6be8ad63e26b19fcf4a3f3a5e43815024532908148c1eeb83fec602"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-11",
+      "file": "practice/11_weather_es_de_double_2026-12-12_09-12-23.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/11_weather_es_de_double_2026-12-12_09-12-23.mp3",
+      "size": 1565550,
+      "sha256": "d83083f5e3ae303ae72070860ae034c856799cc0e72e7fefa9c2d7d7b7da48ff"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-12",
+      "file": "practice/12_seasons_es_de_double_2026-12-12_09-12-34.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/12_seasons_es_de_double_2026-12-12_09-12-34.mp3",
+      "size": 1372672,
+      "sha256": "2c419aa1147b6e20dfe43112c3dbad147b5e58e304431eb2c84334e4b4e272b7"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-13",
+      "file": "practice/13_days_and_time_es_de_double_2026-12-12_09-12-41.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/13_days_and_time_es_de_double_2026-12-12_09-12-41.mp3",
+      "size": 1913861,
+      "sha256": "3c101ad50e468e171e80237bb18e1630b2b809d0742835760e0a829031ccb880"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-14",
+      "file": "practice/14_toys_and_play_es_de_double_2026-12-12_09-12-53.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/14_toys_and_play_es_de_double_2026-12-12_09-12-53.mp3",
+      "size": 2333297,
+      "sha256": "48546c6ec810e8adf87b43c768ac1439be5b7d7b8ac9a7fcbe4a8e72a48fe594"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-15",
+      "file": "practice/15_sports_and_activities_es_de_double_2026-12-12_09-13-08.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/15_sports_and_activities_es_de_double_2026-12-12_09-13-08.mp3",
+      "size": 1738156,
+      "sha256": "d125cdb9ef005b678c00b1eff412ce421b9d4b58d562b26b0ac2157ad91d6c54"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-16",
+      "file": "practice/16_i_want_i_need_es_de_double_2026-12-12_09-13-19.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/16_i_want_i_need_es_de_double_2026-12-12_09-13-19.mp3",
+      "size": 2068276,
+      "sha256": "fd1f1c884b031cd624d3bfb070ea85de2c181198e84740447ebfc13d9e89753d"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-17",
+      "file": "practice/17_where_is_es_de_double_2026-12-12_09-13-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/17_where_is_es_de_double_2026-12-12_09-13-31.mp3",
+      "size": 2109605,
+      "sha256": "e5789770273af6343312a4e3c332e524d6702b6235b73887885c0a486b85a4a4"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-18",
+      "file": "practice/18_feelings_and_emotions_es_de_double_2026-12-12_09-13-43.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/18_feelings_and_emotions_es_de_double_2026-12-12_09-13-43.mp3",
+      "size": 2010750,
+      "sha256": "0bcd7e20349d9d1d1b93e37b287335ee077d6ddb679cd401035c07c0286e765c"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-19",
+      "file": "practice/19_transport_es_de_double_2026-12-12_09-13-55.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/19_transport_es_de_double_2026-12-12_09-13-55.mp3",
+      "size": 1726327,
+      "sha256": "cd1acdf6be5ca5f47543de1b687c3f51699653845140e4aad50d4eb7ad6cd095"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-20",
+      "file": "practice/20_nature_es_de_double_2026-12-12_09-14-06.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/20_nature_es_de_double_2026-12-12_09-14-06.mp3",
+      "size": 1634977,
+      "sha256": "54615f53355fd12cbcea9b437dc0b22fa6dcdba54b9cd809fa27d446252326e3"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-21",
+      "file": "practice/21_holidays_and_celebrations_es_de_double_2026-12-12_09-14-17.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/21_holidays_and_celebrations_es_de_double_2026-12-12_09-14-17.mp3",
+      "size": 1763056,
+      "sha256": "97d410a1aebba58c2a5add6a11ed070cd68eb64abe03e73beaf4c18c72002982"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-22",
+      "file": "practice/22_daily_routine_es_de_double_2026-12-12_09-14-27.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/22_daily_routine_es_de_double_2026-12-12_09-14-27.mp3",
+      "size": 2172123,
+      "sha256": "6bea6819e22422052b21488315528405fd315b8bf7701337ec4888b504c85b9b"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-23",
+      "file": "practice/23_asking_and_requests_es_de_double_2026-12-12_09-14-40.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/23_asking_and_requests_es_de_double_2026-12-12_09-14-40.mp3",
+      "size": 1745386,
+      "sha256": "132206f76aeb5421677a29cbf1ffe153c8058c6c6290b147bd5dbd3a33dae150"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-24",
+      "file": "practice/24_opposites_es_de_double_2026-12-12_09-14-51.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/24_opposites_es_de_double_2026-12-12_09-14-51.mp3",
+      "size": 1728972,
+      "sha256": "2281f9bd75afc38aca27fd91a5b15694a601240cbfdc5610259254c1d3e77afa"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-25",
+      "file": "practice/25_actions_and_verbs_es_de_double_2026-12-12_09-15-03.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/25_actions_and_verbs_es_de_double_2026-12-12_09-15-03.mp3",
+      "size": 2553040,
+      "sha256": "60e1026a6655efaa39661b210c672e5a26672651dec24e378f09656fed9aa4d3"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-26",
+      "file": "practice/26_places_in_town_es_de_double_2026-12-12_09-15-20.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/26_places_in_town_es_de_double_2026-12-12_09-15-20.mp3",
+      "size": 1702466,
+      "sha256": "9100531258925b0dcdf0f895648b45c466e22073b3b13fd32af8104587469936"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-27",
+      "file": "practice/27_technology_es_de_double_2026-12-12_09-15-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/27_technology_es_de_double_2026-12-12_09-15-31.mp3",
+      "size": 1586514,
+      "sha256": "133845da05bb300a3530efefa0ac6319a5369f1a757e1781ffa315c374d17363"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-28",
+      "file": "practice/28_music_and_art_es_de_double_2026-12-12_09-15-40.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/28_music_and_art_es_de_double_2026-12-12_09-15-40.mp3",
+      "size": 1567657,
+      "sha256": "e9b762f0204ee2731283c4b327f63e84ce778b779115914f1fdbe88eb755a494"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-29",
+      "file": "practice/29_polite_phrases_es_de_double_2026-12-12_09-15-50.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/29_polite_phrases_es_de_double_2026-12-12_09-15-50.mp3",
+      "size": 1086401,
+      "sha256": "8611be54050446c280c63b897eaf514a6a6d691ed09d479cbfca1595344df1d4"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-30",
+      "file": "practice/30_review_and_recap_es_de_double_2026-12-12_09-15-57.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/30_review_and_recap_es_de_double_2026-12-12_09-15-57.mp3",
+      "size": 840965,
+      "sha256": "cd5403c6a3501b6800406f1880cbb23cbb8293afc6fb1f2a671769212065500a"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-31",
+      "file": "practice/31_winter_is_here_es_de_double_2026-12-12_09-16-02.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/31_winter_is_here_es_de_double_2026-12-12_09-16-02.mp3",
+      "size": 2159888,
+      "sha256": "f4cc0acf092baa5dd46f167ef1511a70baa5bf720b488e32a1e215e016ce98d1"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-32",
+      "file": "practice/32_at_the_christmas_market_es_de_double_2026-12-12_09-16-12.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/32_at_the_christmas_market_es_de_double_2026-12-12_09-16-12.mp3",
+      "size": 2054516,
+      "sha256": "c4ce7d18be6be8197b9c1b40aca440ca0c51398e2e8b9b249d4543c1d528c163"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "repeto:spanish-german:topic-33",
+      "file": "practice/33_on_the_slopes_es_de_double_2026-12-12_09-16-23.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/practice/33_on_the_slopes_es_de_double_2026-12-12_09-16-23.mp3",
+      "size": 3731878,
+      "sha256": "1dc155cb10551f980780940088177117f925949b310f5a78bba31961ba059f8b"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "magical_radio:es:de:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_es_de_2026-12-12_09-41-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/stories/magical_radio/01_chapter_01_es_de_2026-12-12_09-41-07.mp3",
+      "size": 2136824,
+      "sha256": "1f099cbdb01fa0b3f3f1d6d4bc7369a0062a0398f9f3e3cde68d4939bd1430fa"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "magical_radio:es:de:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_es_de_2026-12-12_09-41-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/stories/magical_radio/02_chapter_02_es_de_2026-12-12_09-41-07.mp3",
+      "size": 1805407,
+      "sha256": "dc0f66e3885a0bfbdee7e804939bc67967443aff74877121a1a9d27bb6a93847"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "magical_radio:es:de:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_es_de_2026-12-12_09-41-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/stories/magical_radio/03_chapter_03_es_de_2026-12-12_09-41-07.mp3",
+      "size": 2475058,
+      "sha256": "f9776ea2fb905817e128cf15216d051b3606ac859e8297f2a5761b5a6ca4b405"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "magical_radio:es:de:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_es_de_2026-12-12_09-41-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/stories/magical_radio/04_chapter_04_es_de_2026-12-12_09-41-07.mp3",
+      "size": 1732134,
+      "sha256": "f861d2185033ad61770306ded31bbedb4def2bf5baa87a0a48ba549d813be2c6"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "magical_radio:es:de:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_es_de_2026-12-12_09-41-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/stories/magical_radio/05_chapter_05_es_de_2026-12-12_09-41-07.mp3",
+      "size": 1782962,
+      "sha256": "06a81aa9165c3e13c2292c02ff0f6cc5e623da89918294a3cc03ae350675c8ae"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "magical_radio:es:de:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_es_de_2026-12-12_09-41-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/stories/magical_radio/06_chapter_06_es_de_2026-12-12_09-41-07.mp3",
+      "size": 1455172,
+      "sha256": "0ad2adde68f8c989741660a70bd25e1d78bbbe7457a482fcf91962038e91d25c"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "magical_radio:es:de:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_es_de_2026-12-12_09-41-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/stories/magical_radio/07_chapter_07_es_de_2026-12-12_09-41-07.mp3",
+      "size": 2531795,
+      "sha256": "5cc391bef788e7b22767295be6f5b86522c09db6da6d93acedbc12c3f8fc6504"
+    },
+    {
+      "course": "spanish-german",
+      "episode_id": "magical_radio:es:de:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_es_de_2026-12-12_09-41-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-german/audio/stories/magical_radio/08_chapter_08_es_de_2026-12-12_09-41-07.mp3",
+      "size": 1580777,
+      "sha256": "1d0c13f3c1985ecdb9253fe93394bc58fdae6c392f4a4c6803041d9eeb243072"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-01",
+      "file": "practice/01_greetings_es_pl_double_2026-12-12_09-16-50.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/01_greetings_es_pl_double_2026-12-12_09-16-50.mp3",
+      "size": 2327257,
+      "sha256": "6465cbd9772529d74001240dd1116d50ed2634df0033624d3e2c1c6ae53455a9"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-02",
+      "file": "practice/02_numbers_es_pl_double_2026-12-12_09-17-04.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/02_numbers_es_pl_double_2026-12-12_09-17-04.mp3",
+      "size": 2125899,
+      "sha256": "fb668ddae5bf348d3b07fc37f64ff376171a7ef45808af722fa6155a66f3c88b"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-03",
+      "file": "practice/03_colors_es_pl_double_2026-12-12_09-17-18.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/03_colors_es_pl_double_2026-12-12_09-17-18.mp3",
+      "size": 2027329,
+      "sha256": "3bd97254e675f458572319ee5d8d6230b84acd69b69505663113ef0261fa36b6"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-04",
+      "file": "practice/04_animals_es_pl_double_2026-12-12_09-17-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/04_animals_es_pl_double_2026-12-12_09-17-31.mp3",
+      "size": 2482046,
+      "sha256": "6c7e1a3ffac6aba3ba18ebb99c9da65cc822ed52b168ff1840346a4c6ba40dc5"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-05",
+      "file": "practice/05_family_es_pl_double_2026-12-12_09-17-48.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/05_family_es_pl_double_2026-12-12_09-17-48.mp3",
+      "size": 1903272,
+      "sha256": "a9be930d9584b17de39b330cb7d1fff00ab58f278af4d0c8df613b9f2a084bea"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-06",
+      "file": "practice/06_food_es_pl_double_2026-12-12_09-17-59.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/06_food_es_pl_double_2026-12-12_09-17-59.mp3",
+      "size": 3017936,
+      "sha256": "29196ff428853415b72b84a77cd25813175983f3348d4a01012a048f445b3c6e"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-07",
+      "file": "practice/07_body_es_pl_double_2026-12-12_09-18-20.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/07_body_es_pl_double_2026-12-12_09-18-20.mp3",
+      "size": 2295097,
+      "sha256": "73e06e7a5d0524c6be517368d0ba44507d319c12775a0df974ae62b6ec95a037"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-08",
+      "file": "practice/08_clothing_es_pl_double_2026-12-12_09-18-36.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/08_clothing_es_pl_double_2026-12-12_09-18-36.mp3",
+      "size": 2053702,
+      "sha256": "1fb10432a9f4bd3b704f12ebeacbddf9b2d53eeac7f8a4757d3c2c01d20b050f"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-09",
+      "file": "practice/09_home_es_pl_double_2026-12-12_09-18-49.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/09_home_es_pl_double_2026-12-12_09-18-49.mp3",
+      "size": 2397828,
+      "sha256": "c0fd4a131629432cfee79632707ab154bb27f9f5ebc6e92297e4d94892a280fb"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-10",
+      "file": "practice/10_school_es_pl_double_2026-12-12_09-19-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/10_school_es_pl_double_2026-12-12_09-19-05.mp3",
+      "size": 2763289,
+      "sha256": "0d2365bc596613ee07d75d21f0f4028cdde818d371ce74453c8e6d968fbcd152"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-11",
+      "file": "practice/11_weather_es_pl_double_2026-12-12_09-19-23.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/11_weather_es_pl_double_2026-12-12_09-19-23.mp3",
+      "size": 1594552,
+      "sha256": "60f36c02bef9838a9bfcc3393755d504efe7bc5b2acecfc80191a0fce645edac"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-12",
+      "file": "practice/12_seasons_es_pl_double_2026-12-12_09-19-33.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/12_seasons_es_pl_double_2026-12-12_09-19-33.mp3",
+      "size": 1377043,
+      "sha256": "2800d9e6cff58cf107a3a463a2c463eefdebafca9f8e4df7dc12c5d44f9c5682"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-13",
+      "file": "practice/13_days_and_time_es_pl_double_2026-12-12_09-19-41.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/13_days_and_time_es_pl_double_2026-12-12_09-19-41.mp3",
+      "size": 1977317,
+      "sha256": "38f1fa0e6b7043e57858c2206205829eb42d4cedbedbcbb604fa98a4b11d21a7"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-14",
+      "file": "practice/14_toys_and_play_es_pl_double_2026-12-12_09-19-52.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/14_toys_and_play_es_pl_double_2026-12-12_09-19-52.mp3",
+      "size": 2389326,
+      "sha256": "26fa2303b72a9ba45668cb05d17aeb7502f804a3db40628ed84b90cd27c5d762"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-15",
+      "file": "practice/15_sports_and_activities_es_pl_double_2026-12-12_09-20-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/15_sports_and_activities_es_pl_double_2026-12-12_09-20-07.mp3",
+      "size": 1820598,
+      "sha256": "bd49d25634b5a22af1ae610e5a9d4e8223d9348285c5f81e122dd2b0cfcf23f3"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-16",
+      "file": "practice/16_i_want_i_need_es_pl_double_2026-12-12_09-20-17.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/16_i_want_i_need_es_pl_double_2026-12-12_09-20-17.mp3",
+      "size": 2131532,
+      "sha256": "c6ccd016a867eaead3076b31e2f5d0daa9352e0ac8d353f8d7196e4d2d9e8a8b"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-17",
+      "file": "practice/17_where_is_es_pl_double_2026-12-12_09-20-29.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/17_where_is_es_pl_double_2026-12-12_09-20-29.mp3",
+      "size": 2137573,
+      "sha256": "b641a1d2421f06a64eae326a8a6b34af7af108be73bc016d745c19f44f20006a"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-18",
+      "file": "practice/18_feelings_and_emotions_es_pl_double_2026-12-12_09-20-41.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/18_feelings_and_emotions_es_pl_double_2026-12-12_09-20-41.mp3",
+      "size": 2032160,
+      "sha256": "83f77229928ee1ede449b798efa61befe75faea544150155e47c2ac563366580"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-19",
+      "file": "practice/19_transport_es_pl_double_2026-12-12_09-20-52.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/19_transport_es_pl_double_2026-12-12_09-20-52.mp3",
+      "size": 1729274,
+      "sha256": "c4eda1899cb421747a1acc391ab35d5837a400da1f8fbf64c475715b18d9b228"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-20",
+      "file": "practice/20_nature_es_pl_double_2026-12-12_09-21-03.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/20_nature_es_pl_double_2026-12-12_09-21-03.mp3",
+      "size": 1703837,
+      "sha256": "94530811e4731f897074355bd40b8b73bcfd232d8810830108d3d0c44de0e6a9"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-21",
+      "file": "practice/21_holidays_and_celebrations_es_pl_double_2026-12-12_09-21-13.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/21_holidays_and_celebrations_es_pl_double_2026-12-12_09-21-13.mp3",
+      "size": 1780884,
+      "sha256": "8464a7f045eeff90c11d273ca09b2519806d7b4e3ff55dd53efb64c0cf085a62"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-22",
+      "file": "practice/22_daily_routine_es_pl_double_2026-12-12_09-21-23.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/22_daily_routine_es_pl_double_2026-12-12_09-21-23.mp3",
+      "size": 2117819,
+      "sha256": "fa30594cf7152b7ce828dd1ddd4fccecdc9a36e9fbe8c55c7edd93b54747e3e4"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-23",
+      "file": "practice/23_asking_and_requests_es_pl_double_2026-12-12_09-21-35.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/23_asking_and_requests_es_pl_double_2026-12-12_09-21-35.mp3",
+      "size": 1739978,
+      "sha256": "af7fc95491685bcedec027d9440d64f9a955c813b7fa31d2e81d4805e16e862a"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-24",
+      "file": "practice/24_opposites_es_pl_double_2026-12-12_09-21-45.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/24_opposites_es_pl_double_2026-12-12_09-21-45.mp3",
+      "size": 1756159,
+      "sha256": "60b91efc910f2a1db210e880a6966884f8eeb7fab20fb4bfabf397f7306dd5e5"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-25",
+      "file": "practice/25_actions_and_verbs_es_pl_double_2026-12-12_09-21-56.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/25_actions_and_verbs_es_pl_double_2026-12-12_09-21-56.mp3",
+      "size": 2643142,
+      "sha256": "6560049e6c88890ef23b6627a86b58f0dcfd885bc4e4c60ec6594269e87d5f69"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-26",
+      "file": "practice/26_places_in_town_es_pl_double_2026-12-12_09-22-13.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/26_places_in_town_es_pl_double_2026-12-12_09-22-13.mp3",
+      "size": 1653158,
+      "sha256": "41bad6333e3b8b9d9ac0fa0ea55431112420b3202580a4c44eef55bc1924f4de"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-27",
+      "file": "practice/27_technology_es_pl_double_2026-12-12_09-22-23.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/27_technology_es_pl_double_2026-12-12_09-22-23.mp3",
+      "size": 1595027,
+      "sha256": "4438f99ad104911db3f82ab92d6ad36c34df4ac8a1c79e6226522b910902e1f4"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-28",
+      "file": "practice/28_music_and_art_es_pl_double_2026-12-12_09-22-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/28_music_and_art_es_pl_double_2026-12-12_09-22-31.mp3",
+      "size": 1552923,
+      "sha256": "9a0164e4ea64295df46c30a579b8fc2fa304148fee2317c27c1176b63e877e22"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-29",
+      "file": "practice/29_polite_phrases_es_pl_double_2026-12-12_09-22-41.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/29_polite_phrases_es_pl_double_2026-12-12_09-22-41.mp3",
+      "size": 1084523,
+      "sha256": "45db3cb23726afe5cdcc73fcefd6613b47be4c4f7b53816415e7f6f809d09c95"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-30",
+      "file": "practice/30_review_and_recap_es_pl_double_2026-12-12_09-22-47.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/30_review_and_recap_es_pl_double_2026-12-12_09-22-47.mp3",
+      "size": 876678,
+      "sha256": "f68faa4b137cc2a758ab1d764322e635d9f04b5013f0e95e779706a552bb9b86"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-31",
+      "file": "practice/31_winter_is_here_es_pl_double_2026-12-12_09-22-52.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/31_winter_is_here_es_pl_double_2026-12-12_09-22-52.mp3",
+      "size": 2097317,
+      "sha256": "08da4aac5f009016292b4f9c2da6821b619625d440ce5bddedd6814b2610c912"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-32",
+      "file": "practice/32_at_the_christmas_market_es_pl_double_2026-12-12_09-23-02.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/32_at_the_christmas_market_es_pl_double_2026-12-12_09-23-02.mp3",
+      "size": 1975959,
+      "sha256": "9e0723a57ff834354e8f22fd1da3d69308d075d541d4867e287665011eafd5b7"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "repeto:spanish-polish:topic-33",
+      "file": "practice/33_on_the_slopes_es_pl_double_2026-12-12_09-23-12.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/practice/33_on_the_slopes_es_pl_double_2026-12-12_09-23-12.mp3",
+      "size": 3772181,
+      "sha256": "b874c81b5023ccc56b21dde8092aefdebaf040eacebbf26120566b577d4fec7c"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "magical_radio:es:pl:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_es_pl_2026-12-12_09-42-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/stories/magical_radio/01_chapter_01_es_pl_2026-12-12_09-42-14.mp3",
+      "size": 2094910,
+      "sha256": "2582051eb64b73b851b75785058f20aea2fdbdd098084d2029cfd8459339dabf"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "magical_radio:es:pl:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_es_pl_2026-12-12_09-42-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/stories/magical_radio/02_chapter_02_es_pl_2026-12-12_09-42-14.mp3",
+      "size": 1846825,
+      "sha256": "94c2519dceb7a149438505bb590a0e926ac2d0881e62c006df9fc3d953463bc1"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "magical_radio:es:pl:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_es_pl_2026-12-12_09-42-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/stories/magical_radio/03_chapter_03_es_pl_2026-12-12_09-42-14.mp3",
+      "size": 2343084,
+      "sha256": "f25024c10b4086ab310486f0dbd01a096bad0559dee594ac6afe93e8e375aa44"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "magical_radio:es:pl:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_es_pl_2026-12-12_09-42-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/stories/magical_radio/04_chapter_04_es_pl_2026-12-12_09-42-14.mp3",
+      "size": 1816424,
+      "sha256": "5b22d8685763ec634524818b56ce9bbc5c35f31c1c0c2db0299d14326f846136"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "magical_radio:es:pl:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_es_pl_2026-12-12_09-42-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/stories/magical_radio/05_chapter_05_es_pl_2026-12-12_09-42-14.mp3",
+      "size": 1783024,
+      "sha256": "fca3f7766923ab39cfe5a934ad054135f39291c66a537314b3fc3a7c91eb35e3"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "magical_radio:es:pl:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_es_pl_2026-12-12_09-42-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/stories/magical_radio/06_chapter_06_es_pl_2026-12-12_09-42-14.mp3",
+      "size": 1446426,
+      "sha256": "d9ac13b36616a5594950b029772b6ae4bc646ef2c4e425d56050c0f23022fceb"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "magical_radio:es:pl:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_es_pl_2026-12-12_09-42-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/stories/magical_radio/07_chapter_07_es_pl_2026-12-12_09-42-14.mp3",
+      "size": 2527681,
+      "sha256": "f914edfc78a5adda5a3d01d3ad9aea436fccd6e17c2bd6137f46594fdca19b66"
+    },
+    {
+      "course": "spanish-polish",
+      "episode_id": "magical_radio:es:pl:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_es_pl_2026-12-12_09-42-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-polish/audio/stories/magical_radio/08_chapter_08_es_pl_2026-12-12_09-42-14.mp3",
+      "size": 1591741,
+      "sha256": "da90b16465f29d9e0fdb2a941870f790892d4ff2f480b107dca904e171ec1a2b"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-01",
+      "file": "practice/01_greetings_es_ru_double_2026-12-12_09-23-38.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/01_greetings_es_ru_double_2026-12-12_09-23-38.mp3",
+      "size": 2406974,
+      "sha256": "b983c18327b48893a5f87cbdd3eafd371a023460b4ff3581a8c8af02b8e72b6a"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-02",
+      "file": "practice/02_numbers_es_ru_double_2026-12-12_09-23-47.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/02_numbers_es_ru_double_2026-12-12_09-23-47.mp3",
+      "size": 2197462,
+      "sha256": "b7808e7335c5d577c9984c666f6636c75f0746f0692012b280cf10e35d28be0b"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-03",
+      "file": "practice/03_colors_es_ru_double_2026-12-12_09-23-56.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/03_colors_es_ru_double_2026-12-12_09-23-56.mp3",
+      "size": 2025987,
+      "sha256": "8fade7eb7a172a042b85ceab425687b3973525a41639fd4d40ce11a0b2b8efd0"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-04",
+      "file": "practice/04_animals_es_ru_double_2026-12-12_09-24-03.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/04_animals_es_ru_double_2026-12-12_09-24-03.mp3",
+      "size": 2675466,
+      "sha256": "d258f7c39dcd6713b585d147bf47afcd1af825e20bd33228c23453addd001f8c"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-05",
+      "file": "practice/05_family_es_ru_double_2026-12-12_09-24-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/05_family_es_ru_double_2026-12-12_09-24-14.mp3",
+      "size": 1989935,
+      "sha256": "130f818eec5dc1fcb78f67e0d5afa3bef06ea77ccf41c6558997c1c448e1b9d2"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-06",
+      "file": "practice/06_food_es_ru_double_2026-12-12_09-24-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/06_food_es_ru_double_2026-12-12_09-24-21.mp3",
+      "size": 3072598,
+      "sha256": "527da050e6541f9be2ef506f5ac5a7650590aea1cd3d225fe5d332ede176208a"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-07",
+      "file": "practice/07_body_es_ru_double_2026-12-12_09-24-35.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/07_body_es_ru_double_2026-12-12_09-24-35.mp3",
+      "size": 2380623,
+      "sha256": "2572baa38639f606e1c6ee0eb621d9f9c6e50988db0d23d35d18aaf0e87de3b3"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-08",
+      "file": "practice/08_clothing_es_ru_double_2026-12-12_09-24-44.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/08_clothing_es_ru_double_2026-12-12_09-24-44.mp3",
+      "size": 2050939,
+      "sha256": "3355501c2579a8ae66a90f68f1a5d5c11589c93b397bdac275ca2265e3cedf14"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-09",
+      "file": "practice/09_home_es_ru_double_2026-12-12_09-24-52.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/09_home_es_ru_double_2026-12-12_09-24-52.mp3",
+      "size": 2442718,
+      "sha256": "97cebc87f3b681e25f7680d827257726f61c86c4133fba7b49a0a4b24f784019"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-10",
+      "file": "practice/10_school_es_ru_double_2026-12-12_09-25-02.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/10_school_es_ru_double_2026-12-12_09-25-02.mp3",
+      "size": 2846865,
+      "sha256": "7588b052c07e0d59f3b15dc4e9e1f0e8dde2d6dbe127dbbfe9f7cabcacf0670d"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-11",
+      "file": "practice/11_weather_es_ru_double_2026-12-12_09-25-13.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/11_weather_es_ru_double_2026-12-12_09-25-13.mp3",
+      "size": 1626882,
+      "sha256": "04207f048c01ada9633a4374e6d1a6819afb810b26fd8548d2ae40830ee715d7"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-12",
+      "file": "practice/12_seasons_es_ru_double_2026-12-12_09-25-19.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/12_seasons_es_ru_double_2026-12-12_09-25-19.mp3",
+      "size": 1433995,
+      "sha256": "648b0110d16b41bc7749ea30beec9e72f12873c99bacbdd3fc70fd9ae806d55a"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-13",
+      "file": "practice/13_days_and_time_es_ru_double_2026-12-12_09-25-24.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/13_days_and_time_es_ru_double_2026-12-12_09-25-24.mp3",
+      "size": 2049160,
+      "sha256": "4afdbe6216234abcec6c425e3ab530986c1de7b116ffe1415efb20a2eeb7d1cc"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-14",
+      "file": "practice/14_toys_and_play_es_ru_double_2026-12-12_09-25-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/14_toys_and_play_es_ru_double_2026-12-12_09-25-31.mp3",
+      "size": 2499513,
+      "sha256": "c52d35666f2b873922e5848dac4132f05dd06babcc67521280c1fb1d97bce70a"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-15",
+      "file": "practice/15_sports_and_activities_es_ru_double_2026-12-12_09-25-40.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/15_sports_and_activities_es_ru_double_2026-12-12_09-25-40.mp3",
+      "size": 1904210,
+      "sha256": "bc5ac01fb6dfbeb1f2790dd89924c241f8c0825565af483c14792d5e874287f9"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-16",
+      "file": "practice/16_i_want_i_need_es_ru_double_2026-12-12_09-25-46.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/16_i_want_i_need_es_ru_double_2026-12-12_09-25-46.mp3",
+      "size": 2224926,
+      "sha256": "4e33fc0a6f36c56bc5f65ec7e957cdec21b222963bfa20b5b7b4c55b07da724a"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-17",
+      "file": "practice/17_where_is_es_ru_double_2026-12-12_09-25-53.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/17_where_is_es_ru_double_2026-12-12_09-25-53.mp3",
+      "size": 2104113,
+      "sha256": "c2335e9efdcdd67dec3b34ad8298146614a9b289b742bdeaf3515dac89a419ce"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-18",
+      "file": "practice/18_feelings_and_emotions_es_ru_double_2026-12-12_09-26-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/18_feelings_and_emotions_es_ru_double_2026-12-12_09-26-00.mp3",
+      "size": 2010354,
+      "sha256": "cb040f1c49145c047aff51309a9bf7e9133551aa752c5a60962de09254ef8a4a"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-19",
+      "file": "practice/19_transport_es_ru_double_2026-12-12_09-26-07.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/19_transport_es_ru_double_2026-12-12_09-26-07.mp3",
+      "size": 1784793,
+      "sha256": "2e29798389721d8b26ed821818eb4b13c770eade690d1f83d9d4687adccd0a0b"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-20",
+      "file": "practice/20_nature_es_ru_double_2026-12-12_09-26-14.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/20_nature_es_ru_double_2026-12-12_09-26-14.mp3",
+      "size": 1706107,
+      "sha256": "0f0a038d4e8f19a55c3bf77d92518e71fbd6b4b9ad99689f7f10e33e484aed40"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-21",
+      "file": "practice/21_holidays_and_celebrations_es_ru_double_2026-12-12_09-26-20.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/21_holidays_and_celebrations_es_ru_double_2026-12-12_09-26-20.mp3",
+      "size": 1749798,
+      "sha256": "9f400122ad57a1071c88db3129690c4adcbc5ae990bfdfa0606e88e0c7622930"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-22",
+      "file": "practice/22_daily_routine_es_ru_double_2026-12-12_09-26-26.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/22_daily_routine_es_ru_double_2026-12-12_09-26-26.mp3",
+      "size": 2168477,
+      "sha256": "b4317ff38e0690e418206613c817d7164f315e9eee1e225613771d11b64dfbf4"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-23",
+      "file": "practice/23_asking_and_requests_es_ru_double_2026-12-12_09-26-34.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/23_asking_and_requests_es_ru_double_2026-12-12_09-26-34.mp3",
+      "size": 1837591,
+      "sha256": "a8bb253c5c8480f007369a7187ec46db2d7319b337c1654e88c44a04ef4a6782"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-24",
+      "file": "practice/24_opposites_es_ru_double_2026-12-12_09-26-40.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/24_opposites_es_ru_double_2026-12-12_09-26-40.mp3",
+      "size": 1818766,
+      "sha256": "e320f74a82e2c0ffe12b2f3a7984fd193a3ddae1d8ed7626a17219b0249dd36b"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-25",
+      "file": "practice/25_actions_and_verbs_es_ru_double_2026-12-12_09-26-47.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/25_actions_and_verbs_es_ru_double_2026-12-12_09-26-47.mp3",
+      "size": 2744878,
+      "sha256": "0a7b48cc495126b5aba322d1b20456d34a75dfdeec10d6dc6302eddbe23a1775"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-26",
+      "file": "practice/26_places_in_town_es_ru_double_2026-12-12_09-26-58.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/26_places_in_town_es_ru_double_2026-12-12_09-26-58.mp3",
+      "size": 1688053,
+      "sha256": "061969c3344ffbfd6452a59dbb3e6006ccd7888e408a844a73bb4abae11bc782"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-27",
+      "file": "practice/27_technology_es_ru_double_2026-12-12_09-27-04.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/27_technology_es_ru_double_2026-12-12_09-27-04.mp3",
+      "size": 1638356,
+      "sha256": "9bd7ba86ca36a66c72953e1f129e1fbc1ce6144a45c13dd7b348e3c8458535f2"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-28",
+      "file": "practice/28_music_and_art_es_ru_double_2026-12-12_09-27-10.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/28_music_and_art_es_ru_double_2026-12-12_09-27-10.mp3",
+      "size": 1622106,
+      "sha256": "955f3734f1a9a188807c105c0567d1cae21ce4c3027dca446333e8267bf90322"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-29",
+      "file": "practice/29_polite_phrases_es_ru_double_2026-12-12_09-27-16.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/29_polite_phrases_es_ru_double_2026-12-12_09-27-16.mp3",
+      "size": 1135748,
+      "sha256": "6ef3a10bb7823fe2f91a10693abfe7949f17cf9fab1c14338f54cabdb52825f9"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-30",
+      "file": "practice/30_review_and_recap_es_ru_double_2026-12-12_09-27-20.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/30_review_and_recap_es_ru_double_2026-12-12_09-27-20.mp3",
+      "size": 914337,
+      "sha256": "2a0c47377a2b2ac65111d5ff02bdbeba60f316928c366ed223f953668b395ece"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-31",
+      "file": "practice/31_winter_is_here_es_ru_double_2026-12-12_09-27-23.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/31_winter_is_here_es_ru_double_2026-12-12_09-27-23.mp3",
+      "size": 2216620,
+      "sha256": "921fa37b55890ece52e7bbd25a12f7be9e95affbfd48cdcb74cfa79bee2898b4"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-32",
+      "file": "practice/32_at_the_christmas_market_es_ru_double_2026-12-12_09-27-30.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/32_at_the_christmas_market_es_ru_double_2026-12-12_09-27-30.mp3",
+      "size": 2151968,
+      "sha256": "abfb4761f648794f7a19a9203952ccf7c6115fd1ded3db7c833e4cede1d1a056"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "repeto:spanish-russian:topic-33",
+      "file": "practice/33_on_the_slopes_es_ru_double_2026-12-12_09-27-36.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/practice/33_on_the_slopes_es_ru_double_2026-12-12_09-27-36.mp3",
+      "size": 3839348,
+      "sha256": "e694456ea0fd7f22a525df1c662cce8eda0bbe8bd3dcbc3f1ebf1c9f05fb5461"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "magical_radio:es:ru:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_es_ru_2026-12-12_09-43-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/stories/magical_radio/01_chapter_01_es_ru_2026-12-12_09-43-21.mp3",
+      "size": 2115296,
+      "sha256": "a1734b78a947a8185a42f2e481852481c7e81e0ff42677f47b20b788094656b4"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "magical_radio:es:ru:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_es_ru_2026-12-12_09-43-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/stories/magical_radio/02_chapter_02_es_ru_2026-12-12_09-43-21.mp3",
+      "size": 1909348,
+      "sha256": "f30c1158d84054ad22db31c323540b052db0cf36d04702380a3bec6de1996fa8"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "magical_radio:es:ru:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_es_ru_2026-12-12_09-43-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/stories/magical_radio/03_chapter_03_es_ru_2026-12-12_09-43-21.mp3",
+      "size": 2411971,
+      "sha256": "afcbdd5a9c94b00e9f7593bd5591c9354f4f6e01bee82b66c3550f2d7df932c4"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "magical_radio:es:ru:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_es_ru_2026-12-12_09-43-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/stories/magical_radio/04_chapter_04_es_ru_2026-12-12_09-43-21.mp3",
+      "size": 1954533,
+      "sha256": "b2118577bb0a0cbd9a9567af510a0ccf393db8bd02db8c9dbfb7d8fc46fff8d9"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "magical_radio:es:ru:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_es_ru_2026-12-12_09-43-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/stories/magical_radio/05_chapter_05_es_ru_2026-12-12_09-43-21.mp3",
+      "size": 1834353,
+      "sha256": "2c295e4012836399c3719f69ababc03d1f583e465f7162cf3442cc733f5910e6"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "magical_radio:es:ru:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_es_ru_2026-12-12_09-43-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/stories/magical_radio/06_chapter_06_es_ru_2026-12-12_09-43-21.mp3",
+      "size": 1485783,
+      "sha256": "1f4448012e7daa9930c6589796ce0ed967cb9a90a0b84acc1eeb7f59ba9c7709"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "magical_radio:es:ru:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_es_ru_2026-12-12_09-43-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/stories/magical_radio/07_chapter_07_es_ru_2026-12-12_09-43-21.mp3",
+      "size": 2522006,
+      "sha256": "9eb250306f7150198bf53f4c06e9a2936b6007aaa5f023c5746bacbc268ccae4"
+    },
+    {
+      "course": "spanish-russian",
+      "episode_id": "magical_radio:es:ru:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_es_ru_2026-12-12_09-43-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-russian/audio/stories/magical_radio/08_chapter_08_es_ru_2026-12-12_09-43-21.mp3",
+      "size": 1673756,
+      "sha256": "1a6f88f430b2a4ca975877c5f941973497dcc13f2d49082111fb5edf6ac5c0ca"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-01",
+      "file": "practice/01_greetings_es_se_double_2026-12-12_09-27-57.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/01_greetings_es_se_double_2026-12-12_09-27-57.mp3",
+      "size": 2256152,
+      "sha256": "58128c6ce6fc45910294b969e15ac7a96eaec1b203c92bda32a792f4db64c8fa"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-02",
+      "file": "practice/02_numbers_es_se_double_2026-12-12_09-28-13.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/02_numbers_es_se_double_2026-12-12_09-28-13.mp3",
+      "size": 2025573,
+      "sha256": "c67bd856a96fc90c708772c9c4ecf86ce6a5420902d70e0ac45ffca744b09c7d"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-03",
+      "file": "practice/03_colors_es_se_double_2026-12-12_09-28-27.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/03_colors_es_se_double_2026-12-12_09-28-27.mp3",
+      "size": 1889160,
+      "sha256": "c002be4d805fd49b2c15989a0ec0e63aaa95f840f5e2dd72ddb5f030d5a2750e"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-04",
+      "file": "practice/04_animals_es_se_double_2026-12-12_09-28-40.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/04_animals_es_se_double_2026-12-12_09-28-40.mp3",
+      "size": 2543252,
+      "sha256": "66947c030a638675ebedc7b143f6c284f1c61362fcf4c08507327d06efc52736"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-05",
+      "file": "practice/05_family_es_se_double_2026-12-12_09-28-58.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/05_family_es_se_double_2026-12-12_09-28-58.mp3",
+      "size": 1846874,
+      "sha256": "2e231cdab5fa55e176b5454d9874f4f0f681c27e85e10aab1d209de5f6e893dc"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-06",
+      "file": "practice/06_food_es_se_double_2026-12-12_09-29-09.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/06_food_es_se_double_2026-12-12_09-29-09.mp3",
+      "size": 3004730,
+      "sha256": "204b056c8491a54eda89d16263aba53313065e823867edb5c73f522547a1d871"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-07",
+      "file": "practice/07_body_es_se_double_2026-12-12_09-29-31.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/07_body_es_se_double_2026-12-12_09-29-31.mp3",
+      "size": 2262475,
+      "sha256": "a2d2257cc20be9446376de3f2b74a14a7399606b005ba5a383807ff1fe283269"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-08",
+      "file": "practice/08_clothing_es_se_double_2026-12-12_09-29-47.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/08_clothing_es_se_double_2026-12-12_09-29-47.mp3",
+      "size": 1969914,
+      "sha256": "92ee45b319cb415512e1de1059d6fba41abf7f7292c5c89f37f03121947555f0"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-09",
+      "file": "practice/09_home_es_se_double_2026-12-12_09-30-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/09_home_es_se_double_2026-12-12_09-30-00.mp3",
+      "size": 2396721,
+      "sha256": "0dac9fa7b94ce840084a5c164902fe3699c38cda04ca793661c2690cca358fc8"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-10",
+      "file": "practice/10_school_es_se_double_2026-12-12_09-30-17.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/10_school_es_se_double_2026-12-12_09-30-17.mp3",
+      "size": 2671963,
+      "sha256": "5263733750e331b1b44a3f5b59ca88b4a6eff07df02446c61cfbf6b8c51be04e"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-11",
+      "file": "practice/11_weather_es_se_double_2026-12-12_09-30-35.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/11_weather_es_se_double_2026-12-12_09-30-35.mp3",
+      "size": 1551079,
+      "sha256": "ed9771912dcc35f9481ad3cd2ffefa60bdac6a861e4755b009fc1ad3f6eea22f"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-12",
+      "file": "practice/12_seasons_es_se_double_2026-12-12_09-30-45.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/12_seasons_es_se_double_2026-12-12_09-30-45.mp3",
+      "size": 1352353,
+      "sha256": "20b0baf1670d8c4ede5c0efb2b146e187a0da44b06394c6da80bb31d561b0c0a"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-13",
+      "file": "practice/13_days_and_time_es_se_double_2026-12-12_09-30-53.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/13_days_and_time_es_se_double_2026-12-12_09-30-53.mp3",
+      "size": 1903819,
+      "sha256": "b1a9592d04da3f38ec71f66daafa83ae3e72eba73d6e4298af73db6c9f9d2747"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-14",
+      "file": "practice/14_toys_and_play_es_se_double_2026-12-12_09-31-06.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/14_toys_and_play_es_se_double_2026-12-12_09-31-06.mp3",
+      "size": 2264674,
+      "sha256": "37775bb841ccc1dc74c4805324168db5b23d408733a68857ed173cfabd616024"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-15",
+      "file": "practice/15_sports_and_activities_es_se_double_2026-12-12_09-31-22.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/15_sports_and_activities_es_se_double_2026-12-12_09-31-22.mp3",
+      "size": 1745959,
+      "sha256": "6d7a14b3d1a76255d59dcfc5ff97699dcfabe50cb945cfbd378d22ac7dd881e5"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-16",
+      "file": "practice/16_i_want_i_need_es_se_double_2026-12-12_09-31-33.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/16_i_want_i_need_es_se_double_2026-12-12_09-31-33.mp3",
+      "size": 2022293,
+      "sha256": "1ad59658bf292cdd1bbba72a4c013ec485a5e40c3b30b249be76dd6c11ec6114"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-17",
+      "file": "practice/17_where_is_es_se_double_2026-12-12_09-31-45.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/17_where_is_es_se_double_2026-12-12_09-31-45.mp3",
+      "size": 2041466,
+      "sha256": "ddbe30ae8fa1aef6924a66a19a3ce61825cc9ac78abcd417ab62c3dfa19cf2dd"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-18",
+      "file": "practice/18_feelings_and_emotions_es_se_double_2026-12-12_09-31-58.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/18_feelings_and_emotions_es_se_double_2026-12-12_09-31-58.mp3",
+      "size": 1909132,
+      "sha256": "f77dbfbe03a981ebfe86a0ac9f4e21c49e5535b171ac1533b44607b186fff5c3"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-19",
+      "file": "practice/19_transport_es_se_double_2026-12-12_09-32-10.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/19_transport_es_se_double_2026-12-12_09-32-10.mp3",
+      "size": 1673858,
+      "sha256": "a6d123da41b15dc0851dd505e6cc8943dd8fa03aeed73aafc793796e043cfd8d"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-20",
+      "file": "practice/20_nature_es_se_double_2026-12-12_09-32-21.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/20_nature_es_se_double_2026-12-12_09-32-21.mp3",
+      "size": 1651159,
+      "sha256": "1c3fe7da4ea8214b04785d9ff451c886a52faed31c606aaa23deda851fbdfb2c"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-21",
+      "file": "practice/21_holidays_and_celebrations_es_se_double_2026-12-12_09-32-32.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/21_holidays_and_celebrations_es_se_double_2026-12-12_09-32-32.mp3",
+      "size": 1634177,
+      "sha256": "5d852bd447ea450cee0dae81fcd853da579338cd74e79dfbe5c741519bccc0b0"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-22",
+      "file": "practice/22_daily_routine_es_se_double_2026-12-12_09-32-42.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/22_daily_routine_es_se_double_2026-12-12_09-32-42.mp3",
+      "size": 2101464,
+      "sha256": "c77a494f4d50191d0cd3c5a1e87572e89b51f7589e216e18f98000ac66f7c927"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-23",
+      "file": "practice/23_asking_and_requests_es_se_double_2026-12-12_09-32-54.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/23_asking_and_requests_es_se_double_2026-12-12_09-32-54.mp3",
+      "size": 1661476,
+      "sha256": "166c0665eaf418aa241bfb4de1f9930b1ae0c5c8e2c51a755384c3101a806002"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-24",
+      "file": "practice/24_opposites_es_se_double_2026-12-12_09-33-05.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/24_opposites_es_se_double_2026-12-12_09-33-05.mp3",
+      "size": 1726799,
+      "sha256": "60a26d6c177dbb4f2764263786122a2f014969bf5c495642ddc6769da4ef8d7d"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-25",
+      "file": "practice/25_actions_and_verbs_es_se_double_2026-12-12_09-33-17.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/25_actions_and_verbs_es_se_double_2026-12-12_09-33-17.mp3",
+      "size": 2537183,
+      "sha256": "157f02a856ad787aff70cf5c7fd4c2c5efa5e3f8836bd0bd73d18b8b795f79d7"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-26",
+      "file": "practice/26_places_in_town_es_se_double_2026-12-12_09-33-35.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/26_places_in_town_es_se_double_2026-12-12_09-33-35.mp3",
+      "size": 1566743,
+      "sha256": "e68dc68e6a5d7f35aebca031938d600c3637ca17be889fdcc04b3e225af3bb7a"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-27",
+      "file": "practice/27_technology_es_se_double_2026-12-12_09-33-45.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/27_technology_es_se_double_2026-12-12_09-33-45.mp3",
+      "size": 1515147,
+      "sha256": "8bdd731551d0d2071f607713f7e5241381842cec97537a6d980e0adb1fa1e9b3"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-28",
+      "file": "practice/28_music_and_art_es_se_double_2026-12-12_09-33-54.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/28_music_and_art_es_se_double_2026-12-12_09-33-54.mp3",
+      "size": 1529915,
+      "sha256": "6a81afdfba43371525447da5574bd3c70c9f31e0470decbd3c8313fb97b25076"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-29",
+      "file": "practice/29_polite_phrases_es_se_double_2026-12-12_09-34-04.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/29_polite_phrases_es_se_double_2026-12-12_09-34-04.mp3",
+      "size": 1055487,
+      "sha256": "6caa45a2e8ddce473c5f50b2dea36f87068ee2b56e52e8ce7a00887b08962ba1"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-30",
+      "file": "practice/30_review_and_recap_es_se_double_2026-12-12_09-34-11.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/30_review_and_recap_es_se_double_2026-12-12_09-34-11.mp3",
+      "size": 841894,
+      "sha256": "cf9375b3d7778b74a53be3c71f90046ed277da6ad9fb2faf962131fb9df3b40e"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-31",
+      "file": "practice/31_winter_is_here_es_se_double_2026-12-12_09-34-16.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/31_winter_is_here_es_se_double_2026-12-12_09-34-16.mp3",
+      "size": 2074559,
+      "sha256": "be04dc82ba5f352819e52d1ae85045e1dea77a9c86612ba273f77569f11449e1"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-32",
+      "file": "practice/32_at_the_christmas_market_es_se_double_2026-12-12_09-34-27.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/32_at_the_christmas_market_es_se_double_2026-12-12_09-34-27.mp3",
+      "size": 1930800,
+      "sha256": "b59290204e3081fcdc0773f8345fc479cb0864cff0e48d45b3f689c90fc28ffc"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "repeto:spanish-swedish:topic-33",
+      "file": "practice/33_on_the_slopes_es_se_double_2026-12-12_09-34-37.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/practice/33_on_the_slopes_es_se_double_2026-12-12_09-34-37.mp3",
+      "size": 3413195,
+      "sha256": "7a15e7bbcf7af3303ec66fc585661e9c1c0566605c84f6591115a5945f14cd6c"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "magical_radio:es:sv:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_es_sv_2026-12-12_09-44-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/stories/magical_radio/01_chapter_01_es_sv_2026-12-12_09-44-00.mp3",
+      "size": 2099679,
+      "sha256": "a32d46514d2cc6e74d99526c61f1819ccacb43a22511fbf86654338fe0ccf343"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "magical_radio:es:sv:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_es_sv_2026-12-12_09-44-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/stories/magical_radio/02_chapter_02_es_sv_2026-12-12_09-44-00.mp3",
+      "size": 1771963,
+      "sha256": "c00c1fa9ba96c2b574f2a9f010ef2ce6551c1073370b6b7d02d629409d1a03b1"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "magical_radio:es:sv:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_es_sv_2026-12-12_09-44-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/stories/magical_radio/03_chapter_03_es_sv_2026-12-12_09-44-00.mp3",
+      "size": 2358067,
+      "sha256": "d210647cfc3a9ec39bd1eebcfe4cefa278da0faf36ce738e01f97995945e141e"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "magical_radio:es:sv:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_es_sv_2026-12-12_09-44-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/stories/magical_radio/04_chapter_04_es_sv_2026-12-12_09-44-00.mp3",
+      "size": 1801802,
+      "sha256": "74cf7de53fe95e43fecee7492868e925cecca3ff3254e1fc41802cff4b243da5"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "magical_radio:es:sv:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_es_sv_2026-12-12_09-44-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/stories/magical_radio/05_chapter_05_es_sv_2026-12-12_09-44-00.mp3",
+      "size": 1824241,
+      "sha256": "a175be45fb53cafe385bb1e644ec3f42d75a351693d95062a20020ae22cf1791"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "magical_radio:es:sv:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_es_sv_2026-12-12_09-44-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/stories/magical_radio/06_chapter_06_es_sv_2026-12-12_09-44-00.mp3",
+      "size": 1450143,
+      "sha256": "785e1ed82ddb7047f5eee0f98a5208c1e1f575dba9239303eff720cfc773e8f8"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "magical_radio:es:sv:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_es_sv_2026-12-12_09-44-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/stories/magical_radio/07_chapter_07_es_sv_2026-12-12_09-44-00.mp3",
+      "size": 2558772,
+      "sha256": "7af5a282534e1e94a253a3f0677e753dfcf9443761ff61ce75bab8f9646836c3"
+    },
+    {
+      "course": "spanish-swedish",
+      "episode_id": "magical_radio:es:sv:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_es_sv_2026-12-12_09-44-00.mp3",
+      "staging_key": "staging/pr-63/31bd37fd5af73e7ed9129a05dc435e15e95c79f5/spanish-swedish/audio/stories/magical_radio/08_chapter_08_es_sv_2026-12-12_09-44-00.mp3",
+      "size": 1586475,
+      "sha256": "81c06bc1ee6de3caced1e31b6223e834c0b7ca53a51d21c83c32fdc3f1f89db0"
+    }
+  ]
+}
