@@ -8,379 +8,502 @@
     {
       "id": "repeto:french-russian:topic-01",
       "title": "Salutations — Приветствия",
-      "pending_audio": true,
+      "file": "practice/01_greetings_fr_ru_double_2026-12-12_09-02-08.mp3",
+      "duration_ms": 383137,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 1 sur 33 : Salutations (Приветствия) – 36 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Salut ! → Привет!\n• Bonjour ! → Доброе утро!\n• Bonjour ! → Добрый день!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2304163,
+      "sha256": "c1af6c9123d40bb615981e59d736b40cabf11fdbef4afc11219f59065f20c1ea"
     },
     {
       "id": "repeto:french-russian:topic-02",
       "title": "Nombres — Числа",
-      "pending_audio": true,
+      "file": "practice/02_numbers_fr_ru_double_2026-12-12_09-02-26.mp3",
+      "duration_ms": 353440,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 2 sur 33 : Nombres (Числа) – 35 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un → Один\n• Deux → Два\n• Trois → Три\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 2
+      "episode": 2,
+      "bytes": 2087245,
+      "sha256": "d8bf6e255588ca36b175ebeb2c6b52b69961d705f0164e3621932a1016c71847"
     },
     {
       "id": "repeto:french-russian:topic-03",
       "title": "Couleurs — Цвета",
-      "pending_audio": true,
+      "file": "practice/03_colors_fr_ru_double_2026-12-12_09-02-43.mp3",
+      "duration_ms": 318014,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 3 sur 33 : Couleurs (Цвета) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Rouge → Красный\n• Bleu → Синий\n• Jaune → Жёлтый\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 3
+      "episode": 3,
+      "bytes": 1948652,
+      "sha256": "dd2e9d7f53e4a5515fc77d1f923dc057a21e49307704091cef25fe3436cdd044"
     },
     {
       "id": "repeto:french-russian:topic-04",
       "title": "Animaux — Животные",
-      "pending_audio": true,
+      "file": "practice/04_animals_fr_ru_double_2026-12-12_09-02-57.mp3",
+      "duration_ms": 438019,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 4 sur 33 : Animaux (Животные) – 42 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un chien → Собака\n• Un chat → Кошка\n• Un oiseau → Птица\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 4
+      "episode": 4,
+      "bytes": 2600706,
+      "sha256": "c9f65cea7017c490b4213600667066f6307cfe1b700b9af1bfd9fb8f19c7c0d8"
     },
     {
       "id": "repeto:french-russian:topic-05",
       "title": "Famille — Семья",
-      "pending_audio": true,
+      "file": "practice/05_family_fr_ru_double_2026-12-12_09-03-17.mp3",
+      "duration_ms": 303987,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 5 sur 33 : Famille (Семья) – 26 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Maman → Мама\n• Papa → Папа\n• Une sœur → Сестра\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1952058,
+      "sha256": "09253b7ae985d09d44087d130f0328faba73e150df2b083770a085d122723a03"
     },
     {
       "id": "repeto:french-russian:topic-06",
       "title": "Alimentation — Еда",
-      "pending_audio": true,
+      "file": "practice/06_food_fr_ru_double_2026-12-12_09-03-30.mp3",
+      "duration_ms": 513387,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 6 sur 33 : Alimentation (Еда) – 49 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Du pain → Хлеб\n• Du lait → Молоко\n• Un œuf → Яйцо\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 6
+      "episode": 6,
+      "bytes": 3057568,
+      "sha256": "25c39f6e1caec845a81705cf69e291c7c6a2f6d70a4d2549bdaa325ba0ec0c6d"
     },
     {
       "id": "repeto:french-russian:topic-07",
       "title": "Le corps — Тело",
-      "pending_audio": true,
+      "file": "practice/07_body_fr_ru_double_2026-12-12_09-03-54.mp3",
+      "duration_ms": 386215,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 7 sur 33 : Le corps (Тело) – 37 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La tête → Голова\n• Les cheveux → Волосы\n• L'œil → Глаз\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2292979,
+      "sha256": "651b5443b2e11e4de5abdc8b144c7d137ecc9a75f1837ce1b7163731ffb02658"
     },
     {
       "id": "repeto:french-russian:topic-08",
       "title": "Les vêtements — Одежда",
-      "pending_audio": true,
+      "file": "practice/08_clothing_fr_ru_double_2026-12-12_09-04-12.mp3",
+      "duration_ms": 318140,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 8 sur 33 : Les vêtements (Одежда) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le pull → Свитер\n• Le tee-shirt → Футболка\n• La chemise → Рубашка\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1958325,
+      "sha256": "879340ba2151277d2f0f5f7be047d9925a1c6385ac1c3ee57b25ba0c5d9a0254"
     },
     {
       "id": "repeto:french-russian:topic-09",
       "title": "À la maison — Дома",
-      "pending_audio": true,
+      "file": "practice/09_home_fr_ru_double_2026-12-12_09-04-26.mp3",
+      "duration_ms": 404496,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 9 sur 33 : À la maison (Дома) – 38 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La maison → Дом\n• L'appartement → Квартира\n• La pièce → Комната\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 9
+      "episode": 9,
+      "bytes": 2415979,
+      "sha256": "1ff4d9a9427e7e4fbc578b7daefba9e4352bc1e6dcfacf122cb5ab24709e02fa"
     },
     {
       "id": "repeto:french-russian:topic-10",
       "title": "L'école — Школа",
-      "pending_audio": true,
+      "file": "practice/10_school_fr_ru_double_2026-12-12_09-04-45.mp3",
+      "duration_ms": 450961,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 10 sur 33 : L'école (Школа) – 41 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• L'école → Школа\n• La salle de classe → Класс\n• Le professeur → Учитель\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 10
+      "episode": 10,
+      "bytes": 2784339,
+      "sha256": "a45d71a9d22af06b5dc068bb9deb77fd09d83254481aa9c3e6260ae225ef6410"
     },
     {
       "id": "repeto:french-russian:topic-11",
       "title": "La météo — Погода",
-      "pending_audio": true,
+      "file": "practice/11_weather_fr_ru_double_2026-12-12_09-05-06.mp3",
+      "duration_ms": 265587,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 11 sur 33 : La météo (Погода) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La météo → Погода\n• Le soleil → Солнце\n• La pluie → Дождь\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 11
+      "episode": 11,
+      "bytes": 1593763,
+      "sha256": "d399abeb61f0e5ad21be0925ae5ec5cc1c5de54d61c4a6e2e1da5a1e4168f1c6"
     },
     {
       "id": "repeto:french-russian:topic-12",
       "title": "Les saisons — Времена года",
-      "pending_audio": true,
+      "file": "practice/12_seasons_fr_ru_double_2026-12-12_09-05-18.mp3",
+      "duration_ms": 213262,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 12 sur 33 : Les saisons (Времена года) – 18 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le printemps → Весна\n• L'été → Лето\n• L'automne → Осень\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 12
+      "episode": 12,
+      "bytes": 1374329,
+      "sha256": "6e2f55c59b038f300eefef800941a2c5c9690dba65fe9e6be5c9ce18299dc6de"
     },
     {
       "id": "repeto:french-russian:topic-13",
       "title": "Les jours et l'heure — Дни и время",
-      "pending_audio": true,
+      "file": "practice/13_days_and_time_fr_ru_double_2026-12-12_09-05-27.mp3",
+      "duration_ms": 321470,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 13 sur 33 : Les jours et l'heure (Дни и время) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Lundi → Понедельник\n• Mardi → Вторник\n• Mercredi → Среда\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 13
+      "episode": 13,
+      "bytes": 1996881,
+      "sha256": "c2950d5f96c1eaa86ff885af68cf969c90eb80397be1bfd7f6c9586cbddabb9c"
     },
     {
       "id": "repeto:french-russian:topic-14",
       "title": "Les jouets et les jeux — Игрушки и игры",
-      "pending_audio": true,
+      "file": "practice/14_toys_and_play_fr_ru_double_2026-12-12_09-05-41.mp3",
+      "duration_ms": 388977,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 14 sur 33 : Les jouets et les jeux (Игрушки и игры) – 34 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un jouet → Игрушка\n• Un ballon → Мяч\n• Une poupée → Кукла\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 14
+      "episode": 14,
+      "bytes": 2461361,
+      "sha256": "fc09a1df8d3674a214c3a2273048449dcddc7f760e366ed9a814e9bd86ba54b2"
     },
     {
       "id": "repeto:french-russian:topic-15",
       "title": "Les sports et les activités — Спорт и занятия",
-      "pending_audio": true,
+      "file": "practice/15_sports_and_activities_fr_ru_double_2026-12-12_09-05-58.mp3",
+      "duration_ms": 295965,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 15 sur 33 : Les sports et les activités (Спорт и занятия) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le foot → Футбол\n• La natation → Плавание\n• Le vélo → Езда на велосипеде\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 15
+      "episode": 15,
+      "bytes": 1903859,
+      "sha256": "289cb454941c223345d209ac2a6abcfc95a6270516a6ae6e8c20582c0ff43f06"
     },
     {
       "id": "repeto:french-russian:topic-16",
       "title": "Je veux / J'ai besoin — Я хочу и мне нужно",
-      "pending_audio": true,
+      "file": "practice/16_i_want_i_need_fr_ru_double_2026-12-12_09-06-10.mp3",
+      "duration_ms": 339367,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 16 sur 33 : Je veux / J'ai besoin (Я хочу и мне нужно) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Je veux sortir. → Я хочу выйти на улицу.\n• Je veux un ballon. → Я хочу мяч.\n• Je veux manger. → Я хочу есть.\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 16
+      "episode": 16,
+      "bytes": 2223126,
+      "sha256": "123186bdf465c311b5959cd5fe21c6c00182c867821ca2d8594c6772380d4ebc"
     },
     {
       "id": "repeto:french-russian:topic-17",
       "title": "Où est... ? — Где это?",
-      "pending_audio": true,
+      "file": "practice/17_where_is_fr_ru_double_2026-12-12_09-06-24.mp3",
+      "duration_ms": 313689,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 17 sur 33 : Où est... ? (Где это?) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Où est le nounours ? → Где мишка?\n• Où est mon téléphone ? → Где мой телефон?\n• Où est mon sac ? → Где моя сумка?\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 17
+      "episode": 17,
+      "bytes": 1967068,
+      "sha256": "7e8fce45803a72215e33c1d3e5a8245e7238f810b373de48ad2d179788d0a107"
     },
     {
       "id": "repeto:french-russian:topic-18",
       "title": "Les sentiments et les émotions — Чувства и эмоции",
-      "pending_audio": true,
+      "file": "practice/18_feelings_and_emotions_fr_ru_double_2026-12-12_09-06-38.mp3",
+      "duration_ms": 309763,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 18 sur 33 : Les sentiments et les émotions (Чувства и эмоции) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Joyeux → Весёлый\n• Triste → Грустный\n• En colère → Сердитый\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 18
+      "episode": 18,
+      "bytes": 1937756,
+      "sha256": "8cd361bd02a11cf15ed93ff12ce940b5361891ee68b0d980647b03a88a7ab5f7"
     },
     {
       "id": "repeto:french-russian:topic-19",
       "title": "Transports — Транспорт",
-      "pending_audio": true,
+      "file": "practice/19_transport_fr_ru_double_2026-12-12_09-06-51.mp3",
+      "duration_ms": 279309,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 19 sur 33 : Transports (Транспорт) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Voiture → Машина\n• Bus → Автобус\n• Train → Поезд\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 19
+      "episode": 19,
+      "bytes": 1737356,
+      "sha256": "dc2cb6f8a638716305aeed8e0fc56b8c3b0df8c59165c0b31ee8d0b7738217bb"
     },
     {
       "id": "repeto:french-russian:topic-20",
       "title": "Nature — Природа",
-      "pending_audio": true,
+      "file": "practice/20_nature_fr_ru_double_2026-12-12_09-07-03.mp3",
+      "duration_ms": 279745,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 20 sur 33 : Nature (Природа) – 27 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Forêt → Лес\n• Mer → Море\n• Lac → Озеро\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 20
+      "episode": 20,
+      "bytes": 1663163,
+      "sha256": "7b517f000d42c6f6b6518d63b4fce2d8ebc81a6aee570977722fc85ff929d2c5"
     },
     {
       "id": "repeto:french-russian:topic-21",
       "title": "Fêtes et célébrations — Праздники",
-      "pending_audio": true,
+      "file": "practice/21_holidays_and_celebrations_fr_ru_double_2026-12-12_09-07-17.mp3",
+      "duration_ms": 265825,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 21 sur 33 : Fêtes et célébrations (Праздники) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Anniversaire → День рождения\n• Joyeux anniversaire ! → С днём рождения!\n• Noël → Рождество\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 21
+      "episode": 21,
+      "bytes": 1685469,
+      "sha256": "45c7c036b9aed8f07520616c897ec8b9ccd41548331f6a83eb76b1b831827366"
     },
     {
       "id": "repeto:french-russian:topic-22",
       "title": "Routine quotidienne — Распорядок дня",
-      "pending_audio": true,
+      "file": "practice/22_daily_routine_fr_ru_double_2026-12-12_09-07-28.mp3",
+      "duration_ms": 324045,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 22 sur 33 : Routine quotidienne (Распорядок дня) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Se réveiller → Просыпаться\n• Se lever → Вставать\n• Se brosser les dents → Чистить зубы\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 22
+      "episode": 22,
+      "bytes": 2094123,
+      "sha256": "b5f173f30463a7551e1891d5af140e983a810a669c67f9848478ec61449ccf14"
     },
     {
       "id": "repeto:french-russian:topic-23",
       "title": "Questions et demandes — Вопросы и просьбы",
-      "pending_audio": true,
+      "file": "practice/23_asking_and_requests_fr_ru_double_2026-12-12_09-07-42.mp3",
+      "duration_ms": 288553,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 23 sur 33 : Questions et demandes (Вопросы и просьбы) – 26 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Tu peux m'aider ? → Ты можешь мне помочь?\n• Au secours ! → Помогите!\n• S'il te plaît ! → Пожалуйста!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 23
+      "episode": 23,
+      "bytes": 1794122,
+      "sha256": "edc1673402f2612dcdc733d58654d788b1493523e76dfe9d681e850cb3487be6"
     },
     {
       "id": "repeto:french-russian:topic-24",
       "title": "Contraires — Противоположности",
-      "pending_audio": true,
+      "file": "practice/24_opposites_fr_ru_double_2026-12-12_09-07-55.mp3",
+      "duration_ms": 295728,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 24 sur 33 : Contraires (Противоположности) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Grand → Большой\n• Petit → Маленький\n• Long → Длинный\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 24
+      "episode": 24,
+      "bytes": 1751395,
+      "sha256": "6f825ca368df7887fd585ec4b6923b740a61574bbe012526cf2aeb62656c788e"
     },
     {
       "id": "repeto:french-russian:topic-25",
       "title": "Actions et verbes — Действия и глаголы",
-      "pending_audio": true,
+      "file": "practice/25_actions_and_verbs_fr_ru_double_2026-12-12_09-08-08.mp3",
+      "duration_ms": 439107,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 25 sur 33 : Actions et verbes (Действия и глаголы) – 41 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Marcher → Идти\n• Courir → Бегать\n• Sauter → Прыгать\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 25
+      "episode": 25,
+      "bytes": 2687712,
+      "sha256": "34cda5a851344c0201c11efdb40fd4883bb6547fd9542969e20669f534879c34"
     },
     {
       "id": "repeto:french-russian:topic-26",
       "title": "Lieux en ville — Места в городе",
-      "pending_audio": true,
+      "file": "practice/26_places_in_town_fr_ru_double_2026-12-12_09-08-29.mp3",
+      "duration_ms": 260387,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 26 sur 33 : Lieux en ville (Места в городе) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Parc → Парк\n• Aire de jeux → Детская площадка\n• Magasin → Магазин\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 26
+      "episode": 26,
+      "bytes": 1642257,
+      "sha256": "28e132df1a3697b33f8c75e26a38090cf35921afce6efc9d47d4c0a15c0a3831"
     },
     {
       "id": "repeto:french-russian:topic-27",
       "title": "Technologie — Техника",
-      "pending_audio": true,
+      "file": "practice/27_technology_fr_ru_double_2026-12-12_09-08-40.mp3",
+      "duration_ms": 256763,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 27 sur 33 : Technologie (Техника) – 22 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Téléphone → Телефон\n• Téléphone portable → Мобильный телефон\n• Ordinateur → Компьютер\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 27
+      "episode": 27,
+      "bytes": 1632170,
+      "sha256": "5cc3d32fbd6b12946fce56d7b034626037cc2b18e6b3571e63831b1ea4caa04e"
     },
     {
       "id": "repeto:french-russian:topic-28",
       "title": "Musique et art — Музыка и искусство",
-      "pending_audio": true,
+      "file": "practice/28_music_and_art_fr_ru_double_2026-12-12_09-08-51.mp3",
+      "duration_ms": 256800,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 28 sur 33 : Musique et art (Музыка и искусство) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Musique → Музыка\n• Chanson → Песня\n• Danse → Танцы\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 28
+      "episode": 28,
+      "bytes": 1600920,
+      "sha256": "253ed44488d45a6e4fcab5d70ef68b0e72ed8d51f1d20a919301a72ea9585e75"
     },
     {
       "id": "repeto:french-russian:topic-29",
       "title": "Formules de politesse — Вежливые слова",
-      "pending_audio": true,
+      "file": "practice/29_polite_phrases_fr_ru_double_2026-12-12_09-09-02.mp3",
+      "duration_ms": 184561,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 29 sur 33 : Formules de politesse (Вежливые слова) – 17 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• S’il te plaît. → Пожалуйста.\n• Merci ! → Спасибо!\n• Merci beaucoup ! → Большое спасибо!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 29
+      "episode": 29,
+      "bytes": 1128254,
+      "sha256": "97941de275b0f0ed5d89b2de20231462ccabee569de25cb00416419538285098"
     },
     {
       "id": "repeto:french-russian:topic-30",
       "title": "Révision et récapitulatif — Повторение",
-      "pending_audio": true,
+      "file": "practice/30_review_and_recap_fr_ru_double_2026-12-12_09-09-10.mp3",
+      "duration_ms": 135332,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 30 sur 33 : Révision et récapitulatif (Повторение) – 11 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Bien joué ! → Молодец!\n• Tu apprends une nouvelle langue ! → Ты учишь новый язык!\n• Entraînons-nous ! → Давай потренируемся!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 30
+      "episode": 30,
+      "bytes": 898896,
+      "sha256": "1b4fd3596db559d7e4a3fa197009e9a3bd5d1cf1f8468473575ab534c3d4fab3"
     },
     {
       "id": "repeto:french-russian:topic-31",
       "title": "L’hiver est là ! — Зима уже здесь!",
-      "pending_audio": true,
+      "file": "practice/31_winter_is_here_fr_ru_double_2026-12-12_09-09-15.mp3",
+      "duration_ms": 315985,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 31 sur 33 : L’hiver est là ! (Зима уже здесь!) – 24 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• L’hiver est arrivé ! → Зима уже наступила!\n• Il fait froid dehors. → На улице холодно.\n• Il neige. → Идёт снег.\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 31
+      "episode": 31,
+      "bytes": 2161629,
+      "sha256": "41c5ccd40ac2c9112f7f0f6ab9e37ac62154816d6ce6af5c6f79e05f02284fa1"
     },
     {
       "id": "repeto:french-russian:topic-32",
       "title": "Au marché de Noël — На рождественской ярмарке",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_fr_ru_double_2026-12-12_09-09-28.mp3",
+      "duration_ms": 306077,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 32 sur 33 : Au marché de Noël (На рождественской ярмарке) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un marché de Noël → Рождественская ярмарка\n• Nous allons au marché de Noël. → Мы идём на рождественскую ярмарку.\n• Regarde les lumières ! → Посмотри на огоньки!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 2119921,
+      "sha256": "132ca90e63e4291a122a6333e944247282c2fc32076b42f7f98f12ceeba0899b"
     },
     {
       "id": "repeto:french-russian:topic-33",
       "title": "Sur les pistes de ski — На горнолыжном склоне",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_fr_ru_double_2026-12-12_09-09-40.mp3",
+      "duration_ms": 515896,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 33 sur 33 : Sur les pistes de ski (На горнолыжном склоне) – 35 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le russe. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Sur les pistes de ski → На горнолыжном склоне\n• Mes skis ont besoin d’être fartés. → Мои лыжи нужно смазать.\n• Vous pouvez aussi affûter les carres ? → Можете ещё заточить канты?\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3759765,
+      "sha256": "2211a0390fe29a07feff2a5053ad7a83f741eedd29c0d38e674b26d98466584d"
     },
     {
       "id": "magical_radio:fr:ru:chapter-01",
       "title": "La radio magique: La vieille table — Старый стол",
-      "pending_audio": true,
+      "file": "stories/magical_radio/01_chapter_01_fr_ru_2026-12-12_09-35-14.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 312357,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 1 sur 8 de l’histoire « La radio magique » (Волшебное радио). Deux enfants trouvent une vieille radio en bois dans un vide-grenier. Elle se met soudain à bourdonner, et une inscription dorée révèle qu'elle les attendait.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le russe. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2050736,
+      "sha256": "fbc0d754a5dba78ce37ffa5631e7b9db76ad5a3d916ed9b329ebb867b9e1bf99"
     },
     {
       "id": "magical_radio:fr:ru:chapter-02",
       "title": "La radio magique: Une voix dans la radio — Голос из радио",
-      "pending_audio": true,
+      "file": "stories/magical_radio/02_chapter_02_fr_ru_2026-12-12_09-35-14.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 288135,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 2 sur 8 de l’histoire « La radio magique » (Волшебное радио). À la maison, les enfants appuient sur le bouton bleu. Un petit nuage qui sent la cannelle sort de la radio, et une voix joyeuse leur parle d'une souris qui a une clé importante.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le russe. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1899146,
+      "sha256": "655ddd7247e4c25b195a933f236e98b16921b48c3cabb2fc7f046be1ac6858fc"
     },
     {
       "id": "magical_radio:fr:ru:chapter-03",
       "title": "La radio magique: La souris sous l'arbre — Мышка под деревом",
-      "pending_audio": true,
+      "file": "stories/magical_radio/03_chapter_03_fr_ru_2026-12-12_09-35-14.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 360474,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 3 sur 8 de l’histoire « La radio magique » (Волшебное радио). Avec une lampe de poche, du fromage et la radio, les enfants vont jusqu'au vieil arbre. Une petite souris accepte l'échange, et une petite porte se cache entre les racines.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le russe. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2404463,
+      "sha256": "d35b71123180539eae7b3325573777014aded12d68f93893a7169cecd38bd33c"
     },
     {
       "id": "magical_radio:fr:ru:chapter-04",
       "title": "La radio magique: En descendant l'escalier — Лестница вниз",
-      "pending_audio": true,
+      "file": "stories/magical_radio/04_chapter_04_fr_ru_2026-12-12_09-35-14.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 295704,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 4 sur 8 de l’histoire « La radio magique » (Волшебное радио). La clé en argent ouvre la porte. Un escalier de pierre mène à une bibliothèque remplie de livres volants, tandis que des fleurs lumineuses poussent sur les murs.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le russe. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 4
+      "episode": 4,
+      "bytes": 1916526,
+      "sha256": "0c4456dd3f16a64dc34bec83e69f5e4e279d45f11d8e339da7f019e86627e59b"
     },
     {
       "id": "magical_radio:fr:ru:chapter-05",
       "title": "La radio magique: Le livre volant — Летающая книга",
-      "pending_audio": true,
+      "file": "stories/magical_radio/05_chapter_05_fr_ru_2026-12-12_09-35-14.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 276828,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 5 sur 8 de l’histoire « La radio magique » (Волшебное радио). Un livre doré se pose sur une épaule et la radio révèle un sort capable de réparer tout objet cassé.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le russe. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1802506,
+      "sha256": "a992f136219b2942889fd8de3735b51cf3a2952d3862928b67b7c6da06740bc3"
     },
     {
       "id": "magical_radio:fr:ru:chapter-06",
       "title": "La radio magique: Le premier sort — Первое заклинание",
-      "pending_audio": true,
+      "file": "stories/magical_radio/06_chapter_06_fr_ru_2026-12-12_09-35-14.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 226135,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 6 sur 8 de l’histoire « La radio magique » (Волшебное радио). Il est temps d’essayer le sort sur une boussole cassée. Fonctionnera-t-il, et qui attend derrière la porte verte ?\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le russe. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "bytes": 1459989,
+      "sha256": "c45139ee972eab68b42b143b0c7ad857944c94fae1cfad1de1738e63ec55ae60"
     },
     {
       "id": "magical_radio:fr:ru:chapter-07",
       "title": "La radio magique: L’oiseau doré — Золотая птица",
-      "pending_audio": true,
+      "file": "stories/magical_radio/07_chapter_07_fr_ru_2026-12-12_09-35-14.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 362323,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 7 sur 8 de l’histoire « La radio magique » (Волшебное радио). Derrière la porte se trouve un jardin souterrain. Un oiseau doré fait tic-tac au lieu de chanter ; une pierre manque à son aile, et la radio cache un secret.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le russe. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2480716,
+      "sha256": "5b2a628e9c0b4aec0158f3c1943a27965da36061ee8f65280103ffe85db6022e"
     },
     {
       "id": "magical_radio:fr:ru:chapter-08",
       "title": "La radio magique: Le grand concert — Большой концерт",
-      "pending_audio": true,
+      "file": "stories/magical_radio/08_chapter_08_fr_ru_2026-12-12_09-35-14.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 245462,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 8 sur 8 de l’histoire « La radio magique » (Волшебное радио). Le grand final : les enfants réussiront-ils à réparer l’oiseau doré ? L’histoire se termine en chansons, avec des papillons qui dansent et la promesse d’une nouvelle aventure.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le russe. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1642087,
+      "sha256": "f3a98f61f7a614668c6daf3fa260090382d5a4f5b4a85d425dcc65968aa1c924"
     }
   ],
   "seasons": {

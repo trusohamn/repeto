@@ -8,379 +8,502 @@
     {
       "id": "repeto:french-polish:topic-01",
       "title": "Salutations — Powitania",
-      "pending_audio": true,
+      "file": "practice/01_greetings_fr_pl_double_2026-12-12_08-54-11.mp3",
+      "duration_ms": 367233,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 1 sur 33 : Salutations (Powitania) – 36 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Salut ! → Cześć!\n• Bonjour ! → Dzień dobry!\n• Bonjour ! → Dzień dobry!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2222312,
+      "sha256": "1b3c92d67f5921515e8524b493132c1b5521861dc59575d611c77612883558cf"
     },
     {
       "id": "repeto:french-polish:topic-02",
       "title": "Nombres — Liczby",
-      "pending_audio": true,
+      "file": "practice/02_numbers_fr_pl_double_2026-12-12_08-54-29.mp3",
+      "duration_ms": 343190,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 2 sur 33 : Nombres (Liczby) – 35 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un → Jeden\n• Deux → Dwa\n• Trois → Trzy\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 2
+      "episode": 2,
+      "bytes": 2023865,
+      "sha256": "422e35b409004c2bb2b29a25924d87df67815916a34cf5502bfd418e58f82313"
     },
     {
       "id": "repeto:french-polish:topic-03",
       "title": "Couleurs — Kolory",
-      "pending_audio": true,
+      "file": "practice/03_colors_fr_pl_double_2026-12-12_08-54-45.mp3",
+      "duration_ms": 312264,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 3 sur 33 : Couleurs (Kolory) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Rouge → Czerwony\n• Bleu → Niebieski\n• Jaune → Żółty\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 3
+      "episode": 3,
+      "bytes": 1941845,
+      "sha256": "16db1d22978516fa61863546155e1848c8c5d074da7f66b3a4161d53d020ff81"
     },
     {
       "id": "repeto:french-polish:topic-04",
       "title": "Animaux — Zwierzęta",
-      "pending_audio": true,
+      "file": "practice/04_animals_fr_pl_double_2026-12-12_08-55-00.mp3",
+      "duration_ms": 413063,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 4 sur 33 : Animaux (Zwierzęta) – 42 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un chien → Pies\n• Un chat → Kot\n• Un oiseau → Ptak\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 4
+      "episode": 4,
+      "bytes": 2409875,
+      "sha256": "5b623a5a8a64a9b9f89fd85b5e338a9771458322535e38878724f4af1bcbb84a"
     },
     {
       "id": "repeto:french-polish:topic-05",
       "title": "Famille — Rodzina",
-      "pending_audio": true,
+      "file": "practice/05_family_fr_pl_double_2026-12-12_08-55-21.mp3",
+      "duration_ms": 290445,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 5 sur 33 : Famille (Rodzina) – 26 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Maman → Mama\n• Papa → Tata\n• Une sœur → Siostra\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1859890,
+      "sha256": "064c39ee5703b11c53e626f9e31869ccd614159e0a96dd89e0de8723cb564e55"
     },
     {
       "id": "repeto:french-polish:topic-06",
       "title": "Alimentation — Jedzenie",
-      "pending_audio": true,
+      "file": "practice/06_food_fr_pl_double_2026-12-12_08-55-34.mp3",
+      "duration_ms": 498331,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 6 sur 33 : Alimentation (Jedzenie) – 49 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Du pain → Chleb\n• Du lait → Mleko\n• Un œuf → Jajko\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 6
+      "episode": 6,
+      "bytes": 2991889,
+      "sha256": "0bfdce8374ea0ec38161a70570c3732b130ab5202bac6d876e70814f3c8eec06"
     },
     {
       "id": "repeto:french-polish:topic-07",
       "title": "Le corps — Ciało",
-      "pending_audio": true,
+      "file": "practice/07_body_fr_pl_double_2026-12-12_08-55-59.mp3",
+      "duration_ms": 371659,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 7 sur 33 : Le corps (Ciało) – 37 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La tête → Głowa\n• Les cheveux → Włosy\n• L'œil → Oko\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2205979,
+      "sha256": "815d673d1bc434275e7d5c785a482725eb93ab74f65f6d0f0ac18a565d0b41f4"
     },
     {
       "id": "repeto:french-polish:topic-08",
       "title": "Les vêtements — Ubrania",
-      "pending_audio": true,
+      "file": "practice/08_clothing_fr_pl_double_2026-12-12_08-56-17.mp3",
+      "duration_ms": 312170,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 8 sur 33 : Les vêtements (Ubrania) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le pull → Sweter\n• Le tee-shirt → Koszulka\n• La chemise → Koszula\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1960518,
+      "sha256": "ebae5e0cea1b431cf8df38a98081293dc6acf4768f009b7688b46b101c2a2c3c"
     },
     {
       "id": "repeto:french-polish:topic-09",
       "title": "À la maison — W domu",
-      "pending_audio": true,
+      "file": "practice/09_home_fr_pl_double_2026-12-12_08-56-31.mp3",
+      "duration_ms": 392990,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 9 sur 33 : À la maison (W domu) – 38 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La maison → Dom\n• L'appartement → Mieszkanie\n• La pièce → Pokój\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 9
+      "episode": 9,
+      "bytes": 2376963,
+      "sha256": "204cb04909c9d9c3fbf1c13da43b96d3e89e3d00ac32d8463e6111e9f1cb65e7"
     },
     {
       "id": "repeto:french-polish:topic-10",
       "title": "L'école — Szkoła",
-      "pending_audio": true,
+      "file": "practice/10_school_fr_pl_double_2026-12-12_08-56-50.mp3",
+      "duration_ms": 434319,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 10 sur 33 : L'école (Szkoła) – 41 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• L'école → Szkoła\n• La salle de classe → Klasa\n• Le professeur → Nauczyciel\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 10
+      "episode": 10,
+      "bytes": 2705371,
+      "sha256": "ce0577fa5c38cb9eca11392538cd440daaf4e9b04f0805d3fb5a8b465bd07041"
     },
     {
       "id": "repeto:french-polish:topic-11",
       "title": "La météo — Pogoda",
-      "pending_audio": true,
+      "file": "practice/11_weather_fr_pl_double_2026-12-12_08-57-11.mp3",
+      "duration_ms": 257845,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 11 sur 33 : La météo (Pogoda) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La météo → Pogoda\n• Le soleil → Słońce\n• La pluie → Deszcz\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 11
+      "episode": 11,
+      "bytes": 1562149,
+      "sha256": "3b5e414042281f1ad52954bb842b5440c91a68609cc939a83c2f0cff0bd8abcb"
     },
     {
       "id": "repeto:french-polish:topic-12",
       "title": "Les saisons — Pory roku",
-      "pending_audio": true,
+      "file": "practice/12_seasons_fr_pl_double_2026-12-12_08-57-24.mp3",
+      "duration_ms": 204845,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 12 sur 33 : Les saisons (Pory roku) – 18 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le printemps → Wiosna\n• L'été → Lato\n• L'automne → Jesień\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 12
+      "episode": 12,
+      "bytes": 1311183,
+      "sha256": "d6c976f4383e9bc3a98e2f4d5387fdb54a06b936be3138f311949fa6e9292a7c"
     },
     {
       "id": "repeto:french-polish:topic-13",
       "title": "Les jours et l'heure — Dni i czas",
-      "pending_audio": true,
+      "file": "practice/13_days_and_time_fr_pl_double_2026-12-12_08-57-33.mp3",
+      "duration_ms": 308852,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 13 sur 33 : Les jours et l'heure (Dni i czas) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Lundi → Poniedziałek\n• Mardi → Wtorek\n• Mercredi → Środa\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 13
+      "episode": 13,
+      "bytes": 1929122,
+      "sha256": "e4f6f5215e0738fd99431790245715f9a2ccd9c488d04509d007374360984b45"
     },
     {
       "id": "repeto:french-polish:topic-14",
       "title": "Les jouets et les jeux — Zabawki i zabawa",
-      "pending_audio": true,
+      "file": "practice/14_toys_and_play_fr_pl_double_2026-12-12_08-57-47.mp3",
+      "duration_ms": 369827,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 14 sur 33 : Les jouets et les jeux (Zabawki i zabawa) – 34 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un jouet → Zabawka\n• Un ballon → Piłka\n• Une poupée → Lalka\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 14
+      "episode": 14,
+      "bytes": 2347335,
+      "sha256": "c9ed60d831547db1f304b94fb3e1ce03646f26f172ee9d88838b917cbf43c879"
     },
     {
       "id": "repeto:french-polish:topic-15",
       "title": "Les sports et les activités — Sport i zajęcia",
-      "pending_audio": true,
+      "file": "practice/15_sports_and_activities_fr_pl_double_2026-12-12_08-58-03.mp3",
+      "duration_ms": 281085,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 15 sur 33 : Les sports et les activités (Sport i zajęcia) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le foot → Piłka nożna\n• La natation → Pływanie\n• Le vélo → Jazda na rowerze\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 15
+      "episode": 15,
+      "bytes": 1825575,
+      "sha256": "c50cb56acd9b9a754512cd5f9954a35969b4960b9ec594b700e6294802ab8fc4"
     },
     {
       "id": "repeto:french-polish:topic-16",
       "title": "Je veux / J'ai besoin — Chcę i potrzebuję",
-      "pending_audio": true,
+      "file": "practice/16_i_want_i_need_fr_pl_double_2026-12-12_08-58-16.mp3",
+      "duration_ms": 322119,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 16 sur 33 : Je veux / J'ai besoin (Chcę i potrzebuję) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Je veux sortir. → Chcę wyjść na dwór.\n• Je veux un ballon. → Chcę piłkę.\n• Je veux manger. → Chcę jeść.\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 16
+      "episode": 16,
+      "bytes": 2126690,
+      "sha256": "c59093ba24bec0b5ecca9ba848191eda49453f5ade16e2b9b228be300a2d58ea"
     },
     {
       "id": "repeto:french-polish:topic-17",
       "title": "Où est... ? — Gdzie jest?",
-      "pending_audio": true,
+      "file": "practice/17_where_is_fr_pl_double_2026-12-12_08-58-29.mp3",
+      "duration_ms": 311161,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 17 sur 33 : Où est... ? (Gdzie jest?) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Où est le nounours ? → Gdzie jest miś?\n• Où est mon téléphone ? → Gdzie jest mój telefon?\n• Où est mon sac ? → Gdzie jest moja torba?\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 17
+      "episode": 17,
+      "bytes": 2007877,
+      "sha256": "13450a6493deabffc4df93a5ac2b0a4fd01f34c729b03095c340ba9d8396de0d"
     },
     {
       "id": "repeto:french-polish:topic-18",
       "title": "Les sentiments et les émotions — Uczucia i emocje",
-      "pending_audio": true,
+      "file": "practice/18_feelings_and_emotions_fr_pl_double_2026-12-12_08-58-43.mp3",
+      "duration_ms": 307571,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 18 sur 33 : Les sentiments et les émotions (Uczucia i emocje) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Joyeux → Wesoły\n• Triste → Smutny\n• En colère → Zły\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 18
+      "episode": 18,
+      "bytes": 1956024,
+      "sha256": "3280aadea97fd335a13b8e7b860a95f47fea9b6177ca9b23b18096c2cf674822"
     },
     {
       "id": "repeto:french-polish:topic-19",
       "title": "Transports — Środki transportu",
-      "pending_audio": true,
+      "file": "practice/19_transport_fr_pl_double_2026-12-12_08-58-57.mp3",
+      "duration_ms": 269507,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 19 sur 33 : Transports (Środki transportu) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Voiture → Samochód\n• Bus → Autobus\n• Train → Pociąg\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 19
+      "episode": 19,
+      "bytes": 1682363,
+      "sha256": "68aee2abd33f4267182c0607659075516cfc946a5264a11f22b31f9156429ddf"
     },
     {
       "id": "repeto:french-polish:topic-20",
       "title": "Nature — Przyroda",
-      "pending_audio": true,
+      "file": "practice/20_nature_fr_pl_double_2026-12-12_08-59-08.mp3",
+      "duration_ms": 274969,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 20 sur 33 : Nature (Przyroda) – 27 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Forêt → Las\n• Mer → Morze\n• Lac → Jezioro\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 20
+      "episode": 20,
+      "bytes": 1650297,
+      "sha256": "9423e1d4bfdc423484d0a5040212b39cfe692cac581128cc049881c8dfa2e58d"
     },
     {
       "id": "repeto:french-polish:topic-21",
       "title": "Fêtes et célébrations — Święta i uroczystości",
-      "pending_audio": true,
+      "file": "practice/21_holidays_and_celebrations_fr_pl_double_2026-12-12_08-59-21.mp3",
+      "duration_ms": 263405,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 21 sur 33 : Fêtes et célébrations (Święta i uroczystości) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Anniversaire → Urodziny\n• Joyeux anniversaire ! → Wszystkiego najlepszego z okazji urodzin!\n• Noël → Boże Narodzenie\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 21
+      "episode": 21,
+      "bytes": 1720301,
+      "sha256": "3e680a30331d3c66a68bfc0c60ea87d3427f0b510ab5b9296c66cc46c7586ebf"
     },
     {
       "id": "repeto:french-polish:topic-22",
       "title": "Routine quotidienne — Codzienne czynności",
-      "pending_audio": true,
+      "file": "practice/22_daily_routine_fr_pl_double_2026-12-12_08-59-33.mp3",
+      "duration_ms": 315031,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 22 sur 33 : Routine quotidienne (Codzienne czynności) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Se réveiller → Budzić się\n• Se lever → Wstawać\n• Se brosser les dents → Myć zęby\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 22
+      "episode": 22,
+      "bytes": 2052762,
+      "sha256": "76b2a934dbff8e8e0f8aabdb13c6066d5caef351acab18881812f5ed45f8379d"
     },
     {
       "id": "repeto:french-polish:topic-23",
       "title": "Questions et demandes — Pytania i prośby",
-      "pending_audio": true,
+      "file": "practice/23_asking_and_requests_fr_pl_double_2026-12-12_08-59-46.mp3",
+      "duration_ms": 273295,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 23 sur 33 : Questions et demandes (Pytania i prośby) – 26 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Tu peux m'aider ? → Czy możesz mi pomóc?\n• Au secours ! → Pomocy!\n• S'il te plaît ! → Proszę!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 23
+      "episode": 23,
+      "bytes": 1694325,
+      "sha256": "81a039756cf11b6320a5da5922be82c53d959952e9bd330fa3244be6c295b740"
     },
     {
       "id": "repeto:french-polish:topic-24",
       "title": "Contraires — Przeciwieństwa",
-      "pending_audio": true,
+      "file": "practice/24_opposites_fr_pl_double_2026-12-12_08-59-58.mp3",
+      "duration_ms": 284976,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 24 sur 33 : Contraires (Przeciwieństwa) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Grand → Duży\n• Petit → Mały\n• Long → Długi\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 24
+      "episode": 24,
+      "bytes": 1691916,
+      "sha256": "e97e00f29b64f25a8fa5109c56857f13a040d7b2f678f6db22426265cd391a20"
     },
     {
       "id": "repeto:french-polish:topic-25",
       "title": "Actions et verbes — Czynności i czasowniki",
-      "pending_audio": true,
+      "file": "practice/25_actions_and_verbs_fr_pl_double_2026-12-12_09-00-11.mp3",
+      "duration_ms": 423447,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 25 sur 33 : Actions et verbes (Czynności i czasowniki) – 41 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Marcher → Iść\n• Courir → Biegać\n• Sauter → Skakać\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 25
+      "episode": 25,
+      "bytes": 2595925,
+      "sha256": "68de5d9131243e0f197d5fd9b0cdbff651c8f05db47f4ef2a98cc7623237670e"
     },
     {
       "id": "repeto:french-polish:topic-26",
       "title": "Lieux en ville — Miejsca w mieście",
-      "pending_audio": true,
+      "file": "practice/26_places_in_town_fr_pl_double_2026-12-12_09-00-32.mp3",
+      "duration_ms": 252409,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 26 sur 33 : Lieux en ville (Miejsca w mieście) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Parc → Park\n• Aire de jeux → Plac zabaw\n• Magasin → Sklep\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 26
+      "episode": 26,
+      "bytes": 1603034,
+      "sha256": "003e5f1bc13e0de3298d4b7f1aa52994b6c848a8b9405e3b2090ce1598fde49b"
     },
     {
       "id": "repeto:french-polish:topic-27",
       "title": "Technologie — Technologia",
-      "pending_audio": true,
+      "file": "practice/27_technology_fr_pl_double_2026-12-12_09-00-43.mp3",
+      "duration_ms": 248149,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 27 sur 33 : Technologie (Technologia) – 22 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Téléphone → Telefon\n• Téléphone portable → Telefon komórkowy\n• Ordinateur → Komputer\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 27
+      "episode": 27,
+      "bytes": 1591614,
+      "sha256": "23c717383fc841a96c1c4efeebf849eb96a94947400e80e9f58f6bb416257f11"
     },
     {
       "id": "repeto:french-polish:topic-28",
       "title": "Musique et art — Muzyka i sztuka",
-      "pending_audio": true,
+      "file": "practice/28_music_and_art_fr_pl_double_2026-12-12_09-00-54.mp3",
+      "duration_ms": 245194,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 28 sur 33 : Musique et art (Muzyka i sztuka) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Musique → Muzyka\n• Chanson → Piosenka\n• Danse → Taniec\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 28
+      "episode": 28,
+      "bytes": 1526641,
+      "sha256": "dbc079ce164e7fcbb29cbe8d02127a7b0ee6ec87a29e3d23e373d8d1927f36ad"
     },
     {
       "id": "repeto:french-polish:topic-29",
       "title": "Formules de politesse — Zwroty grzecznościowe",
-      "pending_audio": true,
+      "file": "practice/29_polite_phrases_fr_pl_double_2026-12-12_09-01-04.mp3",
+      "duration_ms": 175890,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 29 sur 33 : Formules de politesse (Zwroty grzecznościowe) – 17 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• S’il te plaît. → Proszę.\n• Merci ! → Dziękuję!\n• Merci beaucoup ! → Bardzo dziękuję!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 29
+      "episode": 29,
+      "bytes": 1079895,
+      "sha256": "2fe304a12912ed84a9f19f04686f4d20f570bf14de1de1b9af2ddad5edd24b85"
     },
     {
       "id": "repeto:french-polish:topic-30",
       "title": "Révision et récapitulatif — Powtórka",
-      "pending_audio": true,
+      "file": "practice/30_review_and_recap_fr_pl_double_2026-12-12_09-01-12.mp3",
+      "duration_ms": 129666,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 30 sur 33 : Révision et récapitulatif (Powtórka) – 11 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Bien joué ! → Dobra robota!\n• Tu apprends une nouvelle langue ! → Uczysz się nowego języka!\n• Entraînons-nous ! → Ćwiczmy!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 30
+      "episode": 30,
+      "bytes": 859666,
+      "sha256": "30b54da0ac812a1e0eae0c40db12c4dcf61798f4f6f3387775674026d4f19335"
     },
     {
       "id": "repeto:french-polish:topic-31",
       "title": "L’hiver est là ! — Zima już tu jest!",
-      "pending_audio": true,
+      "file": "practice/31_winter_is_here_fr_pl_double_2026-12-12_09-01-18.mp3",
+      "duration_ms": 299431,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 31 sur 33 : L’hiver est là ! (Zima już tu jest!) – 24 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• L’hiver est arrivé ! → Zima już tu jest!\n• Il fait froid dehors. → Na dworze jest zimno.\n• Il neige. → Pada śnieg.\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 31
+      "episode": 31,
+      "bytes": 2040571,
+      "sha256": "ace87c2928ed0a879bf6161d3f45a02c3c1cf262ed2d8ae9fb9cb8c831ec808c"
     },
     {
       "id": "repeto:french-polish:topic-32",
       "title": "Au marché de Noël — Na jarmarku bożonarodzeniowym",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_fr_pl_double_2026-12-12_09-01-29.mp3",
+      "duration_ms": 283993,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 32 sur 33 : Au marché de Noël (Na jarmarku bożonarodzeniowym) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un marché de Noël → Jarmark bożonarodzeniowy\n• Nous allons au marché de Noël. → Idziemy na jarmark bożonarodzeniowy.\n• Regarde les lumières ! → Spójrz na światełka!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 1946978,
+      "sha256": "0275e9d01dd228c5d5d818ac31053a0e50a59865a89a4c4bb34a5c7adb0b65f1"
     },
     {
       "id": "repeto:french-polish:topic-33",
       "title": "Sur les pistes de ski — Na stoku",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_fr_pl_double_2026-12-12_09-01-41.mp3",
+      "duration_ms": 498018,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 33 sur 33 : Sur les pistes de ski (Na stoku) – 35 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : le polonais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Sur les pistes de ski → Na stoku\n• Mes skis ont besoin d’être fartés. → Moje narty trzeba nasmarować.\n• Vous pouvez aussi affûter les carres ? → Czy można też naostrzyć krawędzie?\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3685025,
+      "sha256": "c5062915cd1b36a1bc9e76efc11a3335fb2baa0e7d69e09652708338491def4f"
     },
     {
       "id": "magical_radio:fr:pl:chapter-01",
       "title": "La radio magique: La vieille table — Stary stół",
-      "pending_audio": true,
+      "file": "stories/magical_radio/01_chapter_01_fr_pl_2026-12-12_09-33-56.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 300837,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 1 sur 8 de l’histoire « La radio magique » (Magiczne Radio). Deux enfants trouvent une vieille radio en bois dans un vide-grenier. Elle se met soudain à bourdonner, et une inscription dorée révèle qu'elle les attendait.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le polonais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2039320,
+      "sha256": "64308c59f8f34d6c0c8709ed1ffecba38f8b4592f64ff53338cc55543ab648f6"
     },
     {
       "id": "magical_radio:fr:pl:chapter-02",
       "title": "La radio magique: Une voix dans la radio — Głos z radia",
-      "pending_audio": true,
+      "file": "stories/magical_radio/02_chapter_02_fr_pl_2026-12-12_09-33-56.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 273617,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 2 sur 8 de l’histoire « La radio magique » (Magiczne Radio). À la maison, les enfants appuient sur le bouton bleu. Un petit nuage qui sent la cannelle sort de la radio, et une voix joyeuse leur parle d'une souris qui a une clé importante.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le polonais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1837050,
+      "sha256": "5b60f6608e9c2b74034e6488cd5269ad00f13e295b23174b93e8be2eaae2cdb8"
     },
     {
       "id": "magical_radio:fr:pl:chapter-03",
       "title": "La radio magique: La souris sous l'arbre — Mysz pod drzewem",
-      "pending_audio": true,
+      "file": "stories/magical_radio/03_chapter_03_fr_pl_2026-12-12_09-33-56.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 342120,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 3 sur 8 de l’histoire « La radio magique » (Magiczne Radio). Avec une lampe de poche, du fromage et la radio, les enfants vont jusqu'au vieil arbre. Une petite souris accepte l'échange, et une petite porte se cache entre les racines.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le polonais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2330200,
+      "sha256": "66695a2b5fce1a9a5264821918940c746e8ea449621f4ed2fce257624565f60a"
     },
     {
       "id": "magical_radio:fr:pl:chapter-04",
       "title": "La radio magique: En descendant l'escalier — Schody w dół",
-      "pending_audio": true,
+      "file": "stories/magical_radio/04_chapter_04_fr_pl_2026-12-12_09-33-56.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 274100,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 4 sur 8 de l’histoire « La radio magique » (Magiczne Radio). La clé en argent ouvre la porte. Un escalier de pierre mène à une bibliothèque remplie de livres volants, tandis que des fleurs lumineuses poussent sur les murs.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le polonais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 4
+      "episode": 4,
+      "bytes": 1780003,
+      "sha256": "cea6fb815c787ea0f25a2dbe7a206b3f2b18ad38ed4774a30863acfb0f556893"
     },
     {
       "id": "magical_radio:fr:pl:chapter-05",
       "title": "La radio magique: Le livre volant — Latająca książka",
-      "pending_audio": true,
+      "file": "stories/magical_radio/05_chapter_05_fr_pl_2026-12-12_09-33-56.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 263150,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 5 sur 8 de l’histoire « La radio magique » (Magiczne Radio). Un livre doré se pose sur une épaule et la radio révèle un sort capable de réparer tout objet cassé.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le polonais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1746417,
+      "sha256": "1c98be033756f2a242c7c78ff592b4aaa2f66239c3bfa4cb809f85b92997f9a5"
     },
     {
       "id": "magical_radio:fr:pl:chapter-06",
       "title": "La radio magique: Le premier sort — Pierwsze zaklęcie",
-      "pending_audio": true,
+      "file": "stories/magical_radio/06_chapter_06_fr_pl_2026-12-12_09-33-56.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 218514,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 6 sur 8 de l’histoire « La radio magique » (Magiczne Radio). Il est temps d’essayer le sort sur une boussole cassée. Fonctionnera-t-il, et qui attend derrière la porte verte ?\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le polonais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "bytes": 1429023,
+      "sha256": "588de7ce3bdbb3d5d65c3c6087b21be229c01554f526a227bc979fb49e3f3346"
     },
     {
       "id": "magical_radio:fr:pl:chapter-07",
       "title": "La radio magique: L’oiseau doré — Złoty ptak",
-      "pending_audio": true,
+      "file": "stories/magical_radio/07_chapter_07_fr_pl_2026-12-12_09-33-56.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 354623,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 7 sur 8 de l’histoire « La radio magique » (Magiczne Radio). Derrière la porte se trouve un jardin souterrain. Un oiseau doré fait tic-tac au lieu de chanter ; une pierre manque à son aile, et la radio cache un secret.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le polonais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2487161,
+      "sha256": "fc5cb90dda3c53bd8fa5630bd5b647d23c2c43f90fe09284912a9e9065cb7d9a"
     },
     {
       "id": "magical_radio:fr:pl:chapter-08",
       "title": "La radio magique: Le grand concert — Wielki koncert",
-      "pending_audio": true,
+      "file": "stories/magical_radio/08_chapter_08_fr_pl_2026-12-12_09-33-56.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 227206,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 8 sur 8 de l’histoire « La radio magique » (Magiczne Radio). Le grand final : les enfants réussiront-ils à réparer l’oiseau doré ? L’histoire se termine en chansons, avec des papillons qui dansent et la promesse d’une nouvelle aventure.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir le polonais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1558509,
+      "sha256": "598ec923900c6f7c2001d12123f4c795be30d698901cca32ed8f2141cd5d09a3"
     }
   ],
   "seasons": {

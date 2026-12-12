@@ -8,379 +8,502 @@
     {
       "id": "repeto:french-english:topic-01",
       "title": "Salutations — Greetings",
-      "pending_audio": true,
+      "file": "practice/01_greetings_fr_en_double_2026-12-12_08-34-43.mp3",
+      "duration_ms": 361451,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 1 sur 33 : Salutations (Greetings) – 36 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Salut ! → Hi!\n• Bonjour ! → Good morning!\n• Bonjour ! → Good afternoon!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2137160,
+      "sha256": "b2c971d860c17422dd02704a43b332329d6988c0ccec3a47c3a408fa48ba9d85"
     },
     {
       "id": "repeto:french-english:topic-02",
       "title": "Nombres — Numbers",
-      "pending_audio": true,
+      "file": "practice/02_numbers_fr_en_double_2026-12-12_08-35-10.mp3",
+      "duration_ms": 333486,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 2 sur 33 : Nombres (Numbers) – 35 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un → One\n• Deux → Two\n• Trois → Three\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1903871,
+      "sha256": "f422f777dd171ce402a63fd81e4d7895163f89ccce7c282e397fd83e392ecde7"
     },
     {
       "id": "repeto:french-english:topic-03",
       "title": "Couleurs — Colors",
-      "pending_audio": true,
+      "file": "practice/03_colors_fr_en_double_2026-12-12_08-35-36.mp3",
+      "duration_ms": 296068,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 3 sur 33 : Couleurs (Colors) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Rouge → Red\n• Bleu → Blue\n• Jaune → Yellow\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 3
+      "episode": 3,
+      "bytes": 1775937,
+      "sha256": "23bb3127ce78bfb3f1dd5942a4d5196412844a175e89788ef8ba53e5cc023b73"
     },
     {
       "id": "repeto:french-english:topic-04",
       "title": "Animaux — Animals",
-      "pending_audio": true,
+      "file": "practice/04_animals_fr_en_double_2026-12-12_08-35-57.mp3",
+      "duration_ms": 416369,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 4 sur 33 : Animaux (Animals) – 42 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un chien → Dog\n• Un chat → Cat\n• Un oiseau → Bird\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 4
+      "episode": 4,
+      "bytes": 2461411,
+      "sha256": "cd64d04a04127dbc57fa8ecb400822350dcebadf7154ff0db6b5d54a2359564e"
     },
     {
       "id": "repeto:french-english:topic-05",
       "title": "Famille — Family",
-      "pending_audio": true,
+      "file": "practice/05_family_fr_en_double_2026-12-12_08-36-28.mp3",
+      "duration_ms": 279531,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 5 sur 33 : Famille (Family) – 26 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Maman → Mum\n• Papa → Dad\n• Une sœur → Sister\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1744714,
+      "sha256": "98066cfa98394c9310eedd103561eeb29a4cbc39cbbd6f7a554ddfe97d1d2eb3"
     },
     {
       "id": "repeto:french-english:topic-06",
       "title": "Alimentation — Food",
-      "pending_audio": true,
+      "file": "practice/06_food_fr_en_double_2026-12-12_08-36-46.mp3",
+      "duration_ms": 492004,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 6 sur 33 : Alimentation (Food) – 49 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Du pain → Bread\n• Du lait → Milk\n• Un œuf → Egg\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 6
+      "episode": 6,
+      "bytes": 2921601,
+      "sha256": "745ea7c5f29bba35332359f727eeb439cee28ede0ebcaa2f2dd5b011de313939"
     },
     {
       "id": "repeto:french-english:topic-07",
       "title": "Le corps — Body",
-      "pending_audio": true,
+      "file": "practice/07_body_fr_en_double_2026-12-12_08-37-22.mp3",
+      "duration_ms": 365413,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 7 sur 33 : Le corps (Body) – 37 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La tête → Head\n• Les cheveux → Hair\n• L'œil → Eye\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2130424,
+      "sha256": "66fbfe83563f160e44e16b18e45a356c4e46d4a1dd78db66c8932a1a47ff5af8"
     },
     {
       "id": "repeto:french-english:topic-08",
       "title": "Les vêtements — Clothing",
-      "pending_audio": true,
+      "file": "practice/08_clothing_fr_en_double_2026-12-12_08-37-49.mp3",
+      "duration_ms": 303132,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 8 sur 33 : Les vêtements (Clothing) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le pull → Jumper\n• Le tee-shirt → T-shirt\n• La chemise → Shirt\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1882850,
+      "sha256": "b9b72f36ca4a84e80cd2db469cb0fd47382c30745164ee6c8f27b811aabfc4ce"
     },
     {
       "id": "repeto:french-english:topic-09",
       "title": "À la maison — Home",
-      "pending_audio": true,
+      "file": "practice/09_home_fr_en_double_2026-12-12_08-38-09.mp3",
+      "duration_ms": 384170,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 9 sur 33 : À la maison (Home) – 38 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La maison → House\n• L'appartement → Flat\n• La pièce → Room\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 9
+      "episode": 9,
+      "bytes": 2292596,
+      "sha256": "325ddb60a7456478808546cd0ba95e3d6335b5fd6d3ebca4d6e11fe6e5f1bb12"
     },
     {
       "id": "repeto:french-english:topic-10",
       "title": "L'école — School",
-      "pending_audio": true,
+      "file": "practice/10_school_fr_en_double_2026-12-12_08-38-37.mp3",
+      "duration_ms": 425427,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 10 sur 33 : L'école (School) – 41 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• L'école → School\n• La salle de classe → Classroom\n• Le professeur → Teacher\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 10
+      "episode": 10,
+      "bytes": 2598921,
+      "sha256": "df2cab67f3cb4f81c6323943590139f29c3269e8437fce34af120bf943202099"
     },
     {
       "id": "repeto:french-english:topic-11",
       "title": "La météo — Weather",
-      "pending_audio": true,
+      "file": "practice/11_weather_fr_en_double_2026-12-12_08-39-07.mp3",
+      "duration_ms": 252119,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 11 sur 33 : La météo (Weather) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La météo → Weather\n• Le soleil → Sun\n• La pluie → Rain\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 11
+      "episode": 11,
+      "bytes": 1504129,
+      "sha256": "054e9c317f6ce03617e2fc6aec936972ab096a7023578be7eb7bb647661688e7"
     },
     {
       "id": "repeto:french-english:topic-12",
       "title": "Les saisons — Seasons",
-      "pending_audio": true,
+      "file": "practice/12_seasons_fr_en_double_2026-12-12_08-39-25.mp3",
+      "duration_ms": 199985,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 12 sur 33 : Les saisons (Seasons) – 18 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le printemps → Spring\n• L'été → Summer\n• L'automne → Autumn\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 12
+      "episode": 12,
+      "bytes": 1280960,
+      "sha256": "b9c4988108e4fe8100d23f4053e2ea54750a46efa627697a01939aaa4d0e811e"
     },
     {
       "id": "repeto:french-english:topic-13",
       "title": "Les jours et l'heure — Days and Time",
-      "pending_audio": true,
+      "file": "practice/13_days_and_time_fr_en_double_2026-12-12_08-39-38.mp3",
+      "duration_ms": 305004,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 13 sur 33 : Les jours et l'heure (Days and Time) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Lundi → Monday\n• Mardi → Tuesday\n• Mercredi → Wednesday\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 13
+      "episode": 13,
+      "bytes": 1881802,
+      "sha256": "2a093d0246ffb1c681b503b8a2eb365714ba551e77147bc436aa683d6a02e16c"
     },
     {
       "id": "repeto:french-english:topic-14",
       "title": "Les jouets et les jeux — Toys and Play",
-      "pending_audio": true,
+      "file": "practice/14_toys_and_play_fr_en_double_2026-12-12_08-39-59.mp3",
+      "duration_ms": 355213,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 14 sur 33 : Les jouets et les jeux (Toys and Play) – 34 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un jouet → Toy\n• Un ballon → Ball\n• Une poupée → Doll\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 14
+      "episode": 14,
+      "bytes": 2171540,
+      "sha256": "c57cd111370ec9c4b7b0f0c799d8ebef0ac74f1d5dfda07cc044bf8ca984bde4"
     },
     {
       "id": "repeto:french-english:topic-15",
       "title": "Les sports et les activités — Sports and Activities",
-      "pending_audio": true,
+      "file": "practice/15_sports_and_activities_fr_en_double_2026-12-12_08-40-24.mp3",
+      "duration_ms": 269821,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 15 sur 33 : Les sports et les activités (Sports and Activities) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le foot → Football\n• La natation → Swimming\n• Le vélo → Cycling\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 15
+      "episode": 15,
+      "bytes": 1698548,
+      "sha256": "364cd90de67b9459687ce4a5d41258b9fc076c80422d9166f9ef307f27f49474"
     },
     {
       "id": "repeto:french-english:topic-16",
       "title": "Je veux / J'ai besoin — I want and I need",
-      "pending_audio": true,
+      "file": "practice/16_i_want_i_need_fr_en_double_2026-12-12_08-40-42.mp3",
+      "duration_ms": 316073,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 16 sur 33 : Je veux / J'ai besoin (I want and I need) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Je veux sortir. → I want to go outside.\n• Je veux un ballon. → I want a ball.\n• Je veux manger. → I want to eat.\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 16
+      "episode": 16,
+      "bytes": 2024965,
+      "sha256": "3613a6ba5125f863f878351d3e2ceb1fb8f9badfdd43ea948fcbee22dee23bc8"
     },
     {
       "id": "repeto:french-english:topic-17",
       "title": "Où est... ? — Where is it?",
-      "pending_audio": true,
+      "file": "practice/17_where_is_fr_en_double_2026-12-12_08-41-01.mp3",
+      "duration_ms": 303651,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 17 sur 33 : Où est... ? (Where is it?) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Où est le nounours ? → Where is the teddy bear?\n• Où est mon téléphone ? → Where is my phone?\n• Où est mon sac ? → Where is my bag?\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 17
+      "episode": 17,
+      "bytes": 1913248,
+      "sha256": "4c919c5cc4aab57c349c4cbc360cf62d1fe096c9e0fd0d771433403c87329a03"
     },
     {
       "id": "repeto:french-english:topic-18",
       "title": "Les sentiments et les émotions — Feelings and Emotions",
-      "pending_audio": true,
+      "file": "practice/18_feelings_and_emotions_fr_en_double_2026-12-12_08-41-21.mp3",
+      "duration_ms": 294393,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 18 sur 33 : Les sentiments et les émotions (Feelings and Emotions) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Joyeux → Happy\n• Triste → Sad\n• En colère → Angry\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 18
+      "episode": 18,
+      "bytes": 1824750,
+      "sha256": "adee8997058f8ce8a1f5ddf4d2fb025f64063106e6cc6ea2ad024e6fd166bd9a"
     },
     {
       "id": "repeto:french-english:topic-19",
       "title": "Transports — Transport",
-      "pending_audio": true,
+      "file": "practice/19_transport_fr_en_double_2026-12-12_08-41-41.mp3",
+      "duration_ms": 263569,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 19 sur 33 : Transports (Transport) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Voiture → Car\n• Bus → Bus\n• Train → Train\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 19
+      "episode": 19,
+      "bytes": 1621415,
+      "sha256": "23f92d8a8a5b2c133739cb0b7b1b1b59be98e3cc759c5786512802ecf3265040"
     },
     {
       "id": "repeto:french-english:topic-20",
       "title": "Nature — Nature",
-      "pending_audio": true,
+      "file": "practice/20_nature_fr_en_double_2026-12-12_08-41-58.mp3",
+      "duration_ms": 270407,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 20 sur 33 : Nature (Nature) – 27 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Forêt → Forest\n• Mer → Sea\n• Lac → Lake\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 20
+      "episode": 20,
+      "bytes": 1619981,
+      "sha256": "34aad844436e4e700cfe4639d1988bc43761644af8a3247874a658ba2100e597"
     },
     {
       "id": "repeto:french-english:topic-21",
       "title": "Fêtes et célébrations — Holidays and Celebrations",
-      "pending_audio": true,
+      "file": "practice/21_holidays_and_celebrations_fr_en_double_2026-12-12_08-42-18.mp3",
+      "duration_ms": 248967,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 21 sur 33 : Fêtes et célébrations (Holidays and Celebrations) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Anniversaire → Birthday\n• Joyeux anniversaire ! → Happy birthday!\n• Noël → Christmas\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 21
+      "episode": 21,
+      "bytes": 1561865,
+      "sha256": "8347ba56446500c9320d7041a9e6d5c05444caf18a406cce95a79a38664c227e"
     },
     {
       "id": "repeto:french-english:topic-22",
       "title": "Routine quotidienne — Daily Routine",
-      "pending_audio": true,
+      "file": "practice/22_daily_routine_fr_en_double_2026-12-12_08-42-34.mp3",
+      "duration_ms": 314221,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 22 sur 33 : Routine quotidienne (Daily Routine) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Se réveiller → Wake up\n• Se lever → Get up\n• Se brosser les dents → Brush your teeth\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 22
+      "episode": 22,
+      "bytes": 2027354,
+      "sha256": "f9276d70add790c0885bd71fc1870a0cbcf09c3987ef77fd9c5321a527fed702"
     },
     {
       "id": "repeto:french-english:topic-23",
       "title": "Questions et demandes — Asking and Requests",
-      "pending_audio": true,
+      "file": "practice/23_asking_and_requests_fr_en_double_2026-12-12_08-42-54.mp3",
+      "duration_ms": 265259,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 23 sur 33 : Questions et demandes (Asking and Requests) – 26 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Tu peux m'aider ? → Can you help me?\n• Au secours ! → Help!\n• S'il te plaît ! → Please!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 23
+      "episode": 23,
+      "bytes": 1594757,
+      "sha256": "7fbebbeead34e7497fc712f3aaeed5e2bdfba9d831b09558069d7002d0613f1b"
     },
     {
       "id": "repeto:french-english:topic-24",
       "title": "Contraires — Opposites",
-      "pending_audio": true,
+      "file": "practice/24_opposites_fr_en_double_2026-12-12_08-43-12.mp3",
+      "duration_ms": 274758,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 24 sur 33 : Contraires (Opposites) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Grand → Big\n• Petit → Small\n• Long → Long\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 24
+      "episode": 24,
+      "bytes": 1595484,
+      "sha256": "aad601031b2e57b2a18c13c7713d2338ca8a90c8911100dfdee275ab2f107600"
     },
     {
       "id": "repeto:french-english:topic-25",
       "title": "Actions et verbes — Actions and Verbs",
-      "pending_audio": true,
+      "file": "practice/25_actions_and_verbs_fr_en_double_2026-12-12_08-43-31.mp3",
+      "duration_ms": 405193,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 25 sur 33 : Actions et verbes (Actions and Verbs) – 41 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Marcher → Walk\n• Courir → Run\n• Sauter → Jump\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 25
+      "episode": 25,
+      "bytes": 2381336,
+      "sha256": "0e0dd5ac096a49558ab13618ac04d02ba789849c1c3b0908608c1d1ad65d4e60"
     },
     {
       "id": "repeto:french-english:topic-26",
       "title": "Lieux en ville — Places in Town",
-      "pending_audio": true,
+      "file": "practice/26_places_in_town_fr_en_double_2026-12-12_08-44-01.mp3",
+      "duration_ms": 246639,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 26 sur 33 : Lieux en ville (Places in Town) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Parc → Park\n• Aire de jeux → Playground\n• Magasin → Shop\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 26
+      "episode": 26,
+      "bytes": 1545047,
+      "sha256": "ffb3791f092d13d887b7eee194d61f4dedb6272349c20ef5b069ca7652842d79"
     },
     {
       "id": "repeto:french-english:topic-27",
       "title": "Technologie — Technology",
-      "pending_audio": true,
+      "file": "practice/27_technology_fr_en_double_2026-12-12_08-44-17.mp3",
+      "duration_ms": 238469,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 27 sur 33 : Technologie (Technology) – 22 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Téléphone → Phone\n• Téléphone portable → Mobile phone\n• Ordinateur → Computer\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 27
+      "episode": 27,
+      "bytes": 1489136,
+      "sha256": "44843b44e7eef6a447c4a4b5816d09f808dc0d74b40151251c6aaf550d232663"
     },
     {
       "id": "repeto:french-english:topic-28",
       "title": "Musique et art — Music and Art",
-      "pending_audio": true,
+      "file": "practice/28_music_and_art_fr_en_double_2026-12-12_08-44-33.mp3",
+      "duration_ms": 241810,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 28 sur 33 : Musique et art (Music and Art) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Musique → Music\n• Chanson → Song\n• Danse → Dancing\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 28
+      "episode": 28,
+      "bytes": 1489011,
+      "sha256": "5096e31d2a1cda77d3b749e4e9b4113843e14050608fbddf3b761a296cda4b57"
     },
     {
       "id": "repeto:french-english:topic-29",
       "title": "Formules de politesse — Polite Phrases",
-      "pending_audio": true,
+      "file": "practice/29_polite_phrases_fr_en_double_2026-12-12_08-44-49.mp3",
+      "duration_ms": 174010,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 29 sur 33 : Formules de politesse (Polite Phrases) – 17 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• S’il te plaît. → Please.\n• Merci ! → Thank you!\n• Merci beaucoup ! → Thank you very much!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 29
+      "episode": 29,
+      "bytes": 1032006,
+      "sha256": "04bad0d186ae3d8f7984542ef7c4f1b51de9129c195cb04f813072a973083cd1"
     },
     {
       "id": "repeto:french-english:topic-30",
       "title": "Révision et récapitulatif — Review and Recap",
-      "pending_audio": true,
+      "file": "practice/30_review_and_recap_fr_en_double_2026-12-12_08-45-00.mp3",
+      "duration_ms": 125120,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 30 sur 33 : Révision et récapitulatif (Review and Recap) – 11 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Bien joué ! → Well done!\n• Tu apprends une nouvelle langue ! → You are learning a new language!\n• Entraînons-nous ! → Let's practise!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 30
+      "episode": 30,
+      "bytes": 802834,
+      "sha256": "9f325597bdaa7e55e66e6c7d4a3f991e2fa900ce88aa532cb64401e435c1d8f9"
     },
     {
       "id": "repeto:french-english:topic-31",
       "title": "L’hiver est là ! — Winter Is Here!",
-      "pending_audio": true,
+      "file": "practice/31_winter_is_here_fr_en_double_2026-12-12_08-45-08.mp3",
+      "duration_ms": 293463,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 31 sur 33 : L’hiver est là ! (Winter Is Here!) – 24 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• L’hiver est arrivé ! → Winter is here!\n• Il fait froid dehors. → It's cold outside.\n• Il neige. → It's snowing.\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 31
+      "episode": 31,
+      "bytes": 1995183,
+      "sha256": "b79892cb62c25b3562b1ecbfe604b4d3bc83bb25356e405694dcf8b7a435cc86"
     },
     {
       "id": "repeto:french-english:topic-32",
       "title": "Au marché de Noël — At the Christmas Market",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_fr_en_double_2026-12-12_08-45-25.mp3",
+      "duration_ms": 281801,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 32 sur 33 : Au marché de Noël (At the Christmas Market) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un marché de Noël → A Christmas market\n• Nous allons au marché de Noël. → We're going to the Christmas market.\n• Regarde les lumières ! → Look at the lights!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 1920297,
+      "sha256": "a1f15a15fd15b4f21235a32fb9afcf47c71b5c9fdf3998ed1b603e14f8da5716"
     },
     {
       "id": "repeto:french-english:topic-33",
       "title": "Sur les pistes de ski — On the Slopes",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_fr_en_double_2026-12-12_08-45-43.mp3",
+      "duration_ms": 467258,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thème 33 sur 33 : Sur les pistes de ski (On the Slopes) – 35 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Sur les pistes de ski → On the Slopes\n• Mes skis ont besoin d’être fartés. → My skis need waxing.\n• Vous pouvez aussi affûter les carres ? → Can you sharpen the edges too?\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3356070,
+      "sha256": "20214e18b3b8033011fc5b1c5618273183435c5b92d950449d2a8f85582ff0a2"
     },
     {
       "id": "magical_radio:fr:en:chapter-01",
       "title": "La radio magique: La vieille table — The Old Table",
-      "pending_audio": true,
+      "file": "stories/magical_radio/01_chapter_01_fr_en_2026-12-12_09-30-34.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 293793,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 1 sur 8 de l’histoire « La radio magique » (The Magical Radio). Deux enfants trouvent une vieille radio en bois dans un vide-grenier. Elle se met soudain à bourdonner, et une inscription dorée révèle qu'elle les attendait.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 1
+      "episode": 1,
+      "bytes": 1962101,
+      "sha256": "7e9adba30340613807a3884affded4d5f2862d9beb8bbcefc721585093d25160"
     },
     {
       "id": "magical_radio:fr:en:chapter-02",
       "title": "La radio magique: Une voix dans la radio — A Voice from the Radio",
-      "pending_audio": true,
+      "file": "stories/magical_radio/02_chapter_02_fr_en_2026-12-12_09-30-34.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 259091,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 2 sur 8 de l’histoire « La radio magique » (The Magical Radio). À la maison, les enfants appuient sur le bouton bleu. Un petit nuage qui sent la cannelle sort de la radio, et une voix joyeuse leur parle d'une souris qui a une clé importante.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1705892,
+      "sha256": "981581c687b080bfcc4f492b609a0055265327723170f2cc0977ca6379b035a1"
     },
     {
       "id": "magical_radio:fr:en:chapter-03",
       "title": "La radio magique: La souris sous l'arbre — A Mouse under the Tree",
-      "pending_audio": true,
+      "file": "stories/magical_radio/03_chapter_03_fr_en_2026-12-12_09-30-34.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 340914,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 3 sur 8 de l’histoire « La radio magique » (The Magical Radio). Avec une lampe de poche, du fromage et la radio, les enfants vont jusqu'au vieil arbre. Une petite souris accepte l'échange, et une petite porte se cache entre les racines.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2308469,
+      "sha256": "a0d50457ef7a26c33336233bc4ff86f80ecc63e370c8e3f5b7c95cf71624127a"
     },
     {
       "id": "magical_radio:fr:en:chapter-04",
       "title": "La radio magique: En descendant l'escalier — Down the Stairs",
-      "pending_audio": true,
+      "file": "stories/magical_radio/04_chapter_04_fr_en_2026-12-12_09-30-34.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 264110,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 4 sur 8 de l’histoire « La radio magique » (The Magical Radio). La clé en argent ouvre la porte. Un escalier de pierre mène à une bibliothèque remplie de livres volants, tandis que des fleurs lumineuses poussent sur les murs.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 4
+      "episode": 4,
+      "bytes": 1667572,
+      "sha256": "bbbf645af458ef3fb7feedfb00551958158b1f7e0af9981a54fa11eac0c32209"
     },
     {
       "id": "magical_radio:fr:en:chapter-05",
       "title": "La radio magique: Le livre volant — The Flying Book",
-      "pending_audio": true,
+      "file": "stories/magical_radio/05_chapter_05_fr_en_2026-12-12_09-30-34.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 261752,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 5 sur 8 de l’histoire « La radio magique » (The Magical Radio). Un livre doré se pose sur une épaule et la radio révèle un sort capable de réparer tout objet cassé.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1686705,
+      "sha256": "4131361ff21855923f6ec42325d77474cfef931335087bfe9d39761ec2fb1f75"
     },
     {
       "id": "magical_radio:fr:en:chapter-06",
       "title": "La radio magique: Le premier sort — The First Spell",
-      "pending_audio": true,
+      "file": "stories/magical_radio/06_chapter_06_fr_en_2026-12-12_09-30-34.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 215194,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 6 sur 8 de l’histoire « La radio magique » (The Magical Radio). Il est temps d’essayer le sort sur une boussole cassée. Fonctionnera-t-il, et qui attend derrière la porte verte ?\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "bytes": 1390096,
+      "sha256": "11858ba26761298d6d966d6c17b7b607ac0fda22e2389bb3e78da484468ff756"
     },
     {
       "id": "magical_radio:fr:en:chapter-07",
       "title": "La radio magique: L’oiseau doré — The Golden Bird",
-      "pending_audio": true,
+      "file": "stories/magical_radio/07_chapter_07_fr_en_2026-12-12_09-30-34.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 337847,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 7 sur 8 de l’histoire « La radio magique » (The Magical Radio). Derrière la porte se trouve un jardin souterrain. Un oiseau doré fait tic-tac au lieu de chanter ; une pierre manque à son aile, et la radio cache un secret.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2330904,
+      "sha256": "8c238f8e676d1af14dd1cf6ae4a7d04d858037d58ae762e633282d2abf0d0c94"
     },
     {
       "id": "magical_radio:fr:en:chapter-08",
       "title": "La radio magique: Le grand concert — The Grand Concert",
-      "pending_audio": true,
+      "file": "stories/magical_radio/08_chapter_08_fr_en_2026-12-12_09-30-34.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 216066,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Chapitre 8 sur 8 de l’histoire « La radio magique » (The Magical Radio). Le grand final : les enfants réussiront-ils à réparer l’oiseau doré ? L’histoire se termine en chansons, avec des papillons qui dansent et la promesse d’une nouvelle aventure.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1463642,
+      "sha256": "09ab85200e6755879c5d249be081d92fc718c0452a95a1da271f5e0b394c3513"
     }
   ],
   "seasons": {
