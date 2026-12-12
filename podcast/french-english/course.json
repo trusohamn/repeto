@@ -1,0 +1,392 @@
+{
+  "language": "fr",
+  "source_language": "fr",
+  "target_language": "en",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:french-english:topic-01",
+      "title": "Salutations — Greetings",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 1 sur 33 : Salutations (Greetings) – 36 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Salut ! → Hi!\n• Bonjour ! → Good morning!\n• Bonjour ! → Good afternoon!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:french-english:topic-02",
+      "title": "Nombres — Numbers",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 2 sur 33 : Nombres (Numbers) – 35 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un → One\n• Deux → Two\n• Trois → Three\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:french-english:topic-03",
+      "title": "Couleurs — Colors",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 3 sur 33 : Couleurs (Colors) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Rouge → Red\n• Bleu → Blue\n• Jaune → Yellow\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:french-english:topic-04",
+      "title": "Animaux — Animals",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 4 sur 33 : Animaux (Animals) – 42 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un chien → Dog\n• Un chat → Cat\n• Un oiseau → Bird\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:french-english:topic-05",
+      "title": "Famille — Family",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 5 sur 33 : Famille (Family) – 26 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Maman → Mum\n• Papa → Dad\n• Une sœur → Sister\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:french-english:topic-06",
+      "title": "Alimentation — Food",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 6 sur 33 : Alimentation (Food) – 49 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Du pain → Bread\n• Du lait → Milk\n• Un œuf → Egg\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:french-english:topic-07",
+      "title": "Le corps — Body",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 7 sur 33 : Le corps (Body) – 37 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La tête → Head\n• Les cheveux → Hair\n• L'œil → Eye\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:french-english:topic-08",
+      "title": "Les vêtements — Clothing",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 8 sur 33 : Les vêtements (Clothing) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le pull → Jumper\n• Le tee-shirt → T-shirt\n• La chemise → Shirt\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:french-english:topic-09",
+      "title": "À la maison — Home",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 9 sur 33 : À la maison (Home) – 38 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La maison → House\n• L'appartement → Flat\n• La pièce → Room\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:french-english:topic-10",
+      "title": "L'école — School",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 10 sur 33 : L'école (School) – 41 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• L'école → School\n• La salle de classe → Classroom\n• Le professeur → Teacher\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:french-english:topic-11",
+      "title": "La météo — Weather",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 11 sur 33 : La météo (Weather) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• La météo → Weather\n• Le soleil → Sun\n• La pluie → Rain\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:french-english:topic-12",
+      "title": "Les saisons — Seasons",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 12 sur 33 : Les saisons (Seasons) – 18 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le printemps → Spring\n• L'été → Summer\n• L'automne → Autumn\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:french-english:topic-13",
+      "title": "Les jours et l'heure — Days and Time",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 13 sur 33 : Les jours et l'heure (Days and Time) – 29 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Lundi → Monday\n• Mardi → Tuesday\n• Mercredi → Wednesday\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:french-english:topic-14",
+      "title": "Les jouets et les jeux — Toys and Play",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 14 sur 33 : Les jouets et les jeux (Toys and Play) – 34 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un jouet → Toy\n• Un ballon → Ball\n• Une poupée → Doll\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:french-english:topic-15",
+      "title": "Les sports et les activités — Sports and Activities",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 15 sur 33 : Les sports et les activités (Sports and Activities) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Le foot → Football\n• La natation → Swimming\n• Le vélo → Cycling\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:french-english:topic-16",
+      "title": "Je veux / J'ai besoin — I want and I need",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 16 sur 33 : Je veux / J'ai besoin (I want and I need) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Je veux sortir. → I want to go outside.\n• Je veux un ballon. → I want a ball.\n• Je veux manger. → I want to eat.\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:french-english:topic-17",
+      "title": "Où est... ? — Where is it?",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 17 sur 33 : Où est... ? (Where is it?) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Où est le nounours ? → Where is the teddy bear?\n• Où est mon téléphone ? → Where is my phone?\n• Où est mon sac ? → Where is my bag?\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:french-english:topic-18",
+      "title": "Les sentiments et les émotions — Feelings and Emotions",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 18 sur 33 : Les sentiments et les émotions (Feelings and Emotions) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Joyeux → Happy\n• Triste → Sad\n• En colère → Angry\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:french-english:topic-19",
+      "title": "Transports — Transport",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 19 sur 33 : Transports (Transport) – 25 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Voiture → Car\n• Bus → Bus\n• Train → Train\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:french-english:topic-20",
+      "title": "Nature — Nature",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 20 sur 33 : Nature (Nature) – 27 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Forêt → Forest\n• Mer → Sea\n• Lac → Lake\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:french-english:topic-21",
+      "title": "Fêtes et célébrations — Holidays and Celebrations",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 21 sur 33 : Fêtes et célébrations (Holidays and Celebrations) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Anniversaire → Birthday\n• Joyeux anniversaire ! → Happy birthday!\n• Noël → Christmas\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:french-english:topic-22",
+      "title": "Routine quotidienne — Daily Routine",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 22 sur 33 : Routine quotidienne (Daily Routine) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Se réveiller → Wake up\n• Se lever → Get up\n• Se brosser les dents → Brush your teeth\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:french-english:topic-23",
+      "title": "Questions et demandes — Asking and Requests",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 23 sur 33 : Questions et demandes (Asking and Requests) – 26 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Tu peux m'aider ? → Can you help me?\n• Au secours ! → Help!\n• S'il te plaît ! → Please!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:french-english:topic-24",
+      "title": "Contraires — Opposites",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 24 sur 33 : Contraires (Opposites) – 28 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Grand → Big\n• Petit → Small\n• Long → Long\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:french-english:topic-25",
+      "title": "Actions et verbes — Actions and Verbs",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 25 sur 33 : Actions et verbes (Actions and Verbs) – 41 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Marcher → Walk\n• Courir → Run\n• Sauter → Jump\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:french-english:topic-26",
+      "title": "Lieux en ville — Places in Town",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 26 sur 33 : Lieux en ville (Places in Town) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Parc → Park\n• Aire de jeux → Playground\n• Magasin → Shop\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:french-english:topic-27",
+      "title": "Technologie — Technology",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 27 sur 33 : Technologie (Technology) – 22 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Téléphone → Phone\n• Téléphone portable → Mobile phone\n• Ordinateur → Computer\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:french-english:topic-28",
+      "title": "Musique et art — Music and Art",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 28 sur 33 : Musique et art (Music and Art) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Musique → Music\n• Chanson → Song\n• Danse → Dancing\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:french-english:topic-29",
+      "title": "Formules de politesse — Polite Phrases",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 29 sur 33 : Formules de politesse (Polite Phrases) – 17 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• S’il te plaît. → Please.\n• Merci ! → Thank you!\n• Merci beaucoup ! → Thank you very much!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:french-english:topic-30",
+      "title": "Révision et récapitulatif — Review and Recap",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 30 sur 33 : Révision et récapitulatif (Review and Recap) – 11 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Bien joué ! → Well done!\n• Tu apprends une nouvelle langue ! → You are learning a new language!\n• Entraînons-nous ! → Let's practise!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:french-english:topic-31",
+      "title": "L’hiver est là ! — Winter Is Here!",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 31 sur 33 : L’hiver est là ! (Winter Is Here!) – 24 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• L’hiver est arrivé ! → Winter is here!\n• Il fait froid dehors. → It's cold outside.\n• Il neige. → It's snowing.\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:french-english:topic-32",
+      "title": "Au marché de Noël — At the Christmas Market",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 32 sur 33 : Au marché de Noël (At the Christmas Market) – 23 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Un marché de Noël → A Christmas market\n• Nous allons au marché de Noël. → We're going to the Christmas market.\n• Regarde les lumières ! → Look at the lights!\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:french-english:topic-33",
+      "title": "Sur les pistes de ski — On the Slopes",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Thème 33 sur 33 : Sur les pistes de ski (On the Slopes) – 35 expressions.\n\nTu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : l’anglais. Tu entends ensuite la réponse deux fois : écoute et répète.\n\nExemples de l’épisode :\n• Sur les pistes de ski → On the Slopes\n• Mes skis ont besoin d’être fartés. → My skis need waxing.\n• Vous pouvez aussi affûter les carres ? → Can you sharpen the edges too?\n\nConseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:fr:en:chapter-01",
+      "title": "La radio magique: La vieille table — The Old Table",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Chapitre 1 sur 8 de l’histoire « La radio magique » (The Magical Radio). Deux enfants trouvent une vieille radio en bois dans un vide-grenier. Elle se met soudain à bourdonner, et une inscription dorée révèle qu'elle les attendait.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:fr:en:chapter-02",
+      "title": "La radio magique: Une voix dans la radio — A Voice from the Radio",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Chapitre 2 sur 8 de l’histoire « La radio magique » (The Magical Radio). À la maison, les enfants appuient sur le bouton bleu. Un petit nuage qui sent la cannelle sort de la radio, et une voix joyeuse leur parle d'une souris qui a une clé importante.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:fr:en:chapter-03",
+      "title": "La radio magique: La souris sous l'arbre — A Mouse under the Tree",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Chapitre 3 sur 8 de l’histoire « La radio magique » (The Magical Radio). Avec une lampe de poche, du fromage et la radio, les enfants vont jusqu'au vieil arbre. Une petite souris accepte l'échange, et une petite porte se cache entre les racines.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:fr:en:chapter-04",
+      "title": "La radio magique: En descendant l'escalier — Down the Stairs",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Chapitre 4 sur 8 de l’histoire « La radio magique » (The Magical Radio). La clé en argent ouvre la porte. Un escalier de pierre mène à une bibliothèque remplie de livres volants, tandis que des fleurs lumineuses poussent sur les murs.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:fr:en:chapter-05",
+      "title": "La radio magique: Le livre volant — The Flying Book",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Chapitre 5 sur 8 de l’histoire « La radio magique » (The Magical Radio). Un livre doré se pose sur une épaule et la radio révèle un sort capable de réparer tout objet cassé.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:fr:en:chapter-06",
+      "title": "La radio magique: Le premier sort — The First Spell",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Chapitre 6 sur 8 de l’histoire « La radio magique » (The Magical Radio). Il est temps d’essayer le sort sur une boussole cassée. Fonctionnera-t-il, et qui attend derrière la porte verte ?\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:fr:en:chapter-07",
+      "title": "La radio magique: L’oiseau doré — The Golden Bird",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Chapitre 7 sur 8 de l’histoire « La radio magique » (The Magical Radio). Derrière la porte se trouve un jardin souterrain. Un oiseau doré fait tic-tac au lieu de chanter ; une pierre manque à son aile, et la radio cache un secret.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:fr:en:chapter-08",
+      "title": "La radio magique: Le grand concert — The Grand Concert",
+      "pending_audio": true,
+      "published": "2026-12-12T08:28:11+00:00",
+      "description": "Chapitre 8 sur 8 de l’histoire « La radio magique » (The Magical Radio). Le grand final : les enfants réussiront-ils à réparer l’oiseau doré ? L’histoire se termine en chansons, avec des papillons qui dansent et la promesse d’une nouvelle aventure.\n\nDans cet épisode :\n1. Écoute le chapitre entier pour découvrir l’anglais. Tu n’as pas besoin de tout comprendre.\n2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Pratique",
+    "2": "La radio magique"
+  },
+  "title": "Repeto.stream – J’apprends l’anglais",
+  "description": "Apprends l’anglais en écoutant et en parlant, avec des indications en français. Repeto.stream est un cours audio pour les débutants de tous âges. Aucune connaissance préalable ni manuel n’est nécessaire.\n\nTu entends un mot ou une phrase en français, puis tu essaies de le dire dans la langue apprise pendant la pause. Tu entends ensuite la réponse deux fois et tu peux la répéter.\n\nAu programme :\n• Exercices : 33 thèmes courts avec des mots et des phrases du quotidien.\n• Histoire « La radio magique » (The Magical Radio) : écoute un chapitre, entraîne-toi avec ses mots, puis écoute-le à nouveau.\n\nCommence par le premier exercice et réponds à voix haute pendant les pauses. Réécoute les épisodes autant que tu veux.\n\nQuestions, corrections et idées sont les bienvenues : repeto.stream@gmail.com\n\nLes voix sont générées par IA (Microsoft Azure)."
+}
