@@ -1,0 +1,392 @@
+{
+  "language": "en",
+  "source_language": "en",
+  "target_language": "ru",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:english-russian:topic-01",
+      "title": "Greetings — Приветствия",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 1 of 33: Greetings (Приветствия) – 36 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Hi! → Привет!\n• Good morning! → Доброе утро!\n• Good afternoon! → Добрый день!\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:english-russian:topic-02",
+      "title": "Numbers — Числа",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 2 of 33: Numbers (Числа) – 35 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• One → Один\n• Two → Два\n• Three → Три\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:english-russian:topic-03",
+      "title": "Colors — Цвета",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 3 of 33: Colors (Цвета) – 29 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Red → Красный\n• Blue → Синий\n• Yellow → Жёлтый\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:english-russian:topic-04",
+      "title": "Animals — Животные",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 4 of 33: Animals (Животные) – 42 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Dog → Собака\n• Cat → Кошка\n• Bird → Птица\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:english-russian:topic-05",
+      "title": "Family — Семья",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 5 of 33: Family (Семья) – 26 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Mum → Мама\n• Dad → Папа\n• Sister → Сестра\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:english-russian:topic-06",
+      "title": "Food — Еда",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 6 of 33: Food (Еда) – 49 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Bread → Хлеб\n• Milk → Молоко\n• Egg → Яйцо\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:english-russian:topic-07",
+      "title": "Body — Тело",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 7 of 33: Body (Тело) – 37 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Head → Голова\n• Hair → Волосы\n• Eye → Глаз\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:english-russian:topic-08",
+      "title": "Clothing — Одежда",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 8 of 33: Clothing (Одежда) – 29 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Jumper → Свитер\n• T-shirt → Футболка\n• Shirt → Рубашка\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:english-russian:topic-09",
+      "title": "Home — Дома",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 9 of 33: Home (Дома) – 38 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• House → Дом\n• Flat → Квартира\n• Room → Комната\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:english-russian:topic-10",
+      "title": "School — Школа",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 10 of 33: School (Школа) – 41 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• School → Школа\n• Classroom → Класс\n• Teacher → Учитель\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:english-russian:topic-11",
+      "title": "Weather — Погода",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 11 of 33: Weather (Погода) – 25 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Weather → Погода\n• Sun → Солнце\n• Rain → Дождь\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:english-russian:topic-12",
+      "title": "Seasons — Времена года",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 12 of 33: Seasons (Времена года) – 18 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Spring → Весна\n• Summer → Лето\n• Autumn → Осень\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:english-russian:topic-13",
+      "title": "Days and Time — Дни и время",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 13 of 33: Days and Time (Дни и время) – 29 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Monday → Понедельник\n• Tuesday → Вторник\n• Wednesday → Среда\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:english-russian:topic-14",
+      "title": "Toys and Play — Игрушки и игры",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 14 of 33: Toys and Play (Игрушки и игры) – 34 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Toy → Игрушка\n• Ball → Мяч\n• Doll → Кукла\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:english-russian:topic-15",
+      "title": "Sports and Activities — Спорт и занятия",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 15 of 33: Sports and Activities (Спорт и занятия) – 25 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Football → Футбол\n• Swimming → Плавание\n• Cycling → Езда на велосипеде\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:english-russian:topic-16",
+      "title": "I want and I need — Я хочу и мне нужно",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 16 of 33: I want and I need (Я хочу и мне нужно) – 28 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• I want to go outside. → Я хочу выйти на улицу.\n• I want a ball. → Я хочу мяч.\n• I want to eat. → Я хочу есть.\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:english-russian:topic-17",
+      "title": "Where is it? — Где это?",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 17 of 33: Where is it? (Где это?) – 28 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Where is the teddy bear? → Где мишка?\n• Where is my phone? → Где мой телефон?\n• Where is my bag? → Где моя сумка?\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:english-russian:topic-18",
+      "title": "Feelings and Emotions — Чувства и эмоции",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 18 of 33: Feelings and Emotions (Чувства и эмоции) – 28 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Happy → Весёлый\n• Sad → Грустный\n• Angry → Сердитый\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:english-russian:topic-19",
+      "title": "Transport — Транспорт",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 19 of 33: Transport (Транспорт) – 25 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Car → Машина\n• Bus → Автобус\n• Train → Поезд\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:english-russian:topic-20",
+      "title": "Nature — Природа",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 20 of 33: Nature (Природа) – 27 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Forest → Лес\n• Sea → Море\n• Lake → Озеро\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:english-russian:topic-21",
+      "title": "Holidays and Celebrations — Праздники",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 21 of 33: Holidays and Celebrations (Праздники) – 23 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Birthday → День рождения\n• Happy birthday! → С днём рождения!\n• Christmas → Рождество\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:english-russian:topic-22",
+      "title": "Daily Routine — Распорядок дня",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 22 of 33: Daily Routine (Распорядок дня) – 28 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Wake up → Просыпаться\n• Get up → Вставать\n• Brush your teeth → Чистить зубы\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:english-russian:topic-23",
+      "title": "Asking and Requests — Вопросы и просьбы",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 23 of 33: Asking and Requests (Вопросы и просьбы) – 26 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Can you help me? → Ты можешь мне помочь?\n• Help! → Помогите!\n• Please! → Пожалуйста!\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:english-russian:topic-24",
+      "title": "Opposites — Противоположности",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 24 of 33: Opposites (Противоположности) – 28 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Big → Большой\n• Small → Маленький\n• Long → Длинный\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:english-russian:topic-25",
+      "title": "Actions and Verbs — Действия и глаголы",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 25 of 33: Actions and Verbs (Действия и глаголы) – 41 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Walk → Идти\n• Run → Бегать\n• Jump → Прыгать\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:english-russian:topic-26",
+      "title": "Places in Town — Места в городе",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 26 of 33: Places in Town (Места в городе) – 23 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Park → Парк\n• Playground → Детская площадка\n• Shop → Магазин\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:english-russian:topic-27",
+      "title": "Technology — Техника",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 27 of 33: Technology (Техника) – 22 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Phone → Телефон\n• Mobile phone → Мобильный телефон\n• Computer → Компьютер\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:english-russian:topic-28",
+      "title": "Music and Art — Музыка и искусство",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 28 of 33: Music and Art (Музыка и искусство) – 23 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Music → Музыка\n• Song → Песня\n• Dancing → Танцы\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:english-russian:topic-29",
+      "title": "Polite Phrases — Вежливые слова",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 29 of 33: Polite Phrases (Вежливые слова) – 17 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Please. → Пожалуйста.\n• Thank you! → Спасибо!\n• Thank you very much! → Большое спасибо!\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:english-russian:topic-30",
+      "title": "Review and Recap — Повторение",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 30 of 33: Review and Recap (Повторение) – 11 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Well done! → Молодец!\n• You are learning a new language! → Ты учишь новый язык!\n• Let's practise! → Давай потренируемся!\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:english-russian:topic-31",
+      "title": "Winter Is Here! — Зима уже здесь!",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 31 of 33: Winter Is Here! (Зима уже здесь!) – 24 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• Winter is here! → Зима уже наступила!\n• It's cold outside. → На улице холодно.\n• It's snowing. → Идёт снег.\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:english-russian:topic-32",
+      "title": "At the Christmas Market — На рождественской ярмарке",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 32 of 33: At the Christmas Market (На рождественской ярмарке) – 23 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• A Christmas market → Рождественская ярмарка\n• We're going to the Christmas market. → Мы идём на рождественскую ярмарку.\n• Look at the lights! → Посмотри на огоньки!\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:english-russian:topic-33",
+      "title": "On the Slopes — На горнолыжном склоне",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Topic 33 of 33: On the Slopes (На горнолыжном склоне) – 35 phrases.\n\nYou hear a word or sentence in English. Say it in Russian during the pause, before you hear the answer. Each Russian phrase is played twice: listen and repeat.\n\nExamples from this episode:\n• On the Slopes → На горнолыжном склоне\n• My skis need waxing. → Мои лыжи нужно смазать.\n• Can you sharpen the edges too? → Можете ещё заточить канты?\n\nTip: listen again until you can answer before the recorded voice.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:en:ru:chapter-01",
+      "title": "The Magical Radio: The Old Table — Старый стол",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Chapter 1 of 8 in \"The Magical Radio\" (Волшебное радио). Two siblings find an old wooden radio at a flea market. Suddenly it starts to hum, and a golden inscription shows that the radio is meant for them.\n\nHow the episode works:\n1. Listen to the whole chapter in Russian. You don't need to understand everything.\n2. Practise words and expressions from the chapter: an English prompt, a pause, then the answer in Russian.\n3. Listen to the chapter again and see how much you can understand.\n\nA chime separates the sections. Listen in order, starting with chapter 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:en:ru:chapter-02",
+      "title": "The Magical Radio: A Voice from the Radio — Голос из радио",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Chapter 2 of 8 in \"The Magical Radio\" (Волшебное радио). At home, the children press the blue button. A little cloud smelling of cinnamon floats out of the radio, and a cheerful voice tells them about a mouse with an important key.\n\nHow the episode works:\n1. Listen to the whole chapter in Russian. You don't need to understand everything.\n2. Practise words and expressions from the chapter: an English prompt, a pause, then the answer in Russian.\n3. Listen to the chapter again and see how much you can understand.\n\nA chime separates the sections. Listen in order, starting with chapter 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:en:ru:chapter-03",
+      "title": "The Magical Radio: A Mouse under the Tree — Мышка под деревом",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Chapter 3 of 8 in \"The Magical Radio\" (Волшебное радио). With a torch, some cheese and the radio, the siblings head to the old tree. A little mouse agrees to a trade, and a small door is hidden between the roots.\n\nHow the episode works:\n1. Listen to the whole chapter in Russian. You don't need to understand everything.\n2. Practise words and expressions from the chapter: an English prompt, a pause, then the answer in Russian.\n3. Listen to the chapter again and see how much you can understand.\n\nA chime separates the sections. Listen in order, starting with chapter 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:en:ru:chapter-04",
+      "title": "The Magical Radio: Down the Stairs — Лестница вниз",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Chapter 4 of 8 in \"The Magical Radio\" (Волшебное радио). The silver key opens the door. Stone steps lead down to a library full of flying books, with glowing flowers growing on the walls.\n\nHow the episode works:\n1. Listen to the whole chapter in Russian. You don't need to understand everything.\n2. Practise words and expressions from the chapter: an English prompt, a pause, then the answer in Russian.\n3. Listen to the chapter again and see how much you can understand.\n\nA chime separates the sections. Listen in order, starting with chapter 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:en:ru:chapter-05",
+      "title": "The Magical Radio: The Flying Book — Летающая книга",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Chapter 5 of 8 in \"The Magical Radio\" (Волшебное радио). A golden book lands on one of the children's shoulders, and the radio reveals a spell that can mend broken things.\n\nHow the episode works:\n1. Listen to the whole chapter in Russian. You don't need to understand everything.\n2. Practise words and expressions from the chapter: an English prompt, a pause, then the answer in Russian.\n3. Listen to the chapter again and see how much you can understand.\n\nA chime separates the sections. Listen in order, starting with chapter 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:en:ru:chapter-06",
+      "title": "The Magical Radio: The First Spell — Первое заклинание",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Chapter 6 of 8 in \"The Magical Radio\" (Волшебное радио). It's time to try the spell on a broken compass. Will it work? And who is waiting behind the green door?\n\nHow the episode works:\n1. Listen to the whole chapter in Russian. You don't need to understand everything.\n2. Practise words and expressions from the chapter: an English prompt, a pause, then the answer in Russian.\n3. Listen to the chapter again and see how much you can understand.\n\nA chime separates the sections. Listen in order, starting with chapter 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:en:ru:chapter-07",
+      "title": "The Magical Radio: The Golden Bird — Золотая птица",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Chapter 7 of 8 in \"The Magical Radio\" (Волшебное радио). Behind the door lies an underground garden. A golden bird ticks like a clock instead of singing. A stone is missing from its wing, and the radio has a secret.\n\nHow the episode works:\n1. Listen to the whole chapter in Russian. You don't need to understand everything.\n2. Practise words and expressions from the chapter: an English prompt, a pause, then the answer in Russian.\n3. Listen to the chapter again and see how much you can understand.\n\nA chime separates the sections. Listen in order, starting with chapter 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:en:ru:chapter-08",
+      "title": "The Magical Radio: The Grand Concert — Большой концерт",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Chapter 8 of 8 in \"The Magical Radio\" (Волшебное радио). The finale! Can the siblings mend the golden bird? The story ends with singing, dancing butterflies and the promise of another adventure.\n\nHow the episode works:\n1. Listen to the whole chapter in Russian. You don't need to understand everything.\n2. Practise words and expressions from the chapter: an English prompt, a pause, then the answer in Russian.\n3. Listen to the chapter again and see how much you can understand.\n\nA chime separates the sections. Listen in order, starting with chapter 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Practice",
+    "2": "The Magical Radio"
+  },
+  "title": "Repeto.stream – I learn Russian",
+  "description": "Learn Russian by listening and speaking, with English prompts to guide you. Repeto.stream is an audio course for beginners of all ages: children, parents, grandparents and anyone who wants to start learning Russian. No previous knowledge or textbook is needed.\n\nHow it works: you hear a word or sentence in English, then have a pause to say it in Russian. Next, you hear the answer twice, with time to repeat it and practise the pronunciation.\n\nWhat's included:\n• Phrases: 33 short topics, from greetings and numbers to food, feelings and everyday situations.\n• Story: \"The Magical Radio\" (Волшебное радио), one chapter per episode. Listen to the chapter in Russian, practise its vocabulary, then listen to the chapter again.\n• More stories are on the way. Follow the podcast to hear new episodes.\n\nHow to use the course:\n• Start with the first phrase episode and listen in order.\n• Answer out loud during each pause. Try to recall the words yourself.\n• Replay an episode until you can answer before the recorded voice.\n• Listening in the background can help you get used to the sounds and rhythm of the language. Practise actively too, by repeating and answering during the pauses.\n\nEnjoy this format? Repeto.stream is also available in other languages, with the same familiar structure. Search for Repeto.stream in your podcast app.\n\nGet in touch! Suggestions for new languages, corrections and story ideas are welcome: repeto.stream@gmail.com\n\nVoices are AI-generated (Microsoft Azure)."
+}

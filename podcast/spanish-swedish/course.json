@@ -1,0 +1,392 @@
+{
+  "language": "es",
+  "source_language": "es",
+  "target_language": "sv",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:spanish-swedish:topic-01",
+      "title": "Saludos — Hälsningar",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 1 de 33: Saludos (Hälsningar) – 36 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Hola! → Hej!\n• ¡Buenos días! → God morgon!\n• ¡Buenas tardes! → God eftermiddag!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-02",
+      "title": "Números — Tal",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 2 de 33: Números (Tal) – 35 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Uno → Ett\n• Dos → Två\n• Tres → Tre\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-03",
+      "title": "Colores — Färger",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 3 de 33: Colores (Färger) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Rojo → Röd\n• Azul → Blå\n• Amarillo → Gul\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-04",
+      "title": "Animales — Djur",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 4 de 33: Animales (Djur) – 42 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Perro → Hund\n• Gato → Katt\n• Pájaro → Fågel\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-05",
+      "title": "Familia — Familj",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 5 de 33: Familia (Familj) – 26 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Mamá → Mamma\n• Papá → Pappa\n• Hermana → Syster\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-06",
+      "title": "Comida — Mat",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 6 de 33: Comida (Mat) – 49 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Pan → Bröd\n• Leche → Mjölk\n• Huevo → Ägg\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-07",
+      "title": "Cuerpo — Kroppen",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 7 de 33: Cuerpo (Kroppen) – 37 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Cabeza → Huvud\n• Pelo → Hår\n• Ojo → Öga\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-08",
+      "title": "Ropa — Kläder",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 8 de 33: Ropa (Kläder) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Jersey → Tröja\n• Camiseta → T-shirt\n• Camisa → Skjorta\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-09",
+      "title": "En casa — Hemma",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 9 de 33: En casa (Hemma) – 38 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Casa → Hus\n• Piso → Lägenhet\n• Habitación → Rum\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-10",
+      "title": "Colegio — Skolan",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 10 de 33: Colegio (Skolan) – 41 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Colegio → Skola\n• Aula → Klassrum\n• Profesor → Lärare\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-11",
+      "title": "El tiempo — Väder",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 11 de 33: El tiempo (Väder) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Tiempo → Väder\n• Sol → Sol\n• Lluvia → Regn\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-12",
+      "title": "Estaciones del año — Årstider",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 12 de 33: Estaciones del año (Årstider) – 18 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Primavera → Vår\n• Verano → Sommar\n• Otoño → Höst\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-13",
+      "title": "Días y horas — Dagar och tid",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 13 de 33: Días y horas (Dagar och tid) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Lunes → Måndag\n• Martes → Tisdag\n• Miércoles → Onsdag\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-14",
+      "title": "Juguetes y juegos — Leksaker och lek",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 14 de 33: Juguetes y juegos (Leksaker och lek) – 34 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Juguete → Leksak\n• Pelota → Boll\n• Muñeca → Docka\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-15",
+      "title": "Deportes y actividades — Sport och aktiviteter",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 15 de 33: Deportes y actividades (Sport och aktiviteter) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Fútbol → Fotboll\n• Natación → Simning\n• Ciclismo → Cykling\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-16",
+      "title": "Quiero y necesito — Jag vill ha och jag behöver",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 16 de 33: Quiero y necesito (Jag vill ha och jag behöver) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Quiero salir a la calle. → Jag vill gå ut.\n• Quiero una pelota. → Jag vill ha en boll.\n• Quiero comer. → Jag vill äta.\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-17",
+      "title": "¿Dónde está? — Var är?",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 17 de 33: ¿Dónde está? (Var är?) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¿Dónde está el osito de peluche? → Var är nallen?\n• ¿Dónde está mi móvil? → Var är min mobil?\n• ¿Dónde está mi bolsa? → Var är min väska?\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-18",
+      "title": "Sentimientos y emociones — Känslor",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 18 de 33: Sentimientos y emociones (Känslor) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Contento → Glad\n• Triste → Ledsen\n• Enfadado → Arg\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-19",
+      "title": "Medios de transporte — Färdmedel",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 19 de 33: Medios de transporte (Färdmedel) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Coche → Bil\n• Autobús → Buss\n• Tren → Tåg\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-20",
+      "title": "Naturaleza — Naturen",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 20 de 33: Naturaleza (Naturen) – 27 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Bosque → Skog\n• Mar → Hav\n• Lago → Sjö\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-21",
+      "title": "Fiestas y celebraciones — Högtider och firande",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 21 de 33: Fiestas y celebraciones (Högtider och firande) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Cumpleaños → Födelsedag\n• ¡Feliz cumpleaños! → Grattis på födelsedagen!\n• Navidad → Jul\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-22",
+      "title": "Rutina diaria — Vardagsrutiner",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 22 de 33: Rutina diaria (Vardagsrutiner) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Despertarse → Vakna\n• Levantarse → Stiga upp\n• Lavarse los dientes → Borsta tänderna\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-23",
+      "title": "Preguntas y peticiones — Fråga och be om hjälp",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 23 de 33: Preguntas y peticiones (Fråga och be om hjälp) – 26 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¿Puedes ayudarme? → Kan du hjälpa mig?\n• ¡Socorro! → Hjälp!\n• ¡Por favor! → Snälla!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-24",
+      "title": "Contrarios — Motsatser",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 24 de 33: Contrarios (Motsatser) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Grande → Stor\n• Pequeño → Liten\n• Largo → Lång\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-25",
+      "title": "Acciones y verbos — Handlingar och verb",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 25 de 33: Acciones y verbos (Handlingar och verb) – 41 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Andar → Gå\n• Correr → Springa\n• Saltar → Hoppa\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-26",
+      "title": "Lugares de la ciudad — Platser i staden",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 26 de 33: Lugares de la ciudad (Platser i staden) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Parque → Park\n• Parque infantil → Lekplats\n• Tienda → Affär\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-27",
+      "title": "Tecnología — Teknik",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 27 de 33: Tecnología (Teknik) – 22 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Teléfono → Telefon\n• Teléfono móvil → Mobiltelefon\n• Ordenador → Dator\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-28",
+      "title": "Música y arte — Musik och konst",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 28 de 33: Música y arte (Musik och konst) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Música → Musik\n• Canción → Sång\n• Baile → Dans\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-29",
+      "title": "Expresiones de cortesía — Artiga fraser",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 29 de 33: Expresiones de cortesía (Artiga fraser) – 17 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Por favor. → Snälla.\n• ¡Gracias! → Tack!\n• ¡Muchas gracias! → Tack så mycket!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-30",
+      "title": "Repaso — Repetition",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 30 de 33: Repaso (Repetition) – 11 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Bien hecho! → Bra gjort!\n• ¡Estás aprendiendo un idioma nuevo! → Du lär dig ett nytt språk!\n• ¡Vamos a practicar! → Nu övar vi!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-31",
+      "title": "¡Ya está aquí el invierno! — Nu är vintern här!",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 31 de 33: ¡Ya está aquí el invierno! (Nu är vintern här!) – 24 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Ya está aquí el invierno! → Nu är vintern här!\n• Hace frío fuera. → Det är kallt ute.\n• Está nevando. → Det snöar.\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-32",
+      "title": "En el mercado de Navidad — På julmarknaden",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 32 de 33: En el mercado de Navidad (På julmarknaden) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• El mercado de Navidad → En julmarknad\n• Vamos al mercado de Navidad. → Vi går till julmarknaden.\n• ¡Mira las luces! → Titta på ljusen!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:spanish-swedish:topic-33",
+      "title": "En las pistas de esquí — I skidbacken",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 33 de 33: En las pistas de esquí (I skidbacken) – 35 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• En las pistas de esquí → I skidbacken\n• Hay que encerar mis esquís. → Mina skidor behöver vallas.\n• ¿Me puede afilar los cantos también? → Kan du slipa kanterna också?\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:es:sv:chapter-01",
+      "title": "La radio mágica: La mesa vieja — Det gamla bordet",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 1 de 8 del cuento «La radio mágica» (Den magiska radion). Dos hermanos encuentran una vieja radio de madera en un mercadillo. De repente, la radio zumba y aparece un mensaje dorado dirigido a ellos.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:es:sv:chapter-02",
+      "title": "La radio mágica: Una voz en la radio — En röst ur radion",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 2 de 8 del cuento «La radio mágica» (Den magiska radion). En casa, los niños pulsan el botón azul. De la radio sale una nubecita que huele a canela y una voz alegre les habla de un ratón que tiene una llave importante.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:es:sv:chapter-03",
+      "title": "La radio mágica: Un ratón debajo del árbol — En mus under trädet",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 3 de 8 del cuento «La radio mágica» (Den magiska radion). Con una linterna, queso y la radio, los hermanos se acercan al árbol viejo. Un ratoncito les da una llave a cambio del queso y entre las raíces descubren una puerta pequeña.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:es:sv:chapter-04",
+      "title": "La radio mágica: Escaleras abajo — Trappan ner",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 4 de 8 del cuento «La radio mágica» (Den magiska radion). La llave de plata abre la puerta. Unas escaleras de piedra conducen a una biblioteca con libros voladores y flores luminosas en las paredes.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:es:sv:chapter-05",
+      "title": "La radio mágica: El libro volador — Den flygande boken",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 5 de 8 del cuento «La radio mágica» (Den magiska radion). Un libro dorado aterriza en el hombro de la niña y la radio revela un hechizo que arregla las cosas rotas.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:es:sv:chapter-06",
+      "title": "La radio mágica: El primer hechizo — Den första trollformeln",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 6 de 8 del cuento «La radio mágica» (Den magiska radion). Es hora de probar el hechizo en una brújula rota. ¿Funcionará? ¿Y quién espera detrás de la puerta verde?\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:es:sv:chapter-07",
+      "title": "La radio mágica: El pájaro dorado — Den gyllene fågeln",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 7 de 8 del cuento «La radio mágica» (Den magiska radion). Detrás de la puerta hay un jardín subterráneo. Un pájaro dorado hace tictac como un reloj en lugar de cantar; le falta una piedrecita en un ala y la radio guarda un secreto.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:es:sv:chapter-08",
+      "title": "La radio mágica: El gran concierto — Den stora konserten",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 8 de 8 del cuento «La radio mágica» (Den magiska radion). ¡El final! ¿Conseguirán los hermanos arreglar al pájaro dorado? La historia termina con cantos, mariposas que bailan y la promesa de una nueva aventura.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Práctica",
+    "2": "La radio mágica"
+  },
+  "title": "Repeto.stream – Aprendo sueco",
+  "description": "Aprende sueco escuchando y hablando, con indicaciones en español. Repeto.stream es un curso de audio para principiantes de todas las edades: niños, padres, abuelos y cualquiera que quiera empezar a aprender sueco. No necesitas conocimientos previos ni libro de texto.\n\nCómo funciona: oyes una palabra o una frase en español y tienes una pausa para decirla en sueco. Después oyes la respuesta dos veces, con tiempo para repetirla y practicar la pronunciación.\n\nQué incluye:\n• Frases: 33 temas cortos, desde saludos y números hasta comida, emociones y situaciones cotidianas.\n• Cuento «La radio mágica» (Den magiska radion): un capítulo en cada episodio. Escucha el capítulo en sueco, practica su vocabulario y vuelve a escuchar el capítulo.\n• Hay más cuentos en camino. Sigue el pódcast para no perderte los nuevos episodios.\n\nCómo usar el curso:\n• Empieza por el primer episodio de frases y escucha en orden.\n• Responde en voz alta en cada pausa. Intenta recordar las palabras tú solo.\n• Vuelve a escuchar un episodio hasta que respondas antes que la voz grabada.\n• Escuchar de fondo te ayuda a acostumbrarte a los sonidos y al ritmo del idioma. Practica también de forma activa: repite y responde en las pausas.\n\n¿Te gusta este formato? Repeto.stream también está disponible en otros idiomas, con la misma estructura. Busca Repeto.stream en tu aplicación de pódcasts.\n\n¡Escríbenos! Las sugerencias de nuevos idiomas, correcciones e ideas para cuentos son bienvenidas: repeto.stream@gmail.com\n\nLas voces están generadas con IA (Microsoft Azure)."
+}

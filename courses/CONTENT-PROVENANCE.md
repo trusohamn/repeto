@@ -20,3 +20,13 @@ or generated for Repeto.
 On 11 December 2026, the project owner confirmed that the Russian–Polish,
 Russian–English and Russian–French covers were created for Repeto and may
 be reused for these courses.
+
+On 12 December 2026, the project owner confirmed that the English–Russian
+and Spanish–Swedish, Spanish–Polish, Spanish–Russian, Spanish–German and
+Spanish–French covers were created for Repeto and may be reused.
+
+For the German-source and French-source expansion, the owner requested
+simple original covers using Repeto's existing design. Twelve new covers
+were drawn from geometric shapes and typography, using the site's navy,
+cream, coral and teal palette, with explicit source-to-target labels.
+No third-party illustrations or photographs were used.

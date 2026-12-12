@@ -1,0 +1,392 @@
+{
+  "language": "es",
+  "source_language": "es",
+  "target_language": "de",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:spanish-german:topic-01",
+      "title": "Saludos — Begrüßungen",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 1 de 33: Saludos (Begrüßungen) – 36 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Hola! → Hallo!\n• ¡Buenos días! → Guten Morgen!\n• ¡Buenas tardes! → Guten Tag!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:spanish-german:topic-02",
+      "title": "Números — Zahlen",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 2 de 33: Números (Zahlen) – 35 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Uno → Eins\n• Dos → Zwei\n• Tres → Drei\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:spanish-german:topic-03",
+      "title": "Colores — Farben",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 3 de 33: Colores (Farben) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Rojo → Rot\n• Azul → Blau\n• Amarillo → Gelb\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:spanish-german:topic-04",
+      "title": "Animales — Tiere",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 4 de 33: Animales (Tiere) – 42 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Perro → Hund\n• Gato → Katze\n• Pájaro → Vogel\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:spanish-german:topic-05",
+      "title": "Familia — Familie",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 5 de 33: Familia (Familie) – 26 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Mamá → Mama\n• Papá → Papa\n• Hermana → Schwester\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:spanish-german:topic-06",
+      "title": "Comida — Essen",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 6 de 33: Comida (Essen) – 49 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Pan → Brot\n• Leche → Milch\n• Huevo → Ei\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:spanish-german:topic-07",
+      "title": "Cuerpo — Körper",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 7 de 33: Cuerpo (Körper) – 37 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Cabeza → Kopf\n• Pelo → Haare\n• Ojo → Auge\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:spanish-german:topic-08",
+      "title": "Ropa — Kleidung",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 8 de 33: Ropa (Kleidung) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Jersey → Pullover\n• Camiseta → T-Shirt\n• Camisa → Hemd\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:spanish-german:topic-09",
+      "title": "En casa — Zu Hause",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 9 de 33: En casa (Zu Hause) – 38 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Casa → Haus\n• Piso → Wohnung\n• Habitación → Zimmer\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:spanish-german:topic-10",
+      "title": "Colegio — Schule",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 10 de 33: Colegio (Schule) – 41 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Colegio → Schule\n• Aula → Klassenzimmer\n• Profesor → Lehrer\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:spanish-german:topic-11",
+      "title": "El tiempo — Wetter",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 11 de 33: El tiempo (Wetter) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Tiempo → Wetter\n• Sol → Sonne\n• Lluvia → Regen\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:spanish-german:topic-12",
+      "title": "Estaciones del año — Jahreszeiten",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 12 de 33: Estaciones del año (Jahreszeiten) – 18 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Primavera → Frühling\n• Verano → Sommer\n• Otoño → Herbst\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:spanish-german:topic-13",
+      "title": "Días y horas — Tage und Zeit",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 13 de 33: Días y horas (Tage und Zeit) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Lunes → Montag\n• Martes → Dienstag\n• Miércoles → Mittwoch\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:spanish-german:topic-14",
+      "title": "Juguetes y juegos — Spielzeug und Spiele",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 14 de 33: Juguetes y juegos (Spielzeug und Spiele) – 34 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Juguete → Spielzeug\n• Pelota → Ball\n• Muñeca → Puppe\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:spanish-german:topic-15",
+      "title": "Deportes y actividades — Sport und Aktivitäten",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 15 de 33: Deportes y actividades (Sport und Aktivitäten) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Fútbol → Fußball\n• Natación → Schwimmen\n• Ciclismo → Radfahren\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:spanish-german:topic-16",
+      "title": "Quiero y necesito — Ich will und ich brauche",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 16 de 33: Quiero y necesito (Ich will und ich brauche) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Quiero salir a la calle. → Ich will nach draußen gehen.\n• Quiero una pelota. → Ich will einen Ball.\n• Quiero comer. → Ich will essen.\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:spanish-german:topic-17",
+      "title": "¿Dónde está? — Wo ist es?",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 17 de 33: ¿Dónde está? (Wo ist es?) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¿Dónde está el osito de peluche? → Wo ist der Teddybär?\n• ¿Dónde está mi móvil? → Wo ist mein Handy?\n• ¿Dónde está mi bolsa? → Wo ist meine Tasche?\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:spanish-german:topic-18",
+      "title": "Sentimientos y emociones — Gefühle",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 18 de 33: Sentimientos y emociones (Gefühle) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Contento → fröhlich\n• Triste → traurig\n• Enfadado → wütend\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:spanish-german:topic-19",
+      "title": "Medios de transporte — Verkehrsmittel",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 19 de 33: Medios de transporte (Verkehrsmittel) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Coche → Auto\n• Autobús → Bus\n• Tren → Zug\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:spanish-german:topic-20",
+      "title": "Naturaleza — Natur",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 20 de 33: Naturaleza (Natur) – 27 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Bosque → Wald\n• Mar → Meer\n• Lago → See\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:spanish-german:topic-21",
+      "title": "Fiestas y celebraciones — Feiertage und Feste",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 21 de 33: Fiestas y celebraciones (Feiertage und Feste) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Cumpleaños → Geburtstag\n• ¡Feliz cumpleaños! → Alles Gute zum Geburtstag!\n• Navidad → Weihnachten\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:spanish-german:topic-22",
+      "title": "Rutina diaria — Tagesablauf",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 22 de 33: Rutina diaria (Tagesablauf) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Despertarse → aufwachen\n• Levantarse → aufstehen\n• Lavarse los dientes → sich die Zähne putzen\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:spanish-german:topic-23",
+      "title": "Preguntas y peticiones — Fragen und Bitten",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 23 de 33: Preguntas y peticiones (Fragen und Bitten) – 26 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¿Puedes ayudarme? → Kannst du mir helfen?\n• ¡Socorro! → Hilfe!\n• ¡Por favor! → Bitte!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:spanish-german:topic-24",
+      "title": "Contrarios — Gegensätze",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 24 de 33: Contrarios (Gegensätze) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Grande → groß\n• Pequeño → klein\n• Largo → lang\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:spanish-german:topic-25",
+      "title": "Acciones y verbos — Handlungen und Verben",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 25 de 33: Acciones y verbos (Handlungen und Verben) – 41 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Andar → gehen\n• Correr → laufen\n• Saltar → springen\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:spanish-german:topic-26",
+      "title": "Lugares de la ciudad — Orte in der Stadt",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 26 de 33: Lugares de la ciudad (Orte in der Stadt) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Parque → der Park\n• Parque infantil → der Spielplatz\n• Tienda → der Laden\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:spanish-german:topic-27",
+      "title": "Tecnología — Technik",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 27 de 33: Tecnología (Technik) – 22 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Teléfono → das Telefon\n• Teléfono móvil → das Handy\n• Ordenador → der Computer\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:spanish-german:topic-28",
+      "title": "Música y arte — Musik und Kunst",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 28 de 33: Música y arte (Musik und Kunst) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Música → die Musik\n• Canción → das Lied\n• Baile → das Tanzen\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:spanish-german:topic-29",
+      "title": "Expresiones de cortesía — Höfliche Ausdrücke",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 29 de 33: Expresiones de cortesía (Höfliche Ausdrücke) – 17 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Por favor. → Bitte.\n• ¡Gracias! → Danke!\n• ¡Muchas gracias! → Vielen Dank!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:spanish-german:topic-30",
+      "title": "Repaso — Wiederholung",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 30 de 33: Repaso (Wiederholung) – 11 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Bien hecho! → Gut gemacht!\n• ¡Estás aprendiendo un idioma nuevo! → Du lernst eine neue Sprache!\n• ¡Vamos a practicar! → Lass uns üben!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:spanish-german:topic-31",
+      "title": "¡Ya está aquí el invierno! — Der Winter ist da!",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 31 de 33: ¡Ya está aquí el invierno! (Der Winter ist da!) – 24 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Ya está aquí el invierno! → Der Winter ist da!\n• Hace frío fuera. → Draußen ist es kalt.\n• Está nevando. → Es schneit.\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:spanish-german:topic-32",
+      "title": "En el mercado de Navidad — Auf dem Weihnachtsmarkt",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 32 de 33: En el mercado de Navidad (Auf dem Weihnachtsmarkt) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• El mercado de Navidad → Ein Weihnachtsmarkt\n• Vamos al mercado de Navidad. → Wir gehen zum Weihnachtsmarkt.\n• ¡Mira las luces! → Schau dir die Lichter an!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:spanish-german:topic-33",
+      "title": "En las pistas de esquí — Auf der Skipiste",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 33 de 33: En las pistas de esquí (Auf der Skipiste) – 35 frases.\n\nOyes una palabra o una frase en español. Dila en alemán durante la pausa, antes de oír la respuesta. Cada frase en alemán suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• En las pistas de esquí → Auf der Skipiste\n• Hay que encerar mis esquís. → Meine Skier müssen gewachst werden.\n• ¿Me puede afilar los cantos también? → Können Sie auch die Kanten schleifen?\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:es:de:chapter-01",
+      "title": "La radio mágica: La mesa vieja — Der alte Tisch",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 1 de 8 del cuento «La radio mágica» (Das magische Radio). Dos hermanos encuentran una vieja radio de madera en un mercadillo. De repente, la radio zumba y aparece un mensaje dorado dirigido a ellos.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en alemán. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en alemán.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:es:de:chapter-02",
+      "title": "La radio mágica: Una voz en la radio — Eine Stimme aus dem Radio",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 2 de 8 del cuento «La radio mágica» (Das magische Radio). En casa, los niños pulsan el botón azul. De la radio sale una nubecita que huele a canela y una voz alegre les habla de un ratón que tiene una llave importante.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en alemán. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en alemán.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:es:de:chapter-03",
+      "title": "La radio mágica: Un ratón debajo del árbol — Die Maus unter dem Baum",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 3 de 8 del cuento «La radio mágica» (Das magische Radio). Con una linterna, queso y la radio, los hermanos se acercan al árbol viejo. Un ratoncito les da una llave a cambio del queso y entre las raíces descubren una puerta pequeña.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en alemán. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en alemán.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:es:de:chapter-04",
+      "title": "La radio mágica: Escaleras abajo — Die Treppe hinunter",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 4 de 8 del cuento «La radio mágica» (Das magische Radio). La llave de plata abre la puerta. Unas escaleras de piedra conducen a una biblioteca con libros voladores y flores luminosas en las paredes.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en alemán. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en alemán.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:es:de:chapter-05",
+      "title": "La radio mágica: El libro volador — Das fliegende Buch",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 5 de 8 del cuento «La radio mágica» (Das magische Radio). Un libro dorado aterriza en el hombro de la niña y la radio revela un hechizo que arregla las cosas rotas.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en alemán. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en alemán.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:es:de:chapter-06",
+      "title": "La radio mágica: El primer hechizo — Der erste Zauberspruch",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 6 de 8 del cuento «La radio mágica» (Das magische Radio). Es hora de probar el hechizo en una brújula rota. ¿Funcionará? ¿Y quién espera detrás de la puerta verde?\n\nCómo es el episodio:\n1. Escucha el capítulo completo en alemán. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en alemán.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:es:de:chapter-07",
+      "title": "La radio mágica: El pájaro dorado — Der goldene Vogel",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 7 de 8 del cuento «La radio mágica» (Das magische Radio). Detrás de la puerta hay un jardín subterráneo. Un pájaro dorado hace tictac como un reloj en lugar de cantar; le falta una piedrecita en un ala y la radio guarda un secreto.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en alemán. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en alemán.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:es:de:chapter-08",
+      "title": "La radio mágica: El gran concierto — Das große Konzert",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 8 de 8 del cuento «La radio mágica» (Das magische Radio). ¡El final! ¿Conseguirán los hermanos arreglar al pájaro dorado? La historia termina con cantos, mariposas que bailan y la promesa de una nueva aventura.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en alemán. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en alemán.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Práctica",
+    "2": "La radio mágica"
+  },
+  "title": "Repeto.stream – Aprendo alemán",
+  "description": "Aprende alemán escuchando y hablando, con indicaciones en español. Repeto.stream es un curso de audio para principiantes de todas las edades: niños, padres, abuelos y cualquiera que quiera empezar a aprender alemán. No necesitas conocimientos previos ni libro de texto.\n\nCómo funciona: oyes una palabra o una frase en español y tienes una pausa para decirla en alemán. Después oyes la respuesta dos veces, con tiempo para repetirla y practicar la pronunciación.\n\nQué incluye:\n• Frases: 33 temas cortos, desde saludos y números hasta comida, emociones y situaciones cotidianas.\n• Cuento «La radio mágica» (Das magische Radio): un capítulo en cada episodio. Escucha el capítulo en alemán, practica su vocabulario y vuelve a escuchar el capítulo.\n• Hay más cuentos en camino. Sigue el pódcast para no perderte los nuevos episodios.\n\nCómo usar el curso:\n• Empieza por el primer episodio de frases y escucha en orden.\n• Responde en voz alta en cada pausa. Intenta recordar las palabras tú solo.\n• Vuelve a escuchar un episodio hasta que respondas antes que la voz grabada.\n• Escuchar de fondo te ayuda a acostumbrarte a los sonidos y al ritmo del idioma. Practica también de forma activa: repite y responde en las pausas.\n\n¿Te gusta este formato? Repeto.stream también está disponible en otros idiomas, con la misma estructura. Busca Repeto.stream en tu aplicación de pódcasts.\n\n¡Escríbenos! Las sugerencias de nuevos idiomas, correcciones e ideas para cuentos son bienvenidas: repeto.stream@gmail.com\n\nLas voces están generadas con IA (Microsoft Azure)."
+}

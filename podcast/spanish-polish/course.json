@@ -1,0 +1,392 @@
+{
+  "language": "es",
+  "source_language": "es",
+  "target_language": "pl",
+  "author": "Repeto.stream",
+  "email": "repeto.stream@gmail.com",
+  "episodes": [
+    {
+      "id": "repeto:spanish-polish:topic-01",
+      "title": "Saludos — Powitania",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 1 de 33: Saludos (Powitania) – 36 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Hola! → Cześć!\n• ¡Buenos días! → Dzień dobry!\n• ¡Buenas tardes! → Dzień dobry!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 1
+    },
+    {
+      "id": "repeto:spanish-polish:topic-02",
+      "title": "Números — Liczby",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 2 de 33: Números (Liczby) – 35 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Uno → Jeden\n• Dos → Dwa\n• Tres → Trzy\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 2
+    },
+    {
+      "id": "repeto:spanish-polish:topic-03",
+      "title": "Colores — Kolory",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 3 de 33: Colores (Kolory) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Rojo → Czerwony\n• Azul → Niebieski\n• Amarillo → Żółty\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 3
+    },
+    {
+      "id": "repeto:spanish-polish:topic-04",
+      "title": "Animales — Zwierzęta",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 4 de 33: Animales (Zwierzęta) – 42 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Perro → Pies\n• Gato → Kot\n• Pájaro → Ptak\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 4
+    },
+    {
+      "id": "repeto:spanish-polish:topic-05",
+      "title": "Familia — Rodzina",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 5 de 33: Familia (Rodzina) – 26 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Mamá → Mama\n• Papá → Tata\n• Hermana → Siostra\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 5
+    },
+    {
+      "id": "repeto:spanish-polish:topic-06",
+      "title": "Comida — Jedzenie",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 6 de 33: Comida (Jedzenie) – 49 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Pan → Chleb\n• Leche → Mleko\n• Huevo → Jajko\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 6
+    },
+    {
+      "id": "repeto:spanish-polish:topic-07",
+      "title": "Cuerpo — Ciało",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 7 de 33: Cuerpo (Ciało) – 37 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Cabeza → Głowa\n• Pelo → Włosy\n• Ojo → Oko\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 7
+    },
+    {
+      "id": "repeto:spanish-polish:topic-08",
+      "title": "Ropa — Ubrania",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 8 de 33: Ropa (Ubrania) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Jersey → Sweter\n• Camiseta → Koszulka\n• Camisa → Koszula\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 8
+    },
+    {
+      "id": "repeto:spanish-polish:topic-09",
+      "title": "En casa — W domu",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 9 de 33: En casa (W domu) – 38 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Casa → Dom\n• Piso → Mieszkanie\n• Habitación → Pokój\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 9
+    },
+    {
+      "id": "repeto:spanish-polish:topic-10",
+      "title": "Colegio — Szkoła",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 10 de 33: Colegio (Szkoła) – 41 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Colegio → Szkoła\n• Aula → Klasa\n• Profesor → Nauczyciel\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 10
+    },
+    {
+      "id": "repeto:spanish-polish:topic-11",
+      "title": "El tiempo — Pogoda",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 11 de 33: El tiempo (Pogoda) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Tiempo → Pogoda\n• Sol → Słońce\n• Lluvia → Deszcz\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 11
+    },
+    {
+      "id": "repeto:spanish-polish:topic-12",
+      "title": "Estaciones del año — Pory roku",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 12 de 33: Estaciones del año (Pory roku) – 18 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Primavera → Wiosna\n• Verano → Lato\n• Otoño → Jesień\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 12
+    },
+    {
+      "id": "repeto:spanish-polish:topic-13",
+      "title": "Días y horas — Dni i czas",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 13 de 33: Días y horas (Dni i czas) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Lunes → Poniedziałek\n• Martes → Wtorek\n• Miércoles → Środa\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 13
+    },
+    {
+      "id": "repeto:spanish-polish:topic-14",
+      "title": "Juguetes y juegos — Zabawki i zabawa",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 14 de 33: Juguetes y juegos (Zabawki i zabawa) – 34 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Juguete → Zabawka\n• Pelota → Piłka\n• Muñeca → Lalka\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 14
+    },
+    {
+      "id": "repeto:spanish-polish:topic-15",
+      "title": "Deportes y actividades — Sport i zajęcia",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 15 de 33: Deportes y actividades (Sport i zajęcia) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Fútbol → Piłka nożna\n• Natación → Pływanie\n• Ciclismo → Jazda na rowerze\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 15
+    },
+    {
+      "id": "repeto:spanish-polish:topic-16",
+      "title": "Quiero y necesito — Chcę i potrzebuję",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 16 de 33: Quiero y necesito (Chcę i potrzebuję) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Quiero salir a la calle. → Chcę wyjść na dwór.\n• Quiero una pelota. → Chcę piłkę.\n• Quiero comer. → Chcę jeść.\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 16
+    },
+    {
+      "id": "repeto:spanish-polish:topic-17",
+      "title": "¿Dónde está? — Gdzie jest?",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 17 de 33: ¿Dónde está? (Gdzie jest?) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¿Dónde está el osito de peluche? → Gdzie jest miś?\n• ¿Dónde está mi móvil? → Gdzie jest mój telefon?\n• ¿Dónde está mi bolsa? → Gdzie jest moja torba?\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 17
+    },
+    {
+      "id": "repeto:spanish-polish:topic-18",
+      "title": "Sentimientos y emociones — Uczucia i emocje",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 18 de 33: Sentimientos y emociones (Uczucia i emocje) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Contento → Wesoły\n• Triste → Smutny\n• Enfadado → Zły\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 18
+    },
+    {
+      "id": "repeto:spanish-polish:topic-19",
+      "title": "Medios de transporte — Środki transportu",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 19 de 33: Medios de transporte (Środki transportu) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Coche → Samochód\n• Autobús → Autobus\n• Tren → Pociąg\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 19
+    },
+    {
+      "id": "repeto:spanish-polish:topic-20",
+      "title": "Naturaleza — Przyroda",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 20 de 33: Naturaleza (Przyroda) – 27 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Bosque → Las\n• Mar → Morze\n• Lago → Jezioro\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 20
+    },
+    {
+      "id": "repeto:spanish-polish:topic-21",
+      "title": "Fiestas y celebraciones — Święta i uroczystości",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 21 de 33: Fiestas y celebraciones (Święta i uroczystości) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Cumpleaños → Urodziny\n• ¡Feliz cumpleaños! → Wszystkiego najlepszego z okazji urodzin!\n• Navidad → Boże Narodzenie\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 21
+    },
+    {
+      "id": "repeto:spanish-polish:topic-22",
+      "title": "Rutina diaria — Codzienne czynności",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 22 de 33: Rutina diaria (Codzienne czynności) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Despertarse → Budzić się\n• Levantarse → Wstawać\n• Lavarse los dientes → Myć zęby\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 22
+    },
+    {
+      "id": "repeto:spanish-polish:topic-23",
+      "title": "Preguntas y peticiones — Pytania i prośby",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 23 de 33: Preguntas y peticiones (Pytania i prośby) – 26 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¿Puedes ayudarme? → Czy możesz mi pomóc?\n• ¡Socorro! → Pomocy!\n• ¡Por favor! → Proszę!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 23
+    },
+    {
+      "id": "repeto:spanish-polish:topic-24",
+      "title": "Contrarios — Przeciwieństwa",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 24 de 33: Contrarios (Przeciwieństwa) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Grande → Duży\n• Pequeño → Mały\n• Largo → Długi\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 24
+    },
+    {
+      "id": "repeto:spanish-polish:topic-25",
+      "title": "Acciones y verbos — Czynności i czasowniki",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 25 de 33: Acciones y verbos (Czynności i czasowniki) – 41 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Andar → Iść\n• Correr → Biegać\n• Saltar → Skakać\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 25
+    },
+    {
+      "id": "repeto:spanish-polish:topic-26",
+      "title": "Lugares de la ciudad — Miejsca w mieście",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 26 de 33: Lugares de la ciudad (Miejsca w mieście) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Parque → Park\n• Parque infantil → Plac zabaw\n• Tienda → Sklep\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 26
+    },
+    {
+      "id": "repeto:spanish-polish:topic-27",
+      "title": "Tecnología — Technologia",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 27 de 33: Tecnología (Technologia) – 22 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Teléfono → Telefon\n• Teléfono móvil → Telefon komórkowy\n• Ordenador → Komputer\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 27
+    },
+    {
+      "id": "repeto:spanish-polish:topic-28",
+      "title": "Música y arte — Muzyka i sztuka",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 28 de 33: Música y arte (Muzyka i sztuka) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Música → Muzyka\n• Canción → Piosenka\n• Baile → Taniec\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 28
+    },
+    {
+      "id": "repeto:spanish-polish:topic-29",
+      "title": "Expresiones de cortesía — Zwroty grzecznościowe",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 29 de 33: Expresiones de cortesía (Zwroty grzecznościowe) – 17 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Por favor. → Proszę.\n• ¡Gracias! → Dziękuję!\n• ¡Muchas gracias! → Bardzo dziękuję!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 29
+    },
+    {
+      "id": "repeto:spanish-polish:topic-30",
+      "title": "Repaso — Powtórka",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 30 de 33: Repaso (Powtórka) – 11 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Bien hecho! → Dobra robota!\n• ¡Estás aprendiendo un idioma nuevo! → Uczysz się nowego języka!\n• ¡Vamos a practicar! → Ćwiczmy!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 30
+    },
+    {
+      "id": "repeto:spanish-polish:topic-31",
+      "title": "¡Ya está aquí el invierno! — Zima już tu jest!",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 31 de 33: ¡Ya está aquí el invierno! (Zima już tu jest!) – 24 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Ya está aquí el invierno! → Zima już tu jest!\n• Hace frío fuera. → Na dworze jest zimno.\n• Está nevando. → Pada śnieg.\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 31
+    },
+    {
+      "id": "repeto:spanish-polish:topic-32",
+      "title": "En el mercado de Navidad — Na jarmarku bożonarodzeniowym",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 32 de 33: En el mercado de Navidad (Na jarmarku bożonarodzeniowym) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• El mercado de Navidad → Jarmark bożonarodzeniowy\n• Vamos al mercado de Navidad. → Idziemy na jarmark bożonarodzeniowy.\n• ¡Mira las luces! → Spójrz na światełka!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 32
+    },
+    {
+      "id": "repeto:spanish-polish:topic-33",
+      "title": "En las pistas de esquí — Na stoku",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Tema 33 de 33: En las pistas de esquí (Na stoku) – 35 frases.\n\nOyes una palabra o una frase en español. Dila en polaco durante la pausa, antes de oír la respuesta. Cada frase en polaco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• En las pistas de esquí → Na stoku\n• Hay que encerar mis esquís. → Moje narty trzeba nasmarować.\n• ¿Me puede afilar los cantos también? → Czy można też naostrzyć krawędzie?\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
+      "season": 1,
+      "episode": 33
+    },
+    {
+      "id": "magical_radio:es:pl:chapter-01",
+      "title": "La radio mágica: La mesa vieja — Stary stół",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 1 de 8 del cuento «La radio mágica» (Magiczne Radio). Dos hermanos encuentran una vieja radio de madera en un mercadillo. De repente, la radio zumba y aparece un mensaje dorado dirigido a ellos.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en polaco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en polaco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 1
+    },
+    {
+      "id": "magical_radio:es:pl:chapter-02",
+      "title": "La radio mágica: Una voz en la radio — Głos z radia",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 2 de 8 del cuento «La radio mágica» (Magiczne Radio). En casa, los niños pulsan el botón azul. De la radio sale una nubecita que huele a canela y una voz alegre les habla de un ratón que tiene una llave importante.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en polaco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en polaco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 2
+    },
+    {
+      "id": "magical_radio:es:pl:chapter-03",
+      "title": "La radio mágica: Un ratón debajo del árbol — Mysz pod drzewem",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 3 de 8 del cuento «La radio mágica» (Magiczne Radio). Con una linterna, queso y la radio, los hermanos se acercan al árbol viejo. Un ratoncito les da una llave a cambio del queso y entre las raíces descubren una puerta pequeña.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en polaco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en polaco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 3
+    },
+    {
+      "id": "magical_radio:es:pl:chapter-04",
+      "title": "La radio mágica: Escaleras abajo — Schody w dół",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 4 de 8 del cuento «La radio mágica» (Magiczne Radio). La llave de plata abre la puerta. Unas escaleras de piedra conducen a una biblioteca con libros voladores y flores luminosas en las paredes.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en polaco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en polaco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 4
+    },
+    {
+      "id": "magical_radio:es:pl:chapter-05",
+      "title": "La radio mágica: El libro volador — Latająca książka",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 5 de 8 del cuento «La radio mágica» (Magiczne Radio). Un libro dorado aterriza en el hombro de la niña y la radio revela un hechizo que arregla las cosas rotas.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en polaco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en polaco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 5
+    },
+    {
+      "id": "magical_radio:es:pl:chapter-06",
+      "title": "La radio mágica: El primer hechizo — Pierwsze zaklęcie",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 6 de 8 del cuento «La radio mágica» (Magiczne Radio). Es hora de probar el hechizo en una brújula rota. ¿Funcionará? ¿Y quién espera detrás de la puerta verde?\n\nCómo es el episodio:\n1. Escucha el capítulo completo en polaco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en polaco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 6
+    },
+    {
+      "id": "magical_radio:es:pl:chapter-07",
+      "title": "La radio mágica: El pájaro dorado — Złoty ptak",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 7 de 8 del cuento «La radio mágica» (Magiczne Radio). Detrás de la puerta hay un jardín subterráneo. Un pájaro dorado hace tictac como un reloj en lugar de cantar; le falta una piedrecita en un ala y la radio guarda un secreto.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en polaco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en polaco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 7
+    },
+    {
+      "id": "magical_radio:es:pl:chapter-08",
+      "title": "La radio mágica: El gran concierto — Wielki koncert",
+      "pending_audio": true,
+      "published": "2026-12-12T08:27:42+00:00",
+      "description": "Capítulo 8 de 8 del cuento «La radio mágica» (Magiczne Radio). ¡El final! ¿Conseguirán los hermanos arreglar al pájaro dorado? La historia termina con cantos, mariposas que bailan y la promesa de una nueva aventura.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en polaco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en polaco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "season": 2,
+      "episode": 8
+    }
+  ],
+  "seasons": {
+    "1": "Práctica",
+    "2": "La radio mágica"
+  },
+  "title": "Repeto.stream – Aprendo polaco",
+  "description": "Aprende polaco escuchando y hablando, con indicaciones en español. Repeto.stream es un curso de audio para principiantes de todas las edades: niños, padres, abuelos y cualquiera que quiera empezar a aprender polaco. No necesitas conocimientos previos ni libro de texto.\n\nCómo funciona: oyes una palabra o una frase en español y tienes una pausa para decirla en polaco. Después oyes la respuesta dos veces, con tiempo para repetirla y practicar la pronunciación.\n\nQué incluye:\n• Frases: 33 temas cortos, desde saludos y números hasta comida, emociones y situaciones cotidianas.\n• Cuento «La radio mágica» (Magiczne Radio): un capítulo en cada episodio. Escucha el capítulo en polaco, practica su vocabulario y vuelve a escuchar el capítulo.\n• Hay más cuentos en camino. Sigue el pódcast para no perderte los nuevos episodios.\n\nCómo usar el curso:\n• Empieza por el primer episodio de frases y escucha en orden.\n• Responde en voz alta en cada pausa. Intenta recordar las palabras tú solo.\n• Vuelve a escuchar un episodio hasta que respondas antes que la voz grabada.\n• Escuchar de fondo te ayuda a acostumbrarte a los sonidos y al ritmo del idioma. Practica también de forma activa: repite y responde en las pausas.\n\n¿Te gusta este formato? Repeto.stream también está disponible en otros idiomas, con la misma estructura. Busca Repeto.stream en tu aplicación de pódcasts.\n\n¡Escríbenos! Las sugerencias de nuevos idiomas, correcciones e ideas para cuentos son bienvenidas: repeto.stream@gmail.com\n\nLas voces están generadas con IA (Microsoft Azure)."
+}
