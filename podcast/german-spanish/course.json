@@ -8,379 +8,502 @@
     {
       "id": "repeto:german-spanish:topic-01",
       "title": "Begrüßungen — Saludos",
-      "pending_audio": true,
+      "file": "practice/01_greetings_de_es_double_2026-12-12_09-10-01.mp3",
+      "duration_ms": 381113,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 1 von 33: Begrüßungen (Saludos) – 36 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Hallo! → ¡Hola!\n• Guten Morgen! → ¡Buenos días!\n• Guten Tag! → ¡Buenas tardes!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2341237,
+      "sha256": "9671d032c49c4e2d2cdfaf86ea6d802c72c478e0048c06bd2e9aacd81470295b"
     },
     {
       "id": "repeto:german-spanish:topic-02",
       "title": "Zahlen — Números",
-      "pending_audio": true,
+      "file": "practice/02_numbers_de_es_double_2026-12-12_09-10-24.mp3",
+      "duration_ms": 350965,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 2 von 33: Zahlen (Números) – 35 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Eins → Uno\n• Zwei → Dos\n• Drei → Tres\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 2
+      "episode": 2,
+      "bytes": 2078402,
+      "sha256": "9ff8d75f1aca76d1f821d6a01bc9e28dfdf56c767d8611f20ab3b2c4e7cdb0b9"
     },
     {
       "id": "repeto:german-spanish:topic-03",
       "title": "Farben — Colores",
-      "pending_audio": true,
+      "file": "practice/03_colors_de_es_double_2026-12-12_09-10-47.mp3",
+      "duration_ms": 314876,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 3 von 33: Farben (Colores) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Rot → Rojo\n• Blau → Azul\n• Gelb → Amarillo\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 3
+      "episode": 3,
+      "bytes": 1960385,
+      "sha256": "19a9ba3612c95f96b257a12d6d10b520853d22bbcabe453476646aadfbf85601"
     },
     {
       "id": "repeto:german-spanish:topic-04",
       "title": "Tiere — Animales",
-      "pending_audio": true,
+      "file": "practice/04_animals_de_es_double_2026-12-12_09-11-05.mp3",
+      "duration_ms": 436614,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 4 von 33: Tiere (Animales) – 42 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Hund → Perro\n• Katze → Gato\n• Vogel → Pájaro\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 4
+      "episode": 4,
+      "bytes": 2636387,
+      "sha256": "489f29b14d0822f35b439985dae0d1ec4e722c2efa657fd9b18089b0c8655884"
     },
     {
       "id": "repeto:german-spanish:topic-05",
       "title": "Familie — Familia",
-      "pending_audio": true,
+      "file": "practice/05_family_de_es_double_2026-12-12_09-11-31.mp3",
+      "duration_ms": 293368,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 5 von 33: Familie (Familia) – 26 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Mama → Mamá\n• Papa → Papá\n• Schwester → Hermana\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1862320,
+      "sha256": "bf39b2b8605faa383a9a55b0816fb334d352f2270db21da84516fd8368dff003"
     },
     {
       "id": "repeto:german-spanish:topic-06",
       "title": "Essen — Comida",
-      "pending_audio": true,
+      "file": "practice/06_food_de_es_double_2026-12-12_09-11-48.mp3",
+      "duration_ms": 501401,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 6 von 33: Essen (Comida) – 49 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Brot → Pan\n• Milch → Leche\n• Ei → Huevo\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 6
+      "episode": 6,
+      "bytes": 2998471,
+      "sha256": "e8ad5e1824a4ce6aa1d155faf2055d931c16be1f216b296016f86ef4ad1965bf"
     },
     {
       "id": "repeto:german-spanish:topic-07",
       "title": "Körper — Cuerpo",
-      "pending_audio": true,
+      "file": "practice/07_body_de_es_double_2026-12-12_09-12-19.mp3",
+      "duration_ms": 388944,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 7 von 33: Körper (Cuerpo) – 37 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Kopf → Cabeza\n• Haare → Pelo\n• Auge → Ojo\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2371026,
+      "sha256": "2c64ddefe74979f8763e46686cfffbf48e961b1a9d550227eda5ce48f704f512"
     },
     {
       "id": "repeto:german-spanish:topic-08",
       "title": "Kleidung — Ropa",
-      "pending_audio": true,
+      "file": "practice/08_clothing_de_es_double_2026-12-12_09-12-42.mp3",
+      "duration_ms": 325608,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 8 von 33: Kleidung (Ropa) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Pullover → Jersey\n• T-Shirt → Camiseta\n• Hemd → Camisa\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 8
+      "episode": 8,
+      "bytes": 2083724,
+      "sha256": "2a80081e40d2db2d79a6cd36f71f16e3e43ae855adf3a68fd22a2cd51e0fc75f"
     },
     {
       "id": "repeto:german-spanish:topic-09",
       "title": "Zu Hause — En casa",
-      "pending_audio": true,
+      "file": "practice/09_home_de_es_double_2026-12-12_09-13-02.mp3",
+      "duration_ms": 398137,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 9 von 33: Zu Hause (En casa) – 38 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Haus → Casa\n• Wohnung → Piso\n• Zimmer → Habitación\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 9
+      "episode": 9,
+      "bytes": 2439545,
+      "sha256": "1167d54c36a066704aa6e08263048a1ccf6ce4ed98800c95907d38a37ea20f88"
     },
     {
       "id": "repeto:german-spanish:topic-10",
       "title": "Schule — Colegio",
-      "pending_audio": true,
+      "file": "practice/10_school_de_es_double_2026-12-12_09-13-26.mp3",
+      "duration_ms": 443918,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 10 von 33: Schule (Colegio) – 41 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Schule → Colegio\n• Klassenzimmer → Aula\n• Lehrer → Profesor\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 10
+      "episode": 10,
+      "bytes": 2759386,
+      "sha256": "91e371a8c41505e27ee63bb66e6424416a4416d74fe8052522a80fe11972991e"
     },
     {
       "id": "repeto:german-spanish:topic-11",
       "title": "Wetter — El tiempo",
-      "pending_audio": true,
+      "file": "practice/11_weather_de_es_double_2026-12-12_09-13-52.mp3",
+      "duration_ms": 261692,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 11 von 33: Wetter (El tiempo) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wetter → Tiempo\n• Sonne → Sol\n• Regen → Lluvia\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 11
+      "episode": 11,
+      "bytes": 1583046,
+      "sha256": "00557a58981bd5da5323aed553d8eac43d5a3790dfcb85e49fff8066319bff66"
     },
     {
       "id": "repeto:german-spanish:topic-12",
       "title": "Jahreszeiten — Estaciones del año",
-      "pending_audio": true,
+      "file": "practice/12_seasons_de_es_double_2026-12-12_09-14-09.mp3",
+      "duration_ms": 213952,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 12 von 33: Jahreszeiten (Estaciones del año) – 18 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Frühling → Primavera\n• Sommer → Verano\n• Herbst → Otoño\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 12
+      "episode": 12,
+      "bytes": 1416045,
+      "sha256": "d02d4c4700a27e8a9b7ba4e176443cac6bf80e457a8e5a9edad6a658067bcc21"
     },
     {
       "id": "repeto:german-spanish:topic-13",
       "title": "Tage und Zeit — Días y horas",
-      "pending_audio": true,
+      "file": "practice/13_days_and_time_de_es_double_2026-12-12_09-14-21.mp3",
+      "duration_ms": 312472,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 13 von 33: Tage und Zeit (Días y horas) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Montag → Lunes\n• Dienstag → Martes\n• Mittwoch → Miércoles\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 13
+      "episode": 13,
+      "bytes": 1959810,
+      "sha256": "6d8f300f3e5d031c6352c1fa25fb0cc16fc64f3b7626e5291d47c9796da999af"
     },
     {
       "id": "repeto:german-spanish:topic-14",
       "title": "Spielzeug und Spiele — Juguetes y juegos",
-      "pending_audio": true,
+      "file": "practice/14_toys_and_play_de_es_double_2026-12-12_09-14-40.mp3",
+      "duration_ms": 374370,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 14 von 33: Spielzeug und Spiele (Juguetes y juegos) – 34 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Spielzeug → Juguete\n• Ball → Pelota\n• Puppe → Muñeca\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 14
+      "episode": 14,
+      "bytes": 2361999,
+      "sha256": "68ec7d476cce6b26a79f40daf92ee2c99e3efe22b52b3f50875720bc4ab433b5"
     },
     {
       "id": "repeto:german-spanish:topic-15",
       "title": "Sport und Aktivitäten — Deportes y actividades",
-      "pending_audio": true,
+      "file": "practice/15_sports_and_activities_de_es_double_2026-12-12_09-15-03.mp3",
+      "duration_ms": 279535,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 15 von 33: Sport und Aktivitäten (Deportes y actividades) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Fußball → Fútbol\n• Schwimmen → Natación\n• Radfahren → Ciclismo\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 15
+      "episode": 15,
+      "bytes": 1763494,
+      "sha256": "aaf39da780574aa2de26bd0f4548536ed2dd5438e1e08cf5eea9f4bff45765a5"
     },
     {
       "id": "repeto:german-spanish:topic-16",
       "title": "Ich will und ich brauche — Quiero y necesito",
-      "pending_audio": true,
+      "file": "practice/16_i_want_i_need_de_es_double_2026-12-12_09-15-19.mp3",
+      "duration_ms": 321639,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 16 von 33: Ich will und ich brauche (Quiero y necesito) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Ich will nach draußen gehen. → Quiero salir a la calle.\n• Ich will einen Ball. → Quiero una pelota.\n• Ich will essen. → Quiero comer.\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 16
+      "episode": 16,
+      "bytes": 2075370,
+      "sha256": "76f47db057dfd198be6dba98d1a6fdc27111503f3b49567044f79eebacbd7394"
     },
     {
       "id": "repeto:german-spanish:topic-17",
       "title": "Wo ist es? — ¿Dónde está?",
-      "pending_audio": true,
+      "file": "practice/17_where_is_de_es_double_2026-12-12_09-15-36.mp3",
+      "duration_ms": 328551,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 17 von 33: Wo ist es? (¿Dónde está?) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wo ist der Teddybär? → ¿Dónde está el osito de peluche?\n• Wo ist mein Handy? → ¿Dónde está mi móvil?\n• Wo ist meine Tasche? → ¿Dónde está mi bolsa?\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 17
+      "episode": 17,
+      "bytes": 2168930,
+      "sha256": "0e182d211aff2613142db20ea16a5568e98d1fa846a99cc0b72d18836cea7301"
     },
     {
       "id": "repeto:german-spanish:topic-18",
       "title": "Gefühle — Sentimientos y emociones",
-      "pending_audio": true,
+      "file": "practice/18_feelings_and_emotions_de_es_double_2026-12-12_09-15-54.mp3",
+      "duration_ms": 317017,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 18 von 33: Gefühle (Sentimientos y emociones) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• fröhlich → Contento\n• traurig → Triste\n• wütend → Enfadado\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 18
+      "episode": 18,
+      "bytes": 2040772,
+      "sha256": "842578c33c374a9a28d3f3876fd709838b235e753cf0adc4d1507bd2ca8bfae3"
     },
     {
       "id": "repeto:german-spanish:topic-19",
       "title": "Verkehrsmittel — Medios de transporte",
-      "pending_audio": true,
+      "file": "practice/19_transport_de_es_double_2026-12-12_09-16-11.mp3",
+      "duration_ms": 277458,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 19 von 33: Verkehrsmittel (Medios de transporte) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Auto → Coche\n• Bus → Autobús\n• Zug → Tren\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 19
+      "episode": 19,
+      "bytes": 1736881,
+      "sha256": "e15e9906b5541cb35406b64caf300490ac77138ab08b46d6a22c175d3cfdc61d"
     },
     {
       "id": "repeto:german-spanish:topic-20",
       "title": "Natur — Naturaleza",
-      "pending_audio": true,
+      "file": "practice/20_nature_de_es_double_2026-12-12_09-16-27.mp3",
+      "duration_ms": 278898,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 20 von 33: Natur (Naturaleza) – 27 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wald → Bosque\n• Meer → Mar\n• See → Lago\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 20
+      "episode": 20,
+      "bytes": 1676451,
+      "sha256": "b427a3bd23113c9ad80c4371cd54118ce7d040ac9af04d9b474af3fd93521c8d"
     },
     {
       "id": "repeto:german-spanish:topic-21",
       "title": "Feiertage und Feste — Fiestas y celebraciones",
-      "pending_audio": true,
+      "file": "practice/21_holidays_and_celebrations_de_es_double_2026-12-12_09-16-44.mp3",
+      "duration_ms": 266355,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 21 von 33: Feiertage und Feste (Fiestas y celebraciones) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Geburtstag → Cumpleaños\n• Alles Gute zum Geburtstag! → ¡Feliz cumpleaños!\n• Weihnachten → Navidad\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 21
+      "episode": 21,
+      "bytes": 1760843,
+      "sha256": "6eee7129a5e77ff313379138557ca628d409bcd109e91c2d652aa51df7d13394"
     },
     {
       "id": "repeto:german-spanish:topic-22",
       "title": "Tagesablauf — Rutina diaria",
-      "pending_audio": true,
+      "file": "practice/22_daily_routine_de_es_double_2026-12-12_09-16-58.mp3",
+      "duration_ms": 330394,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 22 von 33: Tagesablauf (Rutina diaria) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• aufwachen → Despertarse\n• aufstehen → Levantarse\n• sich die Zähne putzen → Lavarse los dientes\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 22
+      "episode": 22,
+      "bytes": 2188650,
+      "sha256": "8449a99eb43e0435b5985a66176dd18f7856787e17be470578212aa9349aa652"
     },
     {
       "id": "repeto:german-spanish:topic-23",
       "title": "Fragen und Bitten — Preguntas y peticiones",
-      "pending_audio": true,
+      "file": "practice/23_asking_and_requests_de_es_double_2026-12-12_09-17-17.mp3",
+      "duration_ms": 279496,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 23 von 33: Fragen und Bitten (Preguntas y peticiones) – 26 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Kannst du mir helfen? → ¿Puedes ayudarme?\n• Hilfe! → ¡Socorro!\n• Bitte! → ¡Por favor!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 23
+      "episode": 23,
+      "bytes": 1739890,
+      "sha256": "2a924bcb9913748c46ce98375b85b15a8f99f26137d4287a5e3f692a0dd0b5ff"
     },
     {
       "id": "repeto:german-spanish:topic-24",
       "title": "Gegensätze — Contrarios",
-      "pending_audio": true,
+      "file": "practice/24_opposites_de_es_double_2026-12-12_09-17-32.mp3",
+      "duration_ms": 292803,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 24 von 33: Gegensätze (Contrarios) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• groß → Grande\n• klein → Pequeño\n• lang → Largo\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 24
+      "episode": 24,
+      "bytes": 1762218,
+      "sha256": "32a84cd8ba173935b7a788151d77a332289b6403a0cd0998ee7151b98c44fda2"
     },
     {
       "id": "repeto:german-spanish:topic-25",
       "title": "Handlungen und Verben — Acciones y verbos",
-      "pending_audio": true,
+      "file": "practice/25_actions_and_verbs_de_es_double_2026-12-12_09-17-49.mp3",
+      "duration_ms": 428810,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 25 von 33: Handlungen und Verben (Acciones y verbos) – 41 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• gehen → Andar\n• laufen → Correr\n• springen → Saltar\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 25
+      "episode": 25,
+      "bytes": 2601321,
+      "sha256": "4dffe8aa0d71606d3567f5d401bfdd49b7e74d77762ba3f3a0dbe54a84dbf543"
     },
     {
       "id": "repeto:german-spanish:topic-26",
       "title": "Orte in der Stadt — Lugares de la ciudad",
-      "pending_audio": true,
+      "file": "practice/26_places_in_town_de_es_double_2026-12-12_09-18-14.mp3",
+      "duration_ms": 260341,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 26 von 33: Orte in der Stadt (Lugares de la ciudad) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• der Park → Parque\n• der Spielplatz → Parque infantil\n• der Laden → Tienda\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 26
+      "episode": 26,
+      "bytes": 1673561,
+      "sha256": "b1060889e29ea609d9965769908b882e8d8c8ef20bd32a2d31473dd7cd7b112c"
     },
     {
       "id": "repeto:german-spanish:topic-27",
       "title": "Technik — Tecnología",
-      "pending_audio": true,
+      "file": "practice/27_technology_de_es_double_2026-12-12_09-18-29.mp3",
+      "duration_ms": 246726,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 27 von 33: Technik (Tecnología) – 22 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• das Telefon → Teléfono\n• das Handy → Teléfono móvil\n• der Computer → Ordenador\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 27
+      "episode": 27,
+      "bytes": 1567798,
+      "sha256": "8878c76cab8a8f59b2ca4d7e098df4e917d082a4e77b1ad5c42259c8c19632d2"
     },
     {
       "id": "repeto:german-spanish:topic-28",
       "title": "Musik und Kunst — Música y arte",
-      "pending_audio": true,
+      "file": "practice/28_music_and_art_de_es_double_2026-12-12_09-18-43.mp3",
+      "duration_ms": 252301,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 28 von 33: Musik und Kunst (Música y arte) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• die Musik → Música\n• das Lied → Canción\n• das Tanzen → Baile\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 28
+      "episode": 28,
+      "bytes": 1574952,
+      "sha256": "7f716501c4888ad572a1aae584a343a074318f2eb46d637e61fc62399b8929a9"
     },
     {
       "id": "repeto:german-spanish:topic-29",
       "title": "Höfliche Ausdrücke — Expresiones de cortesía",
-      "pending_audio": true,
+      "file": "practice/29_polite_phrases_de_es_double_2026-12-12_09-18-57.mp3",
+      "duration_ms": 179200,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 29 von 33: Höfliche Ausdrücke (Expresiones de cortesía) – 17 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Bitte. → Por favor.\n• Danke! → ¡Gracias!\n• Vielen Dank! → ¡Muchas gracias!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 29
+      "episode": 29,
+      "bytes": 1084547,
+      "sha256": "f683897ca7b5be4cbf34841a351e7efc9eb3adf9086d4a757fa214e3f6da1aa5"
     },
     {
       "id": "repeto:german-spanish:topic-30",
       "title": "Wiederholung — Repaso",
-      "pending_audio": true,
+      "file": "practice/30_review_and_recap_de_es_double_2026-12-12_09-19-07.mp3",
+      "duration_ms": 130143,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 30 von 33: Wiederholung (Repaso) – 11 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Gut gemacht! → ¡Bien hecho!\n• Du lernst eine neue Sprache! → ¡Estás aprendiendo un idioma nuevo!\n• Lass uns üben! → ¡Vamos a practicar!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 30
+      "episode": 30,
+      "bytes": 853201,
+      "sha256": "ebcfbc827f2bef5fc30b2ef83f6eb099860987cd3275bc220dec9fc7e7f2771a"
     },
     {
       "id": "repeto:german-spanish:topic-31",
       "title": "Der Winter ist da! — ¡Ya está aquí el invierno!",
-      "pending_audio": true,
+      "file": "practice/31_winter_is_here_de_es_double_2026-12-12_09-19-14.mp3",
+      "duration_ms": 310512,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 31 von 33: Der Winter ist da! (¡Ya está aquí el invierno!) – 24 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Der Winter ist da! → ¡Ya está aquí el invierno!\n• Draußen ist es kalt. → Hace frío fuera.\n• Es schneit. → Está nevando.\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 31
+      "episode": 31,
+      "bytes": 2166957,
+      "sha256": "32fc1537e86a0d0cef9f0f3a0967bb73a668d5ef7c02219746fbfb69c55efd0a"
     },
     {
       "id": "repeto:german-spanish:topic-32",
       "title": "Auf dem Weihnachtsmarkt — En el mercado de Navidad",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_de_es_double_2026-12-12_09-19-26.mp3",
+      "duration_ms": 294278,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 32 von 33: Auf dem Weihnachtsmarkt (En el mercado de Navidad) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Ein Weihnachtsmarkt → El mercado de Navidad\n• Wir gehen zum Weihnachtsmarkt. → Vamos al mercado de Navidad.\n• Schau dir die Lichter an! → ¡Mira las luces!\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 2040827,
+      "sha256": "1163593daa4a824873141b4911632b77c44f1ef28aa2e0457f74850ee91dcff4"
     },
     {
       "id": "repeto:german-spanish:topic-33",
       "title": "Auf der Skipiste — En las pistas de esquí",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_de_es_double_2026-12-12_09-19-39.mp3",
+      "duration_ms": 503867,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 33 von 33: Auf der Skipiste (En las pistas de esquí) – 35 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Spanisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Auf der Skipiste → En las pistas de esquí\n• Meine Skier müssen gewachst werden. → Hay que encerar mis esquís.\n• Können Sie auch die Kanten schleifen? → ¿Me puede afilar los cantos también?\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3745122,
+      "sha256": "c0e66f51d56a6dadb91f8dfd55575afafce7b422c91db3806a99940526038dbf"
     },
     {
       "id": "magical_radio:de:es:chapter-01",
       "title": "Das magische Radio: Der alte Tisch — La mesa vieja",
-      "pending_audio": true,
+      "file": "stories/magical_radio/01_chapter_01_de_es_2026-12-12_09-36-36.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 315043,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 1 von 8 der Geschichte „Das magische Radio“ (La radio mágica). Auf einem Flohmarkt beginnt ein altes Radio plötzlich zu rauschen und zeigt eine goldene Botschaft.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Spanisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Spanisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2126424,
+      "sha256": "0ad54e1175c39487919ad7f16d65129ce3122f81ff9e9c9a4a98b403f78b874f"
     },
     {
       "id": "magical_radio:de:es:chapter-02",
       "title": "Das magische Radio: Eine Stimme aus dem Radio — Una voz en la radio",
-      "pending_audio": true,
+      "file": "stories/magical_radio/02_chapter_02_de_es_2026-12-12_09-36-36.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 275329,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 2 von 8 der Geschichte „Das magische Radio“ (La radio mágica). Eine fröhliche Stimme aus dem Radio erzählt von einer Maus mit einem wichtigen Schlüssel.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Spanisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Spanisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1783079,
+      "sha256": "1ff1154e9a4686dd587a832b117d96c38d81249a2297d434dd0b67721b7e09d7"
     },
     {
       "id": "magical_radio:de:es:chapter-03",
       "title": "Das magische Radio: Die Maus unter dem Baum — Un ratón debajo del árbol",
-      "pending_audio": true,
+      "file": "stories/magical_radio/03_chapter_03_de_es_2026-12-12_09-36-36.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 363312,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 3 von 8 der Geschichte „Das magische Radio“ (La radio mágica). Mit Käse gewinnen die Kinder einen Schlüssel und entdecken zwischen den Baumwurzeln eine Tür.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Spanisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Spanisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2456341,
+      "sha256": "83973e8f7651b6877c393a652d2c3e92f19a8c64dd8abdf4035a0b3e44fb8ba4"
     },
     {
       "id": "magical_radio:de:es:chapter-04",
       "title": "Das magische Radio: Die Treppe hinunter — Escaleras abajo",
-      "pending_audio": true,
+      "file": "stories/magical_radio/04_chapter_04_de_es_2026-12-12_09-36-36.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 288587,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 4 von 8 der Geschichte „Das magische Radio“ (La radio mágica). Hinter einer alten Tür führen Steinstufen zu einer geheimnisvollen Bibliothek mit fliegenden Büchern.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Spanisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Spanisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 4
+      "episode": 4,
+      "bytes": 1848995,
+      "sha256": "940beab38e71a98b7fed9a3ee1637f020e4762d85bee412b0fb45fd25eb2bdeb"
     },
     {
       "id": "magical_radio:de:es:chapter-05",
       "title": "Das magische Radio: Das fliegende Buch — El libro volador",
-      "pending_audio": true,
+      "file": "stories/magical_radio/05_chapter_05_de_es_2026-12-12_09-36-36.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 270679,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 5 von 8 der Geschichte „Das magische Radio“ (La radio mágica). Ein goldenes Buch verrät einen Zauberspruch, der kaputte Dinge reparieren kann.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Spanisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Spanisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1734258,
+      "sha256": "987e87f05a13d349a655d83b5558830e01605c33ef423f13608a8f92d5651597"
     },
     {
       "id": "magical_radio:de:es:chapter-06",
       "title": "Das magische Radio: Der erste Zauberspruch — El primer hechizo",
-      "pending_audio": true,
+      "file": "stories/magical_radio/06_chapter_06_de_es_2026-12-12_09-36-36.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 226879,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 6 von 8 der Geschichte „Das magische Radio“ (La radio mágica). Ein Zauberspruch repariert den Kompass. Seine Nadel zeigt auf eine grüne Tür.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Spanisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Spanisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "bytes": 1464719,
+      "sha256": "aa6f8488a4db8f2b0dcc2a18d3665bf90b4381c818abb515b2da9418ddc9cea9"
     },
     {
       "id": "magical_radio:de:es:chapter-07",
       "title": "Das magische Radio: Der goldene Vogel — El pájaro dorado",
-      "pending_audio": true,
+      "file": "stories/magical_radio/07_chapter_07_de_es_2026-12-12_09-36-36.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 354505,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 7 von 8 der Geschichte „Das magische Radio“ (La radio mágica). In einem unterirdischen Garten entdecken die Kinder, warum ein blauer Stein in einem Flügel fehlt.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Spanisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Spanisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2430729,
+      "sha256": "3cbec2f766938326b62abc0da006112aa1323974ed0a669d48abf9b4e5e39076"
     },
     {
       "id": "magical_radio:de:es:chapter-08",
       "title": "Das magische Radio: Das große Konzert — El gran concierto",
-      "pending_audio": true,
+      "file": "stories/magical_radio/08_chapter_08_de_es_2026-12-12_09-36-36.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 238220,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 8 von 8 der Geschichte „Das magische Radio“ (La radio mágica). Der goldene Vogel singt wieder. Schon wartet ein neues Abenteuer.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Spanisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Spanisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1601779,
+      "sha256": "c4b07a581f29a8d631b65c12f3229fa2c097cf9854b3b051d7d015e55b7ab30e"
     }
   ],
   "seasons": {

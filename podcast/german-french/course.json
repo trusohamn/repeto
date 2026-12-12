@@ -8,379 +8,502 @@
     {
       "id": "repeto:german-french:topic-01",
       "title": "Begrüßungen — Salutations",
-      "pending_audio": true,
+      "file": "practice/01_greetings_de_fr_double_2026-12-12_08-46-32.mp3",
+      "duration_ms": 363405,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 1 von 33: Begrüßungen (Salutations) – 36 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Hallo! → Salut !\n• Guten Morgen! → Bonjour !\n• Guten Tag! → Bonjour !\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2135126,
+      "sha256": "77268a5c9e8b412824ac2a073b20ce34142a720519a2bd3189ba6c5505ba36fb"
     },
     {
       "id": "repeto:german-french:topic-02",
       "title": "Zahlen — Nombres",
-      "pending_audio": true,
+      "file": "practice/02_numbers_de_fr_double_2026-12-12_08-46-49.mp3",
+      "duration_ms": 330729,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 2 von 33: Zahlen (Nombres) – 35 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Eins → Un\n• Zwei → Deux\n• Drei → Trois\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1862020,
+      "sha256": "c79f5028db4a81c92c34667b9bd0e84da8384f634a8e216f21b9db7f17b8bcff"
     },
     {
       "id": "repeto:german-french:topic-03",
       "title": "Farben — Couleurs",
-      "pending_audio": true,
+      "file": "practice/03_colors_de_fr_double_2026-12-12_08-47-05.mp3",
+      "duration_ms": 300616,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 3 von 33: Farben (Couleurs) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Rot → Rouge\n• Blau → Bleu\n• Gelb → Jaune\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 3
+      "episode": 3,
+      "bytes": 1801271,
+      "sha256": "f752f086acff2d1fec0a657bd8d9558a0916f244c363625f2bb259c95d5bfe15"
     },
     {
       "id": "repeto:german-french:topic-04",
       "title": "Tiere — Animaux",
-      "pending_audio": true,
+      "file": "practice/04_animals_de_fr_double_2026-12-12_08-47-19.mp3",
+      "duration_ms": 422826,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 4 von 33: Tiere (Animaux) – 42 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Hund → Un chien\n• Katze → Un chat\n• Vogel → Un oiseau\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 4
+      "episode": 4,
+      "bytes": 2497019,
+      "sha256": "1c2fbe551114a07e113df06536b5ebaf643c2da2a175b59f8e7efef60a0154ff"
     },
     {
       "id": "repeto:german-french:topic-05",
       "title": "Familie — Famille",
-      "pending_audio": true,
+      "file": "practice/05_family_de_fr_double_2026-12-12_08-47-39.mp3",
+      "duration_ms": 285824,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 5 von 33: Familie (Famille) – 26 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Mama → Maman\n• Papa → Papa\n• Schwester → Une sœur\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1788205,
+      "sha256": "05475997059469820684f84394343e0f6c17e5d8e080b73d848f77c48bede59d"
     },
     {
       "id": "repeto:german-french:topic-06",
       "title": "Essen — Alimentation",
-      "pending_audio": true,
+      "file": "practice/06_food_de_fr_double_2026-12-12_08-47-52.mp3",
+      "duration_ms": 499739,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 6 von 33: Essen (Alimentation) – 49 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Brot → Du pain\n• Milch → Du lait\n• Ei → Un œuf\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 6
+      "episode": 6,
+      "bytes": 2960761,
+      "sha256": "62b28b14f376e5b779d76b0a90f268a70d81a5a29b2c1847dacf231a58d43036"
     },
     {
       "id": "repeto:german-french:topic-07",
       "title": "Körper — Le corps",
-      "pending_audio": true,
+      "file": "practice/07_body_de_fr_double_2026-12-12_08-48-16.mp3",
+      "duration_ms": 372916,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 7 von 33: Körper (Le corps) – 37 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Kopf → La tête\n• Haare → Les cheveux\n• Auge → L'œil\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2185993,
+      "sha256": "0d241e62c4cb71a74dee2c233a61c9f2a92b3c696b6445a663c5f3640d8b9c73"
     },
     {
       "id": "repeto:german-french:topic-08",
       "title": "Kleidung — Les vêtements",
-      "pending_audio": true,
+      "file": "practice/08_clothing_de_fr_double_2026-12-12_08-48-34.mp3",
+      "duration_ms": 307396,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 8 von 33: Kleidung (Les vêtements) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Pullover → Le pull\n• T-Shirt → Le tee-shirt\n• Hemd → La chemise\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1882388,
+      "sha256": "9e4d059dbe272bd7ee86ba9d0d1a76daa10e2a17b7f369484be9d35facf839d5"
     },
     {
       "id": "repeto:german-french:topic-09",
       "title": "Zu Hause — À la maison",
-      "pending_audio": true,
+      "file": "practice/09_home_de_fr_double_2026-12-12_08-48-48.mp3",
+      "duration_ms": 395769,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 9 von 33: Zu Hause (À la maison) – 38 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Haus → La maison\n• Wohnung → L'appartement\n• Zimmer → La pièce\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 9
+      "episode": 9,
+      "bytes": 2395861,
+      "sha256": "8acf828eb3867b40d55db202677ccade98bed9a58183b405c393a18232e545b0"
     },
     {
       "id": "repeto:german-french:topic-10",
       "title": "Schule — L'école",
-      "pending_audio": true,
+      "file": "practice/10_school_de_fr_double_2026-12-12_08-49-07.mp3",
+      "duration_ms": 433184,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 10 von 33: Schule (L'école) – 41 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Schule → L'école\n• Klassenzimmer → La salle de classe\n• Lehrer → Le professeur\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 10
+      "episode": 10,
+      "bytes": 2636344,
+      "sha256": "c5762d55bed762a5891ec806224b36bbf657092d91168644f6dd9f66425e0ad6"
     },
     {
       "id": "repeto:german-french:topic-11",
       "title": "Wetter — La météo",
-      "pending_audio": true,
+      "file": "practice/11_weather_de_fr_double_2026-12-12_08-49-27.mp3",
+      "duration_ms": 256168,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 11 von 33: Wetter (La météo) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wetter → La météo\n• Sonne → Le soleil\n• Regen → La pluie\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 11
+      "episode": 11,
+      "bytes": 1517091,
+      "sha256": "008be6077d7bcfb42fe7016ff6ad93f553b2f63429095ae2022777dee4340612"
     },
     {
       "id": "repeto:german-french:topic-12",
       "title": "Jahreszeiten — Les saisons",
-      "pending_audio": true,
+      "file": "practice/12_seasons_de_fr_double_2026-12-12_08-49-39.mp3",
+      "duration_ms": 204993,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 12 von 33: Jahreszeiten (Les saisons) – 18 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Frühling → Le printemps\n• Sommer → L'été\n• Herbst → L'automne\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 12
+      "episode": 12,
+      "bytes": 1294475,
+      "sha256": "33a7049bc4bf9696a1436a07a91ec900b7c7d8f53c9f3048849aec76f8e4be33"
     },
     {
       "id": "repeto:german-french:topic-13",
       "title": "Tage und Zeit — Les jours et l'heure",
-      "pending_audio": true,
+      "file": "practice/13_days_and_time_de_fr_double_2026-12-12_08-49-47.mp3",
+      "duration_ms": 305902,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 13 von 33: Tage und Zeit (Les jours et l'heure) – 29 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Montag → Lundi\n• Dienstag → Mardi\n• Mittwoch → Mercredi\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 13
+      "episode": 13,
+      "bytes": 1863104,
+      "sha256": "9f2554e803b6897e1cdbcd07cfce3837556d6d76c4b95a6c00fc2c79b49d4103"
     },
     {
       "id": "repeto:german-french:topic-14",
       "title": "Spielzeug und Spiele — Les jouets et les jeux",
-      "pending_audio": true,
+      "file": "practice/14_toys_and_play_de_fr_double_2026-12-12_08-50-01.mp3",
+      "duration_ms": 367982,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 14 von 33: Spielzeug und Spiele (Les jouets et les jeux) – 34 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Spielzeug → Un jouet\n• Ball → Un ballon\n• Puppe → Une poupée\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 14
+      "episode": 14,
+      "bytes": 2279051,
+      "sha256": "0652f767c5f2c116900b2f20c621e879ed19a9e2ff11fd7ba54df2aee7d2c286"
     },
     {
       "id": "repeto:german-french:topic-15",
       "title": "Sport und Aktivitäten — Les sports et les activités",
-      "pending_audio": true,
+      "file": "practice/15_sports_and_activities_de_fr_double_2026-12-12_08-50-17.mp3",
+      "duration_ms": 278251,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 15 von 33: Sport und Aktivitäten (Les sports et les activités) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Fußball → Le foot\n• Schwimmen → La natation\n• Radfahren → Le vélo\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 15
+      "episode": 15,
+      "bytes": 1763419,
+      "sha256": "4ea1c188d8a33133e19389c85fd2890b3e689afc42012a2e4153ff672674d8bb"
     },
     {
       "id": "repeto:german-french:topic-16",
       "title": "Ich will und ich brauche — Je veux / J'ai besoin",
-      "pending_audio": true,
+      "file": "practice/16_i_want_i_need_de_fr_double_2026-12-12_08-50-29.mp3",
+      "duration_ms": 321997,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 16 von 33: Ich will und ich brauche (Je veux / J'ai besoin) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Ich will nach draußen gehen. → Je veux sortir.\n• Ich will einen Ball. → Je veux un ballon.\n• Ich will essen. → Je veux manger.\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 16
+      "episode": 16,
+      "bytes": 2069608,
+      "sha256": "c79a3b7a2aae884196c6751dce9303f5a8ef45b6f7c7553d0512cf648b9f2f53"
     },
     {
       "id": "repeto:german-french:topic-17",
       "title": "Wo ist es? — Où est... ?",
-      "pending_audio": true,
+      "file": "practice/17_where_is_de_fr_double_2026-12-12_08-50-43.mp3",
+      "duration_ms": 303249,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 17 von 33: Wo ist es? (Où est... ?) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wo ist der Teddybär? → Où est le nounours ?\n• Wo ist mein Handy? → Où est mon téléphone ?\n• Wo ist meine Tasche? → Où est mon sac ?\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 17
+      "episode": 17,
+      "bytes": 1895074,
+      "sha256": "69cfefe69333e428b76a366180e63c56d49848a55db14a7968e81e8ce3ccebcd"
     },
     {
       "id": "repeto:german-french:topic-18",
       "title": "Gefühle — Les sentiments et les émotions",
-      "pending_audio": true,
+      "file": "practice/18_feelings_and_emotions_de_fr_double_2026-12-12_08-50-56.mp3",
+      "duration_ms": 303803,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 18 von 33: Gefühle (Les sentiments et les émotions) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• fröhlich → Joyeux\n• traurig → Triste\n• wütend → En colère\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 18
+      "episode": 18,
+      "bytes": 1903860,
+      "sha256": "dc83449f3ec6c3ce960c20ea5d67e2f38bac503590e39ecb657ff12f073af9cc"
     },
     {
       "id": "repeto:german-french:topic-19",
       "title": "Verkehrsmittel — Transports",
-      "pending_audio": true,
+      "file": "practice/19_transport_de_fr_double_2026-12-12_08-51-10.mp3",
+      "duration_ms": 267176,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 19 von 33: Verkehrsmittel (Transports) – 25 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Auto → Voiture\n• Bus → Bus\n• Zug → Train\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 19
+      "episode": 19,
+      "bytes": 1636814,
+      "sha256": "481ae0faf5b9b1f1899b8439aa2ecd61a2d1a88bf4360dd26acc78422cf865fb"
     },
     {
       "id": "repeto:german-french:topic-20",
       "title": "Natur — Nature",
-      "pending_audio": true,
+      "file": "practice/20_nature_de_fr_double_2026-12-12_08-51-21.mp3",
+      "duration_ms": 270672,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 20 von 33: Natur (Nature) – 27 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Wald → Forêt\n• Meer → Mer\n• See → Lac\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 20
+      "episode": 20,
+      "bytes": 1579885,
+      "sha256": "8ece1b6c761f6f195cf558874369a101fce8e723cab5ddf5ef65a38618bca986"
     },
     {
       "id": "repeto:german-french:topic-21",
       "title": "Feiertage und Feste — Fêtes et célébrations",
-      "pending_audio": true,
+      "file": "practice/21_holidays_and_celebrations_de_fr_double_2026-12-12_08-51-34.mp3",
+      "duration_ms": 256341,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 21 von 33: Feiertage und Feste (Fêtes et célébrations) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Geburtstag → Anniversaire\n• Alles Gute zum Geburtstag! → Joyeux anniversaire !\n• Weihnachten → Noël\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 21
+      "episode": 21,
+      "bytes": 1629797,
+      "sha256": "5130ec23fd52a32e69135506ff3a3146f378e34c0606d8b4d4865439bd1add74"
     },
     {
       "id": "repeto:german-french:topic-22",
       "title": "Tagesablauf — Routine quotidienne",
-      "pending_audio": true,
+      "file": "practice/22_daily_routine_de_fr_double_2026-12-12_08-51-45.mp3",
+      "duration_ms": 318758,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 22 von 33: Tagesablauf (Routine quotidienne) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• aufwachen → Se réveiller\n• aufstehen → Se lever\n• sich die Zähne putzen → Se brosser les dents\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 22
+      "episode": 22,
+      "bytes": 2051981,
+      "sha256": "af41ec0fa3d17fdcef4595d0bc8d2747aede4477d6c3ecfb662c8b1392ffe0d1"
     },
     {
       "id": "repeto:german-french:topic-23",
       "title": "Fragen und Bitten — Questions et demandes",
-      "pending_audio": true,
+      "file": "practice/23_asking_and_requests_de_fr_double_2026-12-12_08-51-59.mp3",
+      "duration_ms": 272866,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 23 von 33: Fragen und Bitten (Questions et demandes) – 26 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Kannst du mir helfen? → Tu peux m'aider ?\n• Hilfe! → Au secours !\n• Bitte! → S'il te plaît !\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 23
+      "episode": 23,
+      "bytes": 1657439,
+      "sha256": "0c5142698e88dda01035331b8fc7b121258f101ba41a2d4012b0dfab679069dc"
     },
     {
       "id": "repeto:german-french:topic-24",
       "title": "Gegensätze — Contraires",
-      "pending_audio": true,
+      "file": "practice/24_opposites_de_fr_double_2026-12-12_08-52-11.mp3",
+      "duration_ms": 279361,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 24 von 33: Gegensätze (Contraires) – 28 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• groß → Grand\n• klein → Petit\n• lang → Long\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 24
+      "episode": 24,
+      "bytes": 1624045,
+      "sha256": "f73a97458ece160de8d169f8cb284520de9f5774a20105eb7786d281ed0753ad"
     },
     {
       "id": "repeto:german-french:topic-25",
       "title": "Handlungen und Verben — Actions et verbes",
-      "pending_audio": true,
+      "file": "practice/25_actions_and_verbs_de_fr_double_2026-12-12_08-52-24.mp3",
+      "duration_ms": 419550,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 25 von 33: Handlungen und Verben (Actions et verbes) – 41 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• gehen → Marcher\n• laufen → Courir\n• springen → Sauter\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 25
+      "episode": 25,
+      "bytes": 2497940,
+      "sha256": "82460c950146c998c089c1ce25d8b5f0190683f0c87b702882d98c6af008432b"
     },
     {
       "id": "repeto:german-french:topic-26",
       "title": "Orte in der Stadt — Lieux en ville",
-      "pending_audio": true,
+      "file": "practice/26_places_in_town_de_fr_double_2026-12-12_08-52-43.mp3",
+      "duration_ms": 251871,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 26 von 33: Orte in der Stadt (Lieux en ville) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• der Park → Parc\n• der Spielplatz → Aire de jeux\n• der Laden → Magasin\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 26
+      "episode": 26,
+      "bytes": 1578905,
+      "sha256": "97590d925c0c1d05891f51426ad54733b590b1f27ad6e175bb40d2fcb27e36bf"
     },
     {
       "id": "repeto:german-french:topic-27",
       "title": "Technik — Technologie",
-      "pending_audio": true,
+      "file": "practice/27_technology_de_fr_double_2026-12-12_08-52-54.mp3",
+      "duration_ms": 246866,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 27 von 33: Technik (Technologie) – 22 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• das Telefon → Téléphone\n• das Handy → Téléphone portable\n• der Computer → Ordinateur\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 27
+      "episode": 27,
+      "bytes": 1559420,
+      "sha256": "4193e4111be7586b348ebbdd92b04888ed07468cee3846cbc490e9d274b0c36a"
     },
     {
       "id": "repeto:german-french:topic-28",
       "title": "Musik und Kunst — Musique et art",
-      "pending_audio": true,
+      "file": "practice/28_music_and_art_de_fr_double_2026-12-12_08-53-05.mp3",
+      "duration_ms": 246491,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 28 von 33: Musik und Kunst (Musique et art) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• die Musik → Musique\n• das Lied → Chanson\n• das Tanzen → Danse\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 28
+      "episode": 28,
+      "bytes": 1522317,
+      "sha256": "0f604e6b602442acf3fecaadd1298c1a67fec67a2505e47a31534f43ada7d1b1"
     },
     {
       "id": "repeto:german-french:topic-29",
       "title": "Höfliche Ausdrücke — Formules de politesse",
-      "pending_audio": true,
+      "file": "practice/29_polite_phrases_de_fr_double_2026-12-12_08-53-16.mp3",
+      "duration_ms": 177944,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 29 von 33: Höfliche Ausdrücke (Formules de politesse) – 17 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Bitte. → S’il te plaît.\n• Danke! → Merci !\n• Vielen Dank! → Merci beaucoup !\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 29
+      "episode": 29,
+      "bytes": 1072307,
+      "sha256": "17a85f4ed1f9d460337d2844eaa8c7b86caad97218803161ae43998917dd18f6"
     },
     {
       "id": "repeto:german-french:topic-30",
       "title": "Wiederholung — Révision et récapitulatif",
-      "pending_audio": true,
+      "file": "practice/30_review_and_recap_de_fr_double_2026-12-12_08-53-23.mp3",
+      "duration_ms": 127553,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 30 von 33: Wiederholung (Révision et récapitulatif) – 11 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Gut gemacht! → Bien joué !\n• Du lernst eine neue Sprache! → Tu apprends une nouvelle langue !\n• Lass uns üben! → Entraînons-nous !\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 30
+      "episode": 30,
+      "bytes": 819952,
+      "sha256": "dd5c5fc1c89f084ee5f69977c19559ba243eda1748c190c4c4e36402927b2a82"
     },
     {
       "id": "repeto:german-french:topic-31",
       "title": "Der Winter ist da! — L’hiver est là !",
-      "pending_audio": true,
+      "file": "practice/31_winter_is_here_de_fr_double_2026-12-12_08-53-28.mp3",
+      "duration_ms": 303360,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 31 von 33: Der Winter ist da! (L’hiver est là !) – 24 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Der Winter ist da! → L’hiver est arrivé !\n• Draußen ist es kalt. → Il fait froid dehors.\n• Es schneit. → Il neige.\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 31
+      "episode": 31,
+      "bytes": 2053643,
+      "sha256": "7323c01528a8309cdc239f3bddb1e0ed966fab14156e80a6d4f5f53b4d34a21f"
     },
     {
       "id": "repeto:german-french:topic-32",
       "title": "Auf dem Weihnachtsmarkt — Au marché de Noël",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_de_fr_double_2026-12-12_08-53-40.mp3",
+      "duration_ms": 290710,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 32 von 33: Auf dem Weihnachtsmarkt (Au marché de Noël) – 23 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Ein Weihnachtsmarkt → Un marché de Noël\n• Wir gehen zum Weihnachtsmarkt. → Nous allons au marché de Noël.\n• Schau dir die Lichter an! → Regarde les lumières !\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 1979031,
+      "sha256": "92a4a4ec79e172086e33204128ef64ca19e04b82be33874b430c218187621dcd"
     },
     {
       "id": "repeto:german-french:topic-33",
       "title": "Auf der Skipiste — Sur les pistes de ski",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_de_fr_double_2026-12-12_08-53-52.mp3",
+      "duration_ms": 492231,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Thema 33 von 33: Auf der Skipiste (Sur les pistes de ski) – 35 Ausdrücke.\n\nDu hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf Französisch. Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\nBeispiele aus der Folge:\n• Auf der Skipiste → Sur les pistes de ski\n• Meine Skier müssen gewachst werden. → Mes skis ont besoin d’être fartés.\n• Können Sie auch die Kanten schleifen? → Vous pouvez aussi affûter les carres ?\n\nTipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3576788,
+      "sha256": "e0f0086099b2d7f0c4768f305adfd42fdbd637a0f4c61cee5824314f817cd09a"
     },
     {
       "id": "magical_radio:de:fr:chapter-01",
       "title": "Das magische Radio: Der alte Tisch — La vieille table",
-      "pending_audio": true,
+      "file": "stories/magical_radio/01_chapter_01_de_fr_2026-12-12_09-32-38.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 298873,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 1 von 8 der Geschichte „Das magische Radio“ (La radio magique). Auf einem Flohmarkt beginnt ein altes Radio plötzlich zu rauschen und zeigt eine goldene Botschaft.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Französisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Französisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 1
+      "episode": 1,
+      "bytes": 1945527,
+      "sha256": "a13ada8de93ccc30ff97af7322de5749a71a7255e093fa4863a7f97c1c5971ce"
     },
     {
       "id": "magical_radio:de:fr:chapter-02",
       "title": "Das magische Radio: Eine Stimme aus dem Radio — Une voix dans la radio",
-      "pending_audio": true,
+      "file": "stories/magical_radio/02_chapter_02_de_fr_2026-12-12_09-32-38.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 270945,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 2 von 8 der Geschichte „Das magische Radio“ (La radio magique). Eine fröhliche Stimme aus dem Radio erzählt von einer Maus mit einem wichtigen Schlüssel.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Französisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Französisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1743675,
+      "sha256": "23f335926f1b3d8102f4e479aa64549729064a1ac65a2305b0025cb323acee1f"
     },
     {
       "id": "magical_radio:de:fr:chapter-03",
       "title": "Das magische Radio: Die Maus unter dem Baum — La souris sous l'arbre",
-      "pending_audio": true,
+      "file": "stories/magical_radio/03_chapter_03_de_fr_2026-12-12_09-32-38.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 358194,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 3 von 8 der Geschichte „Das magische Radio“ (La radio magique). Mit Käse gewinnen die Kinder einen Schlüssel und entdecken zwischen den Baumwurzeln eine Tür.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Französisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Französisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2398622,
+      "sha256": "54378863c6c0d769222f7ed14eb576426ca137c4c6121a6a8d5dc2f08bf061e8"
     },
     {
       "id": "magical_radio:de:fr:chapter-04",
       "title": "Das magische Radio: Die Treppe hinunter — En descendant l'escalier",
-      "pending_audio": true,
+      "file": "stories/magical_radio/04_chapter_04_de_fr_2026-12-12_09-32-38.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 274451,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 4 von 8 der Geschichte „Das magische Radio“ (La radio magique). Hinter einer alten Tür führen Steinstufen zu einer geheimnisvollen Bibliothek mit fliegenden Büchern.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Französisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Französisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 4
+      "episode": 4,
+      "bytes": 1698764,
+      "sha256": "1c0a80fbdbb1087c779eb0c769ea0002fd6414a1395b02aacf076ed947a3d9ef"
     },
     {
       "id": "magical_radio:de:fr:chapter-05",
       "title": "Das magische Radio: Das fliegende Buch — Le livre volant",
-      "pending_audio": true,
+      "file": "stories/magical_radio/05_chapter_05_de_fr_2026-12-12_09-32-38.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 263419,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 5 von 8 der Geschichte „Das magische Radio“ (La radio magique). Ein goldenes Buch verrät einen Zauberspruch, der kaputte Dinge reparieren kann.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Französisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Französisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1649037,
+      "sha256": "7b98241182fe80b48cd3e13f0c6961bcc936a940f12aa9e8dcb0955837acf475"
     },
     {
       "id": "magical_radio:de:fr:chapter-06",
       "title": "Das magische Radio: Der erste Zauberspruch — Le premier sort",
-      "pending_audio": true,
+      "file": "stories/magical_radio/06_chapter_06_de_fr_2026-12-12_09-32-38.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 216747,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 6 von 8 der Geschichte „Das magische Radio“ (La radio magique). Ein Zauberspruch repariert den Kompass. Seine Nadel zeigt auf eine grüne Tür.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Französisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Französisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "bytes": 1360969,
+      "sha256": "44b9a2ec5f85353a1837930115da8b079a0c5a8283ff36068f47b4ade770937c"
     },
     {
       "id": "magical_radio:de:fr:chapter-07",
       "title": "Das magische Radio: Der goldene Vogel — L’oiseau doré",
-      "pending_audio": true,
+      "file": "stories/magical_radio/07_chapter_07_de_fr_2026-12-12_09-32-38.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 345007,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 7 von 8 der Geschichte „Das magische Radio“ (La radio magique). In einem unterirdischen Garten entdecken die Kinder, warum ein blauer Stein in einem Flügel fehlt.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Französisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Französisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2324765,
+      "sha256": "7b1e0d744d3a792b9a89b63d185812c15ae830831c032bf4763ae30a525ee2d0"
     },
     {
       "id": "magical_radio:de:fr:chapter-08",
       "title": "Das magische Radio: Das große Konzert — Le grand concert",
-      "pending_audio": true,
+      "file": "stories/magical_radio/08_chapter_08_de_fr_2026-12-12_09-32-38.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 225753,
       "published": "2026-12-12T08:28:11+00:00",
       "description": "Kapitel 8 von 8 der Geschichte „Das magische Radio“ (La radio magique). Der goldene Vogel singt wieder. Schon wartet ein neues Abenteuer.\n\nSo läuft die Folge ab:\n1. Höre das ganze Kapitel auf Französisch. Du musst nicht alles verstehen.\n2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf Französisch.\n3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1459006,
+      "sha256": "1ab7ec463a86638af1cf0318073369743027e1bed06dc2c9d1e3741b9cb2c9d7"
     }
   ],
   "seasons": {
