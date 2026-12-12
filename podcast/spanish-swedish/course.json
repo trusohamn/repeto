@@ -8,379 +8,502 @@
     {
       "id": "repeto:spanish-swedish:topic-01",
       "title": "Saludos — Hälsningar",
-      "pending_audio": true,
+      "file": "practice/01_greetings_es_se_double_2026-12-12_09-27-57.mp3",
+      "duration_ms": 375587,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 1 de 33: Saludos (Hälsningar) – 36 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Hola! → Hej!\n• ¡Buenos días! → God morgon!\n• ¡Buenas tardes! → God eftermiddag!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2256152,
+      "sha256": "58128c6ce6fc45910294b969e15ac7a96eaec1b203c92bda32a792f4db64c8fa"
     },
     {
       "id": "repeto:spanish-swedish:topic-02",
       "title": "Números — Tal",
-      "pending_audio": true,
+      "file": "practice/02_numbers_es_se_double_2026-12-12_09-28-13.mp3",
+      "duration_ms": 349562,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 2 de 33: Números (Tal) – 35 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Uno → Ett\n• Dos → Två\n• Tres → Tre\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 2
+      "episode": 2,
+      "bytes": 2025573,
+      "sha256": "c67bd856a96fc90c708772c9c4ecf86ce6a5420902d70e0ac45ffca744b09c7d"
     },
     {
       "id": "repeto:spanish-swedish:topic-03",
       "title": "Colores — Färger",
-      "pending_audio": true,
+      "file": "practice/03_colors_es_se_double_2026-12-12_09-28-27.mp3",
+      "duration_ms": 309566,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 3 de 33: Colores (Färger) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Rojo → Röd\n• Azul → Blå\n• Amarillo → Gul\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 3
+      "episode": 3,
+      "bytes": 1889160,
+      "sha256": "c002be4d805fd49b2c15989a0ec0e63aaa95f840f5e2dd72ddb5f030d5a2750e"
     },
     {
       "id": "repeto:spanish-swedish:topic-04",
       "title": "Animales — Djur",
-      "pending_audio": true,
+      "file": "practice/04_animals_es_se_double_2026-12-12_09-28-40.mp3",
+      "duration_ms": 429121,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 4 de 33: Animales (Djur) – 42 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Perro → Hund\n• Gato → Katt\n• Pájaro → Fågel\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 4
+      "episode": 4,
+      "bytes": 2543252,
+      "sha256": "66947c030a638675ebedc7b143f6c284f1c61362fcf4c08507327d06efc52736"
     },
     {
       "id": "repeto:spanish-swedish:topic-05",
       "title": "Familia — Familj",
-      "pending_audio": true,
+      "file": "practice/05_family_es_se_double_2026-12-12_09-28-58.mp3",
+      "duration_ms": 292337,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 5 de 33: Familia (Familj) – 26 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Mamá → Mamma\n• Papá → Pappa\n• Hermana → Syster\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1846874,
+      "sha256": "2e231cdab5fa55e176b5454d9874f4f0f681c27e85e10aab1d209de5f6e893dc"
     },
     {
       "id": "repeto:spanish-swedish:topic-06",
       "title": "Comida — Mat",
-      "pending_audio": true,
+      "file": "practice/06_food_es_se_double_2026-12-12_09-29-09.mp3",
+      "duration_ms": 503733,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 6 de 33: Comida (Mat) – 49 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Pan → Bröd\n• Leche → Mjölk\n• Huevo → Ägg\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 6
+      "episode": 6,
+      "bytes": 3004730,
+      "sha256": "204b056c8491a54eda89d16263aba53313065e823867edb5c73f522547a1d871"
     },
     {
       "id": "repeto:spanish-swedish:topic-07",
       "title": "Cuerpo — Kroppen",
-      "pending_audio": true,
+      "file": "practice/07_body_es_se_double_2026-12-12_09-29-31.mp3",
+      "duration_ms": 380985,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 7 de 33: Cuerpo (Kroppen) – 37 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Cabeza → Huvud\n• Pelo → Hår\n• Ojo → Öga\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2262475,
+      "sha256": "a2d2257cc20be9446376de3f2b74a14a7399606b005ba5a383807ff1fe283269"
     },
     {
       "id": "repeto:spanish-swedish:topic-08",
       "title": "Ropa — Kläder",
-      "pending_audio": true,
+      "file": "practice/08_clothing_es_se_double_2026-12-12_09-29-47.mp3",
+      "duration_ms": 316512,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 8 de 33: Ropa (Kläder) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Jersey → Tröja\n• Camiseta → T-shirt\n• Camisa → Skjorta\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1969914,
+      "sha256": "92ee45b319cb415512e1de1059d6fba41abf7f7292c5c89f37f03121947555f0"
     },
     {
       "id": "repeto:spanish-swedish:topic-09",
       "title": "En casa — Hemma",
-      "pending_audio": true,
+      "file": "practice/09_home_es_se_double_2026-12-12_09-30-00.mp3",
+      "duration_ms": 396654,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 9 de 33: En casa (Hemma) – 38 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Casa → Hus\n• Piso → Lägenhet\n• Habitación → Rum\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 9
+      "episode": 9,
+      "bytes": 2396721,
+      "sha256": "0dac9fa7b94ce840084a5c164902fe3699c38cda04ca793661c2690cca358fc8"
     },
     {
       "id": "repeto:spanish-swedish:topic-10",
       "title": "Colegio — Skolan",
-      "pending_audio": true,
+      "file": "practice/10_school_es_se_double_2026-12-12_09-30-17.mp3",
+      "duration_ms": 436710,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 10 de 33: Colegio (Skolan) – 41 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Colegio → Skola\n• Aula → Klassrum\n• Profesor → Lärare\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 10
+      "episode": 10,
+      "bytes": 2671963,
+      "sha256": "5263733750e331b1b44a3f5b59ca88b4a6eff07df02446c61cfbf6b8c51be04e"
     },
     {
       "id": "repeto:spanish-swedish:topic-11",
       "title": "El tiempo — Väder",
-      "pending_audio": true,
+      "file": "practice/11_weather_es_se_double_2026-12-12_09-30-35.mp3",
+      "duration_ms": 259587,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 11 de 33: El tiempo (Väder) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Tiempo → Väder\n• Sol → Sol\n• Lluvia → Regn\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 11
+      "episode": 11,
+      "bytes": 1551079,
+      "sha256": "ed9771912dcc35f9481ad3cd2ffefa60bdac6a861e4755b009fc1ad3f6eea22f"
     },
     {
       "id": "repeto:spanish-swedish:topic-12",
       "title": "Estaciones del año — Årstider",
-      "pending_audio": true,
+      "file": "practice/12_seasons_es_se_double_2026-12-12_09-30-45.mp3",
+      "duration_ms": 209434,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 12 de 33: Estaciones del año (Årstider) – 18 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Primavera → Vår\n• Verano → Sommar\n• Otoño → Höst\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 12
+      "episode": 12,
+      "bytes": 1352353,
+      "sha256": "20b0baf1670d8c4ede5c0efb2b146e187a0da44b06394c6da80bb31d561b0c0a"
     },
     {
       "id": "repeto:spanish-swedish:topic-13",
       "title": "Días y horas — Dagar och tid",
-      "pending_audio": true,
+      "file": "practice/13_days_and_time_es_se_double_2026-12-12_09-30-53.mp3",
+      "duration_ms": 310543,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 13 de 33: Días y horas (Dagar och tid) – 29 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Lunes → Måndag\n• Martes → Tisdag\n• Miércoles → Onsdag\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 13
+      "episode": 13,
+      "bytes": 1903819,
+      "sha256": "b1a9592d04da3f38ec71f66daafa83ae3e72eba73d6e4298af73db6c9f9d2747"
     },
     {
       "id": "repeto:spanish-swedish:topic-14",
       "title": "Juguetes y juegos — Leksaker och lek",
-      "pending_audio": true,
+      "file": "practice/14_toys_and_play_es_se_double_2026-12-12_09-31-06.mp3",
+      "duration_ms": 367929,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 14 de 33: Juguetes y juegos (Leksaker och lek) – 34 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Juguete → Leksak\n• Pelota → Boll\n• Muñeca → Docka\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 14
+      "episode": 14,
+      "bytes": 2264674,
+      "sha256": "37775bb841ccc1dc74c4805324168db5b23d408733a68857ed173cfabd616024"
     },
     {
       "id": "repeto:spanish-swedish:topic-15",
       "title": "Deportes y actividades — Sport och aktiviteter",
-      "pending_audio": true,
+      "file": "practice/15_sports_and_activities_es_se_double_2026-12-12_09-31-22.mp3",
+      "duration_ms": 277657,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 15 de 33: Deportes y actividades (Sport och aktiviteter) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Fútbol → Fotboll\n• Natación → Simning\n• Ciclismo → Cykling\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 15
+      "episode": 15,
+      "bytes": 1745959,
+      "sha256": "6d7a14b3d1a76255d59dcfc5ff97699dcfabe50cb945cfbd378d22ac7dd881e5"
     },
     {
       "id": "repeto:spanish-swedish:topic-16",
       "title": "Quiero y necesito — Jag vill ha och jag behöver",
-      "pending_audio": true,
+      "file": "practice/16_i_want_i_need_es_se_double_2026-12-12_09-31-33.mp3",
+      "duration_ms": 318470,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 16 de 33: Quiero y necesito (Jag vill ha och jag behöver) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Quiero salir a la calle. → Jag vill gå ut.\n• Quiero una pelota. → Jag vill ha en boll.\n• Quiero comer. → Jag vill äta.\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 16
+      "episode": 16,
+      "bytes": 2022293,
+      "sha256": "1ad59658bf292cdd1bbba72a4c013ec485a5e40c3b30b249be76dd6c11ec6114"
     },
     {
       "id": "repeto:spanish-swedish:topic-17",
       "title": "¿Dónde está? — Var är?",
-      "pending_audio": true,
+      "file": "practice/17_where_is_es_se_double_2026-12-12_09-31-45.mp3",
+      "duration_ms": 320718,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 17 de 33: ¿Dónde está? (Var är?) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¿Dónde está el osito de peluche? → Var är nallen?\n• ¿Dónde está mi móvil? → Var är min mobil?\n• ¿Dónde está mi bolsa? → Var är min väska?\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 17
+      "episode": 17,
+      "bytes": 2041466,
+      "sha256": "ddbe30ae8fa1aef6924a66a19a3ce61825cc9ac78abcd417ab62c3dfa19cf2dd"
     },
     {
       "id": "repeto:spanish-swedish:topic-18",
       "title": "Sentimientos y emociones — Känslor",
-      "pending_audio": true,
+      "file": "practice/18_feelings_and_emotions_es_se_double_2026-12-12_09-31-58.mp3",
+      "duration_ms": 307150,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 18 de 33: Sentimientos y emociones (Känslor) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Contento → Glad\n• Triste → Ledsen\n• Enfadado → Arg\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 18
+      "episode": 18,
+      "bytes": 1909132,
+      "sha256": "f77dbfbe03a981ebfe86a0ac9f4e21c49e5535b171ac1533b44607b186fff5c3"
     },
     {
       "id": "repeto:spanish-swedish:topic-19",
       "title": "Medios de transporte — Färdmedel",
-      "pending_audio": true,
+      "file": "practice/19_transport_es_se_double_2026-12-12_09-32-10.mp3",
+      "duration_ms": 271982,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 19 de 33: Medios de transporte (Färdmedel) – 25 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Coche → Bil\n• Autobús → Buss\n• Tren → Tåg\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 19
+      "episode": 19,
+      "bytes": 1673858,
+      "sha256": "a6d123da41b15dc0851dd505e6cc8943dd8fa03aeed73aafc793796e043cfd8d"
     },
     {
       "id": "repeto:spanish-swedish:topic-20",
       "title": "Naturaleza — Naturen",
-      "pending_audio": true,
+      "file": "practice/20_nature_es_se_double_2026-12-12_09-32-21.mp3",
+      "duration_ms": 278060,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 20 de 33: Naturaleza (Naturen) – 27 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Bosque → Skog\n• Mar → Hav\n• Lago → Sjö\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 20
+      "episode": 20,
+      "bytes": 1651159,
+      "sha256": "1c3fe7da4ea8214b04785d9ff451c886a52faed31c606aaa23deda851fbdfb2c"
     },
     {
       "id": "repeto:spanish-swedish:topic-21",
       "title": "Fiestas y celebraciones — Högtider och firande",
-      "pending_audio": true,
+      "file": "practice/21_holidays_and_celebrations_es_se_double_2026-12-12_09-32-32.mp3",
+      "duration_ms": 257382,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 21 de 33: Fiestas y celebraciones (Högtider och firande) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Cumpleaños → Födelsedag\n• ¡Feliz cumpleaños! → Grattis på födelsedagen!\n• Navidad → Jul\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 21
+      "episode": 21,
+      "bytes": 1634177,
+      "sha256": "5d852bd447ea450cee0dae81fcd853da579338cd74e79dfbe5c741519bccc0b0"
     },
     {
       "id": "repeto:spanish-swedish:topic-22",
       "title": "Rutina diaria — Vardagsrutiner",
-      "pending_audio": true,
+      "file": "practice/22_daily_routine_es_se_double_2026-12-12_09-32-42.mp3",
+      "duration_ms": 323219,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 22 de 33: Rutina diaria (Vardagsrutiner) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Despertarse → Vakna\n• Levantarse → Stiga upp\n• Lavarse los dientes → Borsta tänderna\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 22
+      "episode": 22,
+      "bytes": 2101464,
+      "sha256": "c77a494f4d50191d0cd3c5a1e87572e89b51f7589e216e18f98000ac66f7c927"
     },
     {
       "id": "repeto:spanish-swedish:topic-23",
       "title": "Preguntas y peticiones — Fråga och be om hjälp",
-      "pending_audio": true,
+      "file": "practice/23_asking_and_requests_es_se_double_2026-12-12_09-32-54.mp3",
+      "duration_ms": 274900,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 23 de 33: Preguntas y peticiones (Fråga och be om hjälp) – 26 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¿Puedes ayudarme? → Kan du hjälpa mig?\n• ¡Socorro! → Hjälp!\n• ¡Por favor! → Snälla!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 23
+      "episode": 23,
+      "bytes": 1661476,
+      "sha256": "166c0665eaf418aa241bfb4de1f9930b1ae0c5c8e2c51a755384c3101a806002"
     },
     {
       "id": "repeto:spanish-swedish:topic-24",
       "title": "Contrarios — Motsatser",
-      "pending_audio": true,
+      "file": "practice/24_opposites_es_se_double_2026-12-12_09-33-05.mp3",
+      "duration_ms": 290007,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 24 de 33: Contrarios (Motsatser) – 28 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Grande → Stor\n• Pequeño → Liten\n• Largo → Lång\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 24
+      "episode": 24,
+      "bytes": 1726799,
+      "sha256": "60a26d6c177dbb4f2764263786122a2f014969bf5c495642ddc6769da4ef8d7d"
     },
     {
       "id": "repeto:spanish-swedish:topic-25",
       "title": "Acciones y verbos — Handlingar och verb",
-      "pending_audio": true,
+      "file": "practice/25_actions_and_verbs_es_se_double_2026-12-12_09-33-17.mp3",
+      "duration_ms": 423631,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 25 de 33: Acciones y verbos (Handlingar och verb) – 41 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Andar → Gå\n• Correr → Springa\n• Saltar → Hoppa\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 25
+      "episode": 25,
+      "bytes": 2537183,
+      "sha256": "157f02a856ad787aff70cf5c7fd4c2c5efa5e3f8836bd0bd73d18b8b795f79d7"
     },
     {
       "id": "repeto:spanish-swedish:topic-26",
       "title": "Lugares de la ciudad — Platser i staden",
-      "pending_audio": true,
+      "file": "practice/26_places_in_town_es_se_double_2026-12-12_09-33-35.mp3",
+      "duration_ms": 252484,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 26 de 33: Lugares de la ciudad (Platser i staden) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Parque → Park\n• Parque infantil → Lekplats\n• Tienda → Affär\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 26
+      "episode": 26,
+      "bytes": 1566743,
+      "sha256": "e68dc68e6a5d7f35aebca031938d600c3637ca17be889fdcc04b3e225af3bb7a"
     },
     {
       "id": "repeto:spanish-swedish:topic-27",
       "title": "Tecnología — Teknik",
-      "pending_audio": true,
+      "file": "practice/27_technology_es_se_double_2026-12-12_09-33-45.mp3",
+      "duration_ms": 243537,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 27 de 33: Tecnología (Teknik) – 22 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Teléfono → Telefon\n• Teléfono móvil → Mobiltelefon\n• Ordenador → Dator\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 27
+      "episode": 27,
+      "bytes": 1515147,
+      "sha256": "8bdd731551d0d2071f607713f7e5241381842cec97537a6d980e0adb1fa1e9b3"
     },
     {
       "id": "repeto:spanish-swedish:topic-28",
       "title": "Música y arte — Musik och konst",
-      "pending_audio": true,
+      "file": "practice/28_music_and_art_es_se_double_2026-12-12_09-33-54.mp3",
+      "duration_ms": 248749,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 28 de 33: Música y arte (Musik och konst) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Música → Musik\n• Canción → Sång\n• Baile → Dans\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 28
+      "episode": 28,
+      "bytes": 1529915,
+      "sha256": "6a81afdfba43371525447da5574bd3c70c9f31e0470decbd3c8313fb97b25076"
     },
     {
       "id": "repeto:spanish-swedish:topic-29",
       "title": "Expresiones de cortesía — Artiga fraser",
-      "pending_audio": true,
+      "file": "practice/29_polite_phrases_es_se_double_2026-12-12_09-34-04.mp3",
+      "duration_ms": 177915,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 29 de 33: Expresiones de cortesía (Artiga fraser) – 17 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• Por favor. → Snälla.\n• ¡Gracias! → Tack!\n• ¡Muchas gracias! → Tack så mycket!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 29
+      "episode": 29,
+      "bytes": 1055487,
+      "sha256": "6caa45a2e8ddce473c5f50b2dea36f87068ee2b56e52e8ce7a00887b08962ba1"
     },
     {
       "id": "repeto:spanish-swedish:topic-30",
       "title": "Repaso — Repetition",
-      "pending_audio": true,
+      "file": "practice/30_review_and_recap_es_se_double_2026-12-12_09-34-11.mp3",
+      "duration_ms": 130061,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 30 de 33: Repaso (Repetition) – 11 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Bien hecho! → Bra gjort!\n• ¡Estás aprendiendo un idioma nuevo! → Du lär dig ett nytt språk!\n• ¡Vamos a practicar! → Nu övar vi!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 30
+      "episode": 30,
+      "bytes": 841894,
+      "sha256": "cf9375b3d7778b74a53be3c71f90046ed277da6ad9fb2faf962131fb9df3b40e"
     },
     {
       "id": "repeto:spanish-swedish:topic-31",
       "title": "¡Ya está aquí el invierno! — Nu är vintern här!",
-      "pending_audio": true,
+      "file": "practice/31_winter_is_here_es_se_double_2026-12-12_09-34-16.mp3",
+      "duration_ms": 304687,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 31 de 33: ¡Ya está aquí el invierno! (Nu är vintern här!) – 24 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• ¡Ya está aquí el invierno! → Nu är vintern här!\n• Hace frío fuera. → Det är kallt ute.\n• Está nevando. → Det snöar.\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 31
+      "episode": 31,
+      "bytes": 2074559,
+      "sha256": "be04dc82ba5f352819e52d1ae85045e1dea77a9c86612ba273f77569f11449e1"
     },
     {
       "id": "repeto:spanish-swedish:topic-32",
       "title": "En el mercado de Navidad — På julmarknaden",
-      "pending_audio": true,
+      "file": "practice/32_at_the_christmas_market_es_se_double_2026-12-12_09-34-27.mp3",
+      "duration_ms": 287187,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 32 de 33: En el mercado de Navidad (På julmarknaden) – 23 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• El mercado de Navidad → En julmarknad\n• Vamos al mercado de Navidad. → Vi går till julmarknaden.\n• ¡Mira las luces! → Titta på ljusen!\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 32
+      "episode": 32,
+      "bytes": 1930800,
+      "sha256": "b59290204e3081fcdc0773f8345fc479cb0864cff0e48d45b3f689c90fc28ffc"
     },
     {
       "id": "repeto:spanish-swedish:topic-33",
       "title": "En las pistas de esquí — I skidbacken",
-      "pending_audio": true,
+      "file": "practice/33_on_the_slopes_es_se_double_2026-12-12_09-34-37.mp3",
+      "duration_ms": 479494,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Tema 33 de 33: En las pistas de esquí (I skidbacken) – 35 frases.\n\nOyes una palabra o una frase en español. Dila en sueco durante la pausa, antes de oír la respuesta. Cada frase en sueco suena dos veces: escucha y repite.\n\nEjemplos de este episodio:\n• En las pistas de esquí → I skidbacken\n• Hay que encerar mis esquís. → Mina skidor behöver vallas.\n• ¿Me puede afilar los cantos también? → Kan du slipa kanterna också?\n\nConsejo: vuelve a escuchar hasta que respondas antes que la voz grabada.",
       "season": 1,
-      "episode": 33
+      "episode": 33,
+      "bytes": 3413195,
+      "sha256": "7a15e7bbcf7af3303ec66fc585661e9c1c0566605c84f6591115a5945f14cd6c"
     },
     {
       "id": "magical_radio:es:sv:chapter-01",
       "title": "La radio mágica: La mesa vieja — Det gamla bordet",
-      "pending_audio": true,
+      "file": "stories/magical_radio/01_chapter_01_es_sv_2026-12-12_09-44-00.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 311118,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Capítulo 1 de 8 del cuento «La radio mágica» (Den magiska radion). Dos hermanos encuentran una vieja radio de madera en un mercadillo. De repente, la radio zumba y aparece un mensaje dorado dirigido a ellos.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 1
+      "episode": 1,
+      "bytes": 2099679,
+      "sha256": "a32d46514d2cc6e74d99526c61f1819ccacb43a22511fbf86654338fe0ccf343"
     },
     {
       "id": "magical_radio:es:sv:chapter-02",
       "title": "La radio mágica: Una voz en la radio — En röst ur radion",
-      "pending_audio": true,
+      "file": "stories/magical_radio/02_chapter_02_es_sv_2026-12-12_09-44-00.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 268843,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Capítulo 2 de 8 del cuento «La radio mágica» (Den magiska radion). En casa, los niños pulsan el botón azul. De la radio sale una nubecita que huele a canela y una voz alegre les habla de un ratón que tiene una llave importante.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 2
+      "episode": 2,
+      "bytes": 1771963,
+      "sha256": "c00c1fa9ba96c2b574f2a9f010ef2ce6551c1073370b6b7d02d629409d1a03b1"
     },
     {
       "id": "magical_radio:es:sv:chapter-03",
       "title": "La radio mágica: Un ratón debajo del árbol — En mus under trädet",
-      "pending_audio": true,
+      "file": "stories/magical_radio/03_chapter_03_es_sv_2026-12-12_09-44-00.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 346737,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Capítulo 3 de 8 del cuento «La radio mágica» (Den magiska radion). Con una linterna, queso y la radio, los hermanos se acercan al árbol viejo. Un ratoncito les da una llave a cambio del queso y entre las raíces descubren una puerta pequeña.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 3
+      "episode": 3,
+      "bytes": 2358067,
+      "sha256": "d210647cfc3a9ec39bd1eebcfe4cefa278da0faf36ce738e01f97995945e141e"
     },
     {
       "id": "magical_radio:es:sv:chapter-04",
       "title": "La radio mágica: Escaleras abajo — Trappan ner",
-      "pending_audio": true,
+      "file": "stories/magical_radio/04_chapter_04_es_sv_2026-12-12_09-44-00.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 282074,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Capítulo 4 de 8 del cuento «La radio mágica» (Den magiska radion). La llave de plata abre la puerta. Unas escaleras de piedra conducen a una biblioteca con libros voladores y flores luminosas en las paredes.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 4
+      "episode": 4,
+      "bytes": 1801802,
+      "sha256": "74cf7de53fe95e43fecee7492868e925cecca3ff3254e1fc41802cff4b243da5"
     },
     {
       "id": "magical_radio:es:sv:chapter-05",
       "title": "La radio mágica: El libro volador — Den flygande boken",
-      "pending_audio": true,
+      "file": "stories/magical_radio/05_chapter_05_es_sv_2026-12-12_09-44-00.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 279058,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Capítulo 5 de 8 del cuento «La radio mágica» (Den magiska radion). Un libro dorado aterriza en el hombro de la niña y la radio revela un hechizo que arregla las cosas rotas.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 5
+      "episode": 5,
+      "bytes": 1824241,
+      "sha256": "a175be45fb53cafe385bb1e644ec3f42d75a351693d95062a20020ae22cf1791"
     },
     {
       "id": "magical_radio:es:sv:chapter-06",
       "title": "La radio mágica: El primer hechizo — Den första trollformeln",
-      "pending_audio": true,
+      "file": "stories/magical_radio/06_chapter_06_es_sv_2026-12-12_09-44-00.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 222458,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Capítulo 6 de 8 del cuento «La radio mágica» (Den magiska radion). Es hora de probar el hechizo en una brújula rota. ¿Funcionará? ¿Y quién espera detrás de la puerta verde?\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "bytes": 1450143,
+      "sha256": "785e1ed82ddb7047f5eee0f98a5208c1e1f575dba9239303eff720cfc773e8f8"
     },
     {
       "id": "magical_radio:es:sv:chapter-07",
       "title": "La radio mágica: El pájaro dorado — Den gyllene fågeln",
-      "pending_audio": true,
+      "file": "stories/magical_radio/07_chapter_07_es_sv_2026-12-12_09-44-00.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 361680,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Capítulo 7 de 8 del cuento «La radio mágica» (Den magiska radion). Detrás de la puerta hay un jardín subterráneo. Un pájaro dorado hace tictac como un reloj en lugar de cantar; le falta una piedrecita en un ala y la radio guarda un secreto.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 7
+      "episode": 7,
+      "bytes": 2558772,
+      "sha256": "7af5a282534e1e94a253a3f0677e753dfcf9443761ff61ce75bab8f9646836c3"
     },
     {
       "id": "magical_radio:es:sv:chapter-08",
       "title": "La radio mágica: El gran concierto — Den stora konserten",
-      "pending_audio": true,
+      "file": "stories/magical_radio/08_chapter_08_es_sv_2026-12-12_09-44-00.mp3",
+      "image": "images/stories/magical_radio/cover.jpeg",
+      "duration_ms": 234517,
       "published": "2026-12-12T08:27:42+00:00",
       "description": "Capítulo 8 de 8 del cuento «La radio mágica» (Den magiska radion). ¡El final! ¿Conseguirán los hermanos arreglar al pájaro dorado? La historia termina con cantos, mariposas que bailan y la promesa de una nueva aventura.\n\nCómo es el episodio:\n1. Escucha el capítulo completo en sueco. No hace falta entenderlo todo.\n2. Practica palabras y expresiones del capítulo: una pista en español, una pausa y la respuesta en sueco.\n3. Vuelve a escuchar el capítulo y comprueba cuánto entiendes.\n\nUna señal sonora separa las partes. Escucha en orden, empezando por el capítulo 1.",
-      "image": "images/stories/magical_radio/cover.jpeg",
       "season": 2,
-      "episode": 8
+      "episode": 8,
+      "bytes": 1586475,
+      "sha256": "81c06bc1ee6de3caced1e31b6223e834c0b7ca53a51d21c83c32fdc3f1f89db0"
     }
   ],
   "seasons": {
