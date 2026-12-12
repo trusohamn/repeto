@@ -448,7 +448,7 @@ async def build_audio_tracks(
     if targets is None:
         targets = tuple(lang for lang in ("se", "pl", "en", "ru") if lang != source)
     if not targets or any(lang not in LANGUAGES for lang in targets):
-        raise ValueError("Select at least one supported target language: se, en, pl, ru, es.")
+        raise ValueError(f"Select at least one supported target language: {', '.join(LANGUAGES)}.")
     if source in targets or len(set(targets)) != len(targets):
         raise ValueError("Targets must be unique and different from the source language.")
     selected_languages = (source, *targets)

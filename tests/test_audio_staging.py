@@ -52,6 +52,18 @@ class FakeStorage:
 
 
 class AudioStagingTests(unittest.TestCase):
+    def test_german_and_french_source_manifest_round_trip(self):
+        for source in ("de", "fr"):
+            with self.subTest(source=source):
+                target = StagingTarget("practice", self.item.course, source, "pl")
+                fingerprint = input_fingerprint(self.root, [target])
+                manifest = make_manifest(
+                    12, "0123456789abcdef0123456789abcdef01234567",
+                    fingerprint, [target], [self.item],
+                )
+                path = write_manifest(self.root, manifest)
+                self.assertEqual(read_manifest(path).targets, (target,))
+
     def setUp(self) -> None:
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)

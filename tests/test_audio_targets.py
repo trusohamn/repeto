@@ -10,6 +10,23 @@ from audio_targets import AudioTarget, infer_audio_targets, render_report  # pyr
 
 
 class AudioTargetTests(unittest.TestCase):
+    def test_pending_german_and_french_source_directions_are_inferred(self):
+        for source, target in (("de", "sv"), ("fr", "de")):
+            with self.subTest(source=source, target=target):
+                slug = f"test-{source}-{target}"
+                self._write(
+                    self.head / f"podcast/{slug}/course.json",
+                    {"source_language": source, "target_language": target, "episodes": [
+                        {"id": f"repeto:{slug}:topic-01", "pending_audio": True},
+                        {"id": f"magical_radio:{source}:{target}:chapter-01", "pending_audio": True},
+                    ]},
+                )
+                inferred = [item for item in infer_audio_targets(self.base, self.head) if item.course == slug]
+                self.assertEqual(inferred, [
+                    AudioTarget("practice", slug, source, "se" if target == "sv" else target, topics=("Greetings",)),
+                    AudioTarget("story", slug, source, target, "magical_radio", (1,)),
+                ])
+
     def setUp(self) -> None:
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)

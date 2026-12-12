@@ -655,7 +655,7 @@ class RendererTests(unittest.TestCase):
         assert call is not None
         self.assertEqual(call.kwargs, {
             "source": "en", "targets": ("pl",), "double_output": False,
-            "engine": "azure",
+            "engine": "azure", "speech_cache": None, "validate_only": False,
         })
 
     def test_cli_can_select_edge_engine(self):

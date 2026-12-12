@@ -1121,7 +1121,7 @@ def package_podcasts(
                         target, story_titles, chapter, len(transcript["chapters"]),
                         source=source_language,
                     )
-                    if source_language in ("sv", "pl", "en", "ru", "es") and target in copy.LANGUAGES
+                    if source_language in copy.PRACTICE_SEASONS and target in copy.LANGUAGES
                     else "Listen to the complete chapter in the target language, "
                     "practice vocabulary with native-language prompts, then listen "
                     "to the same chapter again."
@@ -1144,7 +1144,7 @@ def package_podcasts(
         _write_json(existing_catalog, catalog)
         if (
             not args.podcast_course
-            and source_language in ("sv", "pl", "en", "ru", "es")
+            and source_language in copy.PRACTICE_SEASONS
             and target in copy.LANGUAGES
         ):
             catalog = copy.refresh_course(course, {transcript["story_id"]: transcript})

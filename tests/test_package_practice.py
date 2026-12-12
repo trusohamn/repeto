@@ -61,6 +61,41 @@ def write_render(
 
 
 class PackagePracticeTests(unittest.TestCase):
+    def test_german_and_french_source_packaging_uses_localized_season(self):
+        for source, target, season in (("de", "en", "Übungen"), ("fr", "de", "Pratique")):
+            with self.subTest(source=source), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                item = {"id": "phrase_000001", "topic": "Greetings", "se": "Hej!",
+                        "pl": "Cześć!", "en": "Hello!", "ru": "Привет!",
+                        "de": "Hallo!", "fr": "Bonjour!"}
+                transcript = root / "transcript.json"
+                transcript.write_text(json.dumps([item]), encoding="utf-8")
+                titles = root / "topics.json"
+                titles.write_text(json.dumps({"Greetings": {source: "Source", target: "Target"}}))
+                renders = root / "renders"
+                renders.mkdir()
+                write_render(renders, 1, "Greetings", [item], source, target)
+                slug = f"test-{source}-{target}"
+                course = root / "podcast" / slug
+                course.mkdir(parents=True)
+                (course / "cover.jpeg").write_bytes(b"cover")
+                (course / "course.json").write_text(json.dumps({
+                    "source_language": source, "target_language": target,
+                    "episodes": [{"id": f"repeto:{slug}:topic-01", "title": "Original",
+                                  "description": "Original", "season": 1, "episode": 1,
+                                  "pending_audio": True}],
+                }))
+                args = package_practice.create_parser().parse_args([
+                    "--source", source, "--target", target, "--course", slug,
+                    "--renders", str(renders), "--transcript", str(transcript),
+                    "--topic-titles", str(titles), "--podcast-root", str(root / "podcast"),
+                    "--skip-site-build",
+                ])
+                result = package_practice.package(args)
+                self.assertEqual(result["seasons"]["1"], season)
+                self.assertNotIn("pending_audio", result["episodes"][0])
+                self.assertEqual(result["episodes"][0]["description"], "Original")
+
     def test_selected_topics_update_in_place_without_touching_other_episodes(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

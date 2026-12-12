@@ -20,6 +20,42 @@ def expected_episode_count(args):
 
 
 class DraftPackagingTests(unittest.TestCase):
+    def test_german_and_french_sources_cover_every_other_target(self):
+        labels = {"de": ("Übungen", "So hörst du zu"),
+                  "fr": ("Pratique", "Comment écouter")}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for source in labels:
+                for target in ("sv", "pl", "en", "ru", "es", "de", "fr"):
+                    if source == target:
+                        continue
+                    with self.subTest(source=source, target=target):
+                        slug = f"test-{source}-{target}"
+                        args = package_draft.create_parser().parse_args([
+                            "--source", source, "--target", target, "--course", slug,
+                            "--output-root", str(root / slug),
+                            "--cover", str(ROOT / "podcast/english-russian/cover.jpeg"),
+                        ])
+                        catalog = package_draft.package(args)
+                        course = root / slug / slug
+                        self.assertEqual(len(catalog["episodes"]), expected_episode_count(args))
+                        self.assertEqual(catalog["seasons"]["1"], labels[source][0])
+                        story = next(ep for ep in catalog["episodes"] if ep["season"] == 2)
+                        self.assertTrue(story["id"].startswith(f"magical_radio:{source}:{target}:"))
+                        self.assertIn("1", story["description"])
+                        self.assertTrue(all(ep.get("pending_audio") is True for ep in catalog["episodes"]))
+                        self.assertIn(labels[source][1], (course / "index.html").read_text())
+                        self.assertIn(f'lang="{source}"', (course / "index.html").read_text())
+                        home = (root / slug / "index.html").read_text()
+                        self.assertIn(f'data-source="{source}"', home)
+                        self.assertIn(f'data-target="{target}"', home)
+                        self.assertTrue((course / "transcripts/season-2-episode-01.html").is_file())
+                        items = ET.parse(course / "feed.xml").findall("./channel/item")
+                        self.assertEqual(len(items), len(catalog["episodes"]))
+                        self.assertTrue(all(item.find("enclosure") is None for item in items))
+                        with self.assertRaisesRegex(ValueError, "Pending audio"):
+                            podcast.build_feed(course, "https://example.com")
+
     def test_install_preserves_cover_is_idempotent_and_feed_keeps_artwork(self):
         with tempfile.TemporaryDirectory(dir=ROOT / "output") as directory:
             root = Path(directory)

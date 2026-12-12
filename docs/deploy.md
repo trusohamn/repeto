@@ -63,6 +63,10 @@ The PR must include:
   `<story-id>:<source>:<target>:chapter-NN` format. The requested narration
   direction, source and target chapter text, titles, and vocabulary must be
   present in the story inputs.
+- German (`de`) and French (`fr`), like the other supported languages, may
+  be either the prompt source or the answer target. Swedish uses `se` for
+  practice and `sv` for story and catalog directions. Story narration always
+  uses the target language; source-language summaries are used for descriptions.
 - Azure Speech, production R2, and private R2 cache credentials configured as
   the environment secrets listed under [One-time setup](#one-time-setup).
   Generation runs on trusted scripts from `main`, so pipeline changes must be

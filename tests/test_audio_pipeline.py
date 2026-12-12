@@ -43,6 +43,28 @@ class FakeStorage:
 
 
 class AudioPipelineTests(unittest.TestCase):
+    def test_new_source_renderer_commands_keep_target_narration(self):
+        for source in ("de", "fr"):
+            for target in ("sv", "pl", "en", "ru", "es", "de", "fr"):
+                if source == target:
+                    continue
+                with self.subTest(source=source, target=target):
+                    for kind in ("practice", "story"):
+                        target_code = "se" if kind == "practice" and target == "sv" else target
+                        audio_target = audio_pipeline.AudioTarget(
+                            kind, "test-course", source, target_code,
+                            "magical_radio" if kind == "story" else None,
+                            (1,) if kind == "story" else (),
+                            ("Greetings",) if kind == "practice" else (),
+                        )
+                        command = audio_pipeline._renderer_command(
+                            audio_target, self.root, self.root / "work", validate_only=True,
+                        )
+                        self.assertEqual(command[command.index("--target") + 1], target_code)
+                        source_flag = "--source" if kind == "practice" else "--source-language"
+                        self.assertEqual(command[command.index(source_flag) + 1], source)
+                        self.assertIn("--validate-only", command)
+
     def setUp(self) -> None:
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
