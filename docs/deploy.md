@@ -129,12 +129,29 @@ audio files are outside the supported pipeline format.
   different content at an immutable key fails instead of overwriting it.
   Upload, validation, or verification failures stop the process and are
   reported on the PR.
+- GitHub REST operations for head checks, approval consumption and comments
+  retry HTTP 429, 500, 502, 503 and 504 and connection failures up to four
+  attempts with 1, 2 and 4 second delays. Other errors fail immediately.
+  Head checks still require an exact 40-character approved SHA; an unavailable,
+  malformed or changed head stops the run. A label-removal timeout followed by
+  a missing-label response also stops the run rather than assuming approval was
+  consumed. Comment creation checks for its marker again after an ambiguous
+  failure; a very delayed GitHub write could still create a duplicate.
+- After a failed run, inspect its logs, PR head, metadata commit and staging
+  manifest before recovery, especially if failure occurred after staging or
+  after pushing metadata. The failure comment itself may be unavailable if
+  GitHub remains down or trusted checkout fails. Do not assume that a failed
+  comment means audio was not staged or that another generation is authorized.
+  A new generation attempt requires explicit `publish-audio` approval for the
+  then-current revision, and may incur paid synthesis.
 
 ## Components
 
 - [publish-audio.yml](../.github/workflows/publish-audio.yml) reports inferred
   targets on PR open/update, consumes the `publish-audio` label, and runs
   trusted generation and staging code.
+- [publish_audio_github.py](../code/publish_audio_github.py) handles bounded
+  GitHub REST retries, exact approved-head checks, and marked PR comments.
 - [audio_targets.py](../code/audio_targets.py) identifies affected packaged
   practice topics and story chapters without performing synthesis.
 - [audio_pipeline.py](../code/audio_pipeline.py) validates every inferred

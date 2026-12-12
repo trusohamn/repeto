@@ -52,16 +52,8 @@ jobs:
       - name: Report affected audio targets
         run: |
           report=$(python trusted/code/audio_targets.py --base trusted --head pr)
-          marker='<!-- repeto-audio-target-report -->'
-          body="$marker"$'\n\n'"$report"
-          comment_id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$PR/comments" \
-            --jq ".[] | select(.body | contains(\"$marker\")) | .id" | tail -n 1)
-          if [ -n "$comment_id" ]; then
-            gh api "repos/$GITHUB_REPOSITORY/issues/comments/$comment_id" \
-              -X PATCH -f body="$body" >/dev/null
-          else
-            gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "$body"
-          fi
+          printf '%s\n' "$report" | python trusted/code/publish_audio_github.py comment \
+            --marker '<!-- repeto-audio-target-report -->'
 
   pull-request:
     if: >-
@@ -80,15 +72,15 @@ jobs:
       HEAD_SHA: ${{ github.event.pull_request.head.sha }}
       HEAD_REF: ${{ github.event.pull_request.head.ref }}
     steps:
-      - name: Consume approval
-        run: gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --remove-label publish-audio
-
       - name: Check out trusted code from main
         uses: actions/checkout@v6
         with:
           ref: ${{ github.sha }}
           path: trusted
           persist-credentials: false
+
+      - name: Consume approval
+        run: python3 trusted/code/publish_audio_github.py consume-approval
 
       # The PR checkout is treated only as data; all executed scripts come from trusted/.
       - name: Check out the approved PR revision
@@ -106,12 +98,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Check the approved revision is still the PR head
-        run: |
-          current=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json headRefOid --jq .headRefOid)
-          if [ "$current" != "$HEAD_SHA" ]; then
-            echo "::error::The PR changed after approval ($current). Re-add the label to approve it."
-            exit 1
-          fi
+        run: python trusted/code/publish_audio_github.py check-head "$HEAD_SHA"
 
       - name: Generate, verify, and stage audio for the approved revision
         working-directory: pr
@@ -138,11 +125,7 @@ jobs:
       - name: Commit staging manifest and audio metadata to the PR branch
         working-directory: pr
         run: |
-          current=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json headRefOid --jq .headRefOid)
-          if [ "$current" != "$HEAD_SHA" ]; then
-            echo "::error::The PR changed during audio generation ($current). Re-add the label to approve it."
-            exit 1
-          fi
+          python ../trusted/code/publish_audio_github.py check-head "$HEAD_SHA"
           git add -A -- podcast .audio-staging
           unexpected=$(git diff --cached --name-status | grep -Ev \
             $'^([AM]\tpodcast/[^/]+/(course\\.json|feed\\.xml|index\\.html)|[AM]\t\\.audio-staging/pr-[0-9]+-[0-9a-f]{40}\\.json|D\t\\.audio-staging/pr-[0-9]+-[0-9a-f]{40}\\.json)$' || true)
@@ -156,12 +139,17 @@ jobs:
             -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
           git push origin "HEAD:refs/heads/$HEAD_REF"
           for report in "$RUNNER_TEMP"/audio-report/*.md; do
-            gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file "$report"
+            python ../trusted/code/publish_audio_github.py comment \
+              --marker "<!-- repeto-audio-report-$GITHUB_RUN_ID-$(basename "$report" .md) -->" < "$report"
           done
 
       - name: Report failure
         if: failure()
-        run: >-
-          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body
-          "Audio generation or staging failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID
-          — fix the problem and add the \`publish-audio\` label again. Uploads are safe to retry."
+        run: |
+          if [ ! -f trusted/code/publish_audio_github.py ]; then
+            echo "::error::Trusted GitHub helper unavailable; could not post the failure comment."
+            exit 1
+          fi
+          printf '%s\n' "Audio generation or staging failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID — inspect the run and existing PR metadata before deciding how to recover. A new generation attempt requires explicit approval." |
+            python3 trusted/code/publish_audio_github.py comment \
+              --marker "<!-- repeto-audio-failure-$GITHUB_RUN_ID -->"

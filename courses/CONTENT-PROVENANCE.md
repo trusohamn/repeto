@@ -16,3 +16,7 @@ On 11 December 2026, the project owner confirmed that the Polish–Russian
 course cover was created for Repeto and may be reused for that course.
 The owner also said that the story's word “Reparo” was independently chosen
 or generated for Repeto.
+
+On 11 December 2026, the project owner confirmed that the Russian–Polish,
+Russian–English and Russian–French covers were created for Repeto and may
+be reused for these courses.
