@@ -30,7 +30,24 @@ LANGUAGES = {
 }
 EXAMPLES = 3
 PRACTICE_ID = re.compile(r"repeto:[a-z0-9-]+:topic-(\d+)")
-STORY_ID = re.compile(r"([a-z0-9_-]+):(sv|pl|en|ru|es):([a-z]{2}):chapter-(\d+)")
+STORY_ID = re.compile(r"([a-z0-9_-]+):(sv|pl|en|ru|es|de|fr):([a-z]{2}):chapter-(\d+)")
+PRACTICE_SEASONS = {
+    "sv": "Övningar", "pl": "Ćwiczenia", "en": "Practice",
+    "ru": "Практика", "es": "Práctica", "de": "Übungen", "fr": "Pratique",
+}
+
+
+def _western_language(target: str, source: str) -> str:
+    target = "sv" if target == "se" else target
+    names = {
+        "de": {"sv": "Schwedisch", "pl": "Polnisch", "en": "Englisch", "ru": "Russisch",
+               "es": "Spanisch", "de": "Deutsch", "fr": "Französisch"},
+        "fr": {"sv": "le suédois", "pl": "le polonais", "en": "l’anglais", "ru": "le russe",
+               "es": "l’espagnol", "de": "l’allemand", "fr": "le français"},
+    }
+    if source not in names or target not in names[source]:
+        raise ValueError(f"No {source!r} language name configured for {target!r}.")
+    return names[source][target]
 
 
 def _names(target: str) -> tuple[str, str]:
@@ -127,6 +144,10 @@ def _russian_language(target: str) -> tuple[str, str]:
 
 
 def show_title(target: str, source: str = "sv") -> str:
+    if source == "de":
+        return f"{BRAND} – Ich lerne {_western_language(target, source)}"
+    if source == "fr":
+        return f"{BRAND} – J’apprends {_western_language(target, source)}"
     if source == "sv":
         return f"{BRAND} – Jag lär mig {_names(target)[0]}"
     if source == "pl":
@@ -143,8 +164,12 @@ def show_title(target: str, source: str = "sv") -> str:
 
 def story_name(titles: dict[str, str], target: str, source: str = "sv") -> str:
     """Story title in the source language with the target title in parentheses."""
-    if source not in ("sv", "pl", "en", "ru", "es"):
+    if source not in PRACTICE_SEASONS:
         raise ValueError(f"Unsupported source language {source!r}.")
+    if source == "de":
+        return f"„{titles[source]}“ ({titles[target]})"
+    if source == "fr":
+        return f"« {titles[source]} » ({titles[target]})"
     if source in ("ru", "es"):
         return f"«{titles[source]}» ({titles[target]})"
     if source == "en":
@@ -158,6 +183,40 @@ def show_description(
     target: str, practice_topics: int, story_titles: list[str], email: str,
     source: str = "sv",
 ) -> str:
+    if source == "de":
+        language = _western_language(target, source)
+        contents = []
+        if practice_topics:
+            contents.append(f"• Übungen: {practice_topics} kurze Themen mit Wörtern und Sätzen für den Alltag.")
+        contents.extend(f"• Geschichte {title}: Höre ein Kapitel auf {language}, übe die Wörter und höre es noch einmal." for title in story_titles)
+        return "\n\n".join([
+            f"Lerne {language} durch Zuhören und Sprechen, mit Hinweisen auf Deutsch. "
+            "Repeto.stream ist ein Audiokurs für Anfängerinnen und Anfänger jeden Alters. "
+            "Du brauchst weder Vorkenntnisse noch ein Lehrbuch.",
+            f"Du hörst ein Wort oder einen Satz auf Deutsch und kannst ihn in der Pause auf {language} sagen. "
+            "Danach hörst du die Antwort zweimal und kannst sie wiederholen.",
+            "Das erwartet dich:\n" + "\n".join(contents),
+            "Beginne mit der ersten Übung und antworte in den Pausen laut. Höre die Folgen auch mehrmals.",
+            f"Fragen, Korrekturen und Ideen sind willkommen: {email}",
+            "Die Stimmen sind KI-generiert (Microsoft Azure).",
+        ])
+    if source == "fr":
+        language = _western_language(target, source)
+        contents = []
+        if practice_topics:
+            contents.append(f"• Exercices : {practice_topics} thèmes courts avec des mots et des phrases du quotidien.")
+        contents.extend(f"• Histoire {title} : écoute un chapitre, entraîne-toi avec ses mots, puis écoute-le à nouveau." for title in story_titles)
+        return "\n\n".join([
+            f"Apprends {language} en écoutant et en parlant, avec des indications en français. "
+            "Repeto.stream est un cours audio pour les débutants de tous âges. "
+            "Aucune connaissance préalable ni manuel n’est nécessaire.",
+            "Tu entends un mot ou une phrase en français, puis tu essaies de le dire dans la langue apprise pendant la pause. "
+            "Tu entends ensuite la réponse deux fois et tu peux la répéter.",
+            "Au programme :\n" + "\n".join(contents),
+            "Commence par le premier exercice et réponds à voix haute pendant les pauses. Réécoute les épisodes autant que tu veux.",
+            f"Questions, corrections et idées sont les bienvenues : {email}",
+            "Les voix sont générées par IA (Microsoft Azure).",
+        ])
     if source == "ru":
         language, adverb = _russian_language(target)
         parts = [
@@ -394,6 +453,22 @@ def practice_description(
     target: str, number: int, total: int, titles: dict[str, str],
     items: list[dict[str, str]], source: str = "se",
 ) -> str:
+    if source in ("de", "fr"):
+        language = _western_language(target, source)
+        examples = "\n".join(f"• {item[source]} → {item[target]}" for item in items[:EXAMPLES])
+        if source == "de":
+            count = f"{len(items)} {'Ausdruck' if len(items) == 1 else 'Ausdrücke'}"
+            return (f"Thema {number} von {total}: {titles[source]} ({titles[target]}) – {count}.\n\n"
+                    f"Du hörst ein Wort oder einen Satz auf Deutsch. Sage ihn in der Pause auf {language}. "
+                    "Danach hörst du die Antwort zweimal: Höre zu und sprich mit.\n\n"
+                    f"Beispiele aus der Folge:\n{examples}\n\n"
+                    "Tipp: Höre die Folge erneut, bis du vor der Stimme antworten kannst.")
+        count = f"{len(items)} {'expression' if len(items) == 1 else 'expressions'}"
+        return (f"Thème {number} sur {total} : {titles[source]} ({titles[target]}) – {count}.\n\n"
+                f"Tu entends un mot ou une phrase en français. Pendant la pause, dis-le dans la langue que tu apprends : {language}. "
+                "Tu entends ensuite la réponse deux fois : écoute et répète.\n\n"
+                f"Exemples de l’épisode :\n{examples}\n\n"
+                "Conseil : réécoute l’épisode jusqu’à pouvoir répondre avant la voix.")
     if source == "ru":
         _, adverb = _russian_language(target)
         examples = "\n".join(
@@ -473,6 +548,24 @@ def story_description(
     target: str, story_titles: dict[str, str], chapter: dict[str, Any], total: int,
     source: str = "sv",
 ) -> str:
+    if source in ("de", "fr"):
+        language = _western_language(target, source)
+        summary = chapter.get("summary", {}).get(source)
+        if source == "de":
+            opening = f"Kapitel {chapter['chapter_number']} von {total} der Geschichte „{story_titles[source]}“ ({story_titles[target]})."
+            if summary:
+                opening += f" {summary}"
+            return (f"{opening}\n\nSo läuft die Folge ab:\n"
+                    f"1. Höre das ganze Kapitel auf {language}. Du musst nicht alles verstehen.\n"
+                    f"2. Übe Wörter und Ausdrücke: Hinweis auf Deutsch, Pause, Antwort auf {language}.\n"
+                    "3. Höre das Kapitel noch einmal.\n\nEin Klang trennt die Abschnitte. Beginne mit Kapitel 1.")
+        opening = f"Chapitre {chapter['chapter_number']} sur {total} de l’histoire « {story_titles[source]} » ({story_titles[target]})."
+        if summary:
+            opening += f" {summary}"
+        return (f"{opening}\n\nDans cet épisode :\n"
+                f"1. Écoute le chapitre entier pour découvrir {language}. Tu n’as pas besoin de tout comprendre.\n"
+                "2. Entraîne-toi avec les mots du chapitre : une indication en français, une pause, puis la réponse.\n"
+                "3. Écoute à nouveau le chapitre.\n\nUn signal sépare les parties. Commence par le chapitre 1.")
     if source == "ru":
         _, adverb = _russian_language(target)
         summary = chapter.get("summary", {}).get(source)
@@ -596,7 +689,7 @@ def refresh_course(
             f"course source {course_source!r}."
         )
     source = course_source
-    if source not in ("sv", "pl", "en", "ru", "es"):
+    if source not in PRACTICE_SEASONS:
         raise ValueError(f"{course.name}: unsupported source language {source!r}.")
     target = catalog["target_language"]
     practice_target = "se" if target == "sv" else target
@@ -641,10 +734,7 @@ def refresh_course(
     season_names = {}
     for episode in catalog["episodes"]:
         if PRACTICE_ID.fullmatch(episode["id"]):
-            season_names[str(episode["season"])] = (
-                {"sv": "Övningar", "pl": "Ćwiczenia", "en": "Practice", "ru": "Практика",
-                 "es": "Práctica"}[source]
-            )
+            season_names[str(episode["season"])] = PRACTICE_SEASONS[source]
         elif match := STORY_ID.fullmatch(episode["id"]):
             season_names[str(episode["season"])] = (
                 stories[match[1]]["titles"][source]

@@ -35,6 +35,38 @@ STORY = {
 
 
 class DescriptionTests(unittest.TestCase):
+    def test_german_and_french_copy_for_every_target(self):
+        names = {
+            "de": {"sv": "Schwedisch", "pl": "Polnisch", "en": "Englisch", "ru": "Russisch",
+                   "es": "Spanisch", "fr": "Französisch"},
+            "fr": {"sv": "le suédois", "pl": "le polonais", "en": "l’anglais", "ru": "le russe",
+                   "es": "l’espagnol", "de": "l’allemand"},
+        }
+        for source, targets in names.items():
+            for target, name in targets.items():
+                with self.subTest(source=source, target=target):
+                    self.assertIn(name, descriptions.show_title(target, source))
+                    show = descriptions.show_description(target, 1, ["Story"], "test@example.org", source)
+                    self.assertIn(name, show)
+                    self.assertIn("Microsoft Azure", show)
+                    item = {source: "prompt", target: "answer"}
+                    practice = descriptions.practice_description(target, 1, 1, item, [item], source)
+                    self.assertIn("prompt → answer", practice)
+                    self.assertIn(name, practice)
+                    chapter = {"chapter_number": 1, "summary": {source: "A unique teaser."}}
+                    story = descriptions.story_description(target, item, chapter, 1, source)
+                    self.assertIn("A unique teaser.", story)
+                    self.assertIn(name, story)
+                    without_summary = descriptions.story_description(
+                        target, item, {"chapter_number": 1}, 1, source,
+                    )
+                    self.assertNotIn("A unique teaser.", without_summary)
+                    self.assertIsNotNone(descriptions.STORY_ID.fullmatch(
+                        f"test_story:{source}:{target}:chapter-01"
+                    ))
+            with self.assertRaises(ValueError):
+                descriptions.show_title("xx", source)
+
     def test_russian_audience_copy_and_counts(self):
         self.assertEqual(descriptions.show_title("es", source="ru"), "Repeto.stream – Я учу испанский")
         self.assertEqual(

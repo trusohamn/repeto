@@ -30,6 +30,8 @@ NAMES = {
     'pl': {'sv': 'Szwedzki', 'pl': 'Polski', 'en': 'Angielski', 'ru': 'Rosyjski', 'es': 'Hiszpański', 'de': 'Niemiecki', 'fr': 'Francuski'},
     'ru': {'sv': 'Шведский', 'pl': 'Польский', 'en': 'Английский', 'ru': 'Русский', 'es': 'Испанский', 'de': 'Немецкий', 'fr': 'Французский'},
     'es': {'sv': 'Sueco', 'pl': 'Polaco', 'en': 'Inglés', 'ru': 'Ruso', 'es': 'Español', 'de': 'Alemán', 'fr': 'Francés'},
+    'de': {'sv': 'Schwedisch', 'pl': 'Polnisch', 'en': 'Englisch', 'ru': 'Russisch', 'es': 'Spanisch', 'de': 'Deutsch', 'fr': 'Französisch'},
+    'fr': {'sv': 'Suédois', 'pl': 'Polonais', 'en': 'Anglais', 'ru': 'Russe', 'es': 'Espagnol', 'de': 'Allemand', 'fr': 'Français'},
 }
 PRACTICE_KEY = {'sv': 'se'}
 
@@ -46,6 +48,19 @@ PICKER = {
            'targets': {k: v.lower() for k, v in NAMES['ru'].items()}},
     'es': {'speak': 'Hablo', 'learn': 'y quiero aprender', 'start': 'Empezar a escuchar', 'self': 'español',
            'targets': {k: v.lower() for k, v in NAMES['es'].items()}},
+    'de': {'speak': 'Ich spreche', 'learn': 'und möchte lernen:', 'start': 'Jetzt anhören', 'self': 'Deutsch',
+           'targets': NAMES['de']},
+    'fr': {'speak': 'Je parle', 'learn': 'et je veux apprendre', 'start': 'Commencer à écouter', 'self': 'français',
+           'targets': {k: v.lower() for k, v in NAMES['fr'].items()}},
+}
+PICKER_LABELS = {
+    'en': ('Language you speak', 'Language you want to learn'),
+    'sv': ('Språk du talar', 'Språk du vill lära dig'),
+    'pl': ('Język, którym mówisz', 'Język, którego chcesz się uczyć'),
+    'ru': ('Язык, на котором вы говорите', 'Язык, который вы хотите изучать'),
+    'es': ('Idioma que hablas', 'Idioma que quieres aprender'),
+    'de': ('Sprache, die du sprichst', 'Sprache, die du lernen möchtest'),
+    'fr': ('Langue que tu parles', 'Langue que tu veux apprendre'),
 }
 
 UI = {
@@ -183,6 +198,52 @@ UI = {
         'mistake_text': 'Pronto podrás sugerir una corrección aquí mismo.', 'soon': 'Próximamente',
         'until': 'Mientras tanto, escríbenos:', 'open_source': 'Repeto.stream es gratuito y de código abierto.',
         'voices': 'Voces generadas por IA (Microsoft Azure).',
+    },
+    'de': {
+        'all_episodes': 'Alle Folgen und Transkripte', 'no_transcript': 'Für diese Folge gibt es noch kein Transkript.',
+        'skip': 'Zum Inhalt springen', 'all_courses': 'Alle Kurse',
+        'episodes': ('Folge', 'Folgen'), 'topics': ('Übungsthema', 'Übungsthemen'),
+        'chapters': ('Kapitel', 'Kapitel'), 'phrases': ('Ausdruck', 'Ausdrücke'), 'listening': 'Hörzeit',
+        'hm': '{h} Std. {m} Min.', 'min': 'Min.',
+        'spotify': 'Auf Spotify hören', 'youtube': 'Auf YouTube hören', 'transcripts': 'Transkripte zum Ausdrucken',
+        'soon_spotify': 'Dieser Kurs kommt bald auf Spotify.', 'how': 'So hörst du zu',
+        'steps': [('Abspielen', 'Lege den Bildschirm zur Seite und höre zu.'),
+                  ('Laut sprechen', 'Du hörst einen Satz auf Deutsch. Sage ihn in der Pause in der neuen Sprache.'),
+                  ('Zuhören und wiederholen', 'Die Antwort wird zweimal abgespielt. Sprich mit.')],
+        'play': 'Abspielen', 'now_playing': 'Läuft gerade', 'player': 'Kursplayer',
+        'kind_story': 'Geschichte', 'episode': 'Folge', 'transcript': 'Transkript',
+        'print_season': 'Alle Transkripte drucken', 'print': 'Drucken', 'back': 'Zurück zum Kurs',
+        'hear': 'Du hörst', 'say': 'Du sagst',
+        'practice_intro': 'Du hörst die linke Spalte. Sage die rechte in der Pause laut; danach hörst du die Antwort zweimal.',
+        'part1': 'Teil 1 · Höre das Kapitel', 'part2': 'Teil 2 · Übe die Wörter',
+        'part3': 'Teil 3 · Höre das Kapitel noch einmal', 'again': 'Derselbe Text wird noch einmal gelesen.',
+        'translation': 'Übersetzung', 'mistake': 'Einen Fehler entdeckt?',
+        'mistake_text': 'Bald kannst du hier eine Korrektur vorschlagen.', 'soon': 'Demnächst',
+        'until': 'Schreib uns bis dahin:', 'open_source': 'Repeto.stream ist kostenlos und quelloffen.',
+        'voices': 'KI-generierte Stimmen (Microsoft Azure).',
+    },
+    'fr': {
+        'all_episodes': 'Tous les épisodes et transcriptions', 'no_transcript': 'Cet épisode n’a pas encore de transcription.',
+        'skip': 'Aller au contenu', 'all_courses': 'Tous les cours',
+        'episodes': ('épisode', 'épisodes'), 'topics': ('thème de pratique', 'thèmes de pratique'),
+        'chapters': ('chapitre', 'chapitres'), 'phrases': ('expression', 'expressions'), 'listening': 'd’écoute',
+        'hm': '{h} h {m} min', 'min': 'min',
+        'spotify': 'Écouter sur Spotify', 'youtube': 'Écouter sur YouTube', 'transcripts': 'Transcriptions à imprimer',
+        'soon_spotify': 'Ce cours arrive bientôt sur Spotify.', 'how': 'Comment écouter',
+        'steps': [('Lance la lecture', 'Pose ton écran et écoute.'),
+                  ('Parle à voix haute', 'Tu entends une phrase en français. Dis-la dans la nouvelle langue pendant la pause.'),
+                  ('Écoute et répète', 'La réponse passe deux fois. Répète avec la voix.')],
+        'play': 'Lecture', 'now_playing': 'En cours de lecture', 'player': 'Lecteur du cours',
+        'kind_story': 'Histoire', 'episode': 'Épisode', 'transcript': 'Transcription',
+        'print_season': 'Imprimer toutes les transcriptions', 'print': 'Imprimer', 'back': 'Retour au cours',
+        'hear': 'Tu entends', 'say': 'Tu dis',
+        'practice_intro': 'Tu entends la colonne de gauche. Dis celle de droite à voix haute pendant la pause, puis écoute la réponse deux fois.',
+        'part1': 'Partie 1 · Écoute le chapitre', 'part2': 'Partie 2 · Entraîne-toi avec les mots',
+        'part3': 'Partie 3 · Écoute à nouveau le chapitre', 'again': 'Le même texte est lu une nouvelle fois.',
+        'translation': 'Traduction', 'mistake': 'Une erreur ?',
+        'mistake_text': 'Tu pourras bientôt proposer une correction ici.', 'soon': 'Bientôt',
+        'until': 'En attendant, écris-nous :', 'open_source': 'Repeto.stream est gratuit et libre.',
+        'voices': 'Voix générées par IA (Microsoft Azure).',
     },
 }
 
@@ -397,6 +458,7 @@ def build_home(courses: list[dict], base_url: str, assets: dict) -> str:
         words = PICKER[source]
         picker_data[source] = {
             'speak': words['speak'], 'learn': words['learn'], 'start': words['start'],
+            'speak_label': PICKER_LABELS[source][0], 'learn_label': PICKER_LABELS[source][1],
             'courses': [{
                 'target': c['target_language'], 'name': words['targets'][c['target_language']],
                 'href': f'{c["slug"]}/', 'cover': f'{c["slug"]}/{c["cover"]}', 'title': short_title(c['title']),

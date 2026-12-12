@@ -42,8 +42,8 @@ The commands below use macOS/Linux paths. On Windows, use
 Supported language codes are `en`, `pl`, `ru`, `es` (Spain Spanish),
 `de` (Germany German), `fr` (France French), and
 Swedish: **`se` for practice, `sv` for stories and podcast catalogs**.
-Prompt (source) languages are Swedish, Polish, English, Russian and Spanish;
-German and French are currently target languages only.
+All seven languages can be used as prompts (source) or answers (target), subject
+to complete translations being available for the selected direction.
 Source means the listener's prompt language; target means the language learned.
 Always select the target explicitly, especially Spanish.
 

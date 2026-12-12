@@ -37,7 +37,7 @@ const listbox=(select,n)=>{const btn=document.createElement('button'),pop=docume
  const items=()=>[...pop.children];
  const mark=i=>{active=(i+items().length)%items().length;items().forEach((li,j)=>li.classList.toggle('active',j===active));
   pop.setAttribute('aria-activedescendant',items()[active].id);items()[active].scrollIntoView({block:'nearest'})};
- const sync=()=>{const o=select.options[select.selectedIndex];btn.textContent=o?o.text:'';if(o&&o.lang)btn.lang=o.lang;else btn.removeAttribute('lang');
+ const sync=()=>{const o=select.options[select.selectedIndex];btn.textContent=o?o.text:'';btn.setAttribute('aria-label',select.getAttribute('aria-label'));pop.setAttribute('aria-label',select.getAttribute('aria-label'));if(o&&o.lang)btn.lang=o.lang;else btn.removeAttribute('lang');
   pop.replaceChildren(...[...select.options].map((o,j)=>{const li=document.createElement('li');li.id=`${pop.id}-${j}`;li.setAttribute('role','option');
    li.textContent=o.text;if(o.lang)li.lang=o.lang;li.setAttribute('aria-selected',String(o.selected));
    li.addEventListener('click',()=>choose(j));li.addEventListener('pointermove',()=>mark(j));return li}))};
@@ -65,6 +65,7 @@ if(pickData){const data=JSON.parse(pickData.textContent),box=pickData.closest('.
   cover.href=go.href=c.href;cover.querySelector('img').src=c.cover;box.querySelector('.meta').textContent=c.meta;
   go.textContent=d.start+' →';syncSp();syncLe();cover.classList.remove('swap');void cover.offsetWidth;cover.classList.add('swap');};
  const fill=()=>{const d=data[sp.value],keep=le.value;box.lang=sp.value;
+  sp.setAttribute('aria-label',d.speak_label);le.setAttribute('aria-label',d.learn_label);
   box.querySelector('[data-word=speak]').textContent=d.speak;box.querySelector('[data-word=learn]').textContent=d.learn;
   le.replaceChildren(...d.courses.map(c=>new Option(c.name,c.target)));
   if(d.courses.some(c=>c.target===keep))le.value=keep;show();};

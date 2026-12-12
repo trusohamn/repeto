@@ -123,10 +123,11 @@ def package(args: argparse.Namespace) -> dict[str, Any]:
     """Validate renders, move them into the course, and rebuild every feed."""
     source, target = args.source, args.target
     catalog_target = "sv" if target == "se" else target
-    if catalog_target not in _load("descriptions").LANGUAGES:
+    copy = _load("descriptions")
+    if catalog_target not in copy.LANGUAGES:
         raise ValueError(f"No Swedish language name configured for {target!r}.")
-    if source not in ("se", "pl", "en", "ru", "es"):
-        raise ValueError("Podcast copy supports only --source se, pl, en, ru or es.")
+    if ("sv" if source == "se" else source) not in copy.PRACTICE_SEASONS:
+        raise ValueError(f"Unsupported podcast source language: {source!r}.")
     catalog_source = "sv" if source == "se" else source
     topics = renderer.load_topics(args.transcript)
     requested = getattr(args, "topic", None)
@@ -141,7 +142,6 @@ def package(args: argparse.Namespace) -> dict[str, Any]:
     if _podcast_builder().find_image(course / "cover.jpeg") is None:
         raise FileNotFoundError(f"Podcast cover not found: {course / 'cover.jpeg'}")
     catalog_path = course / "course.json"
-    copy = _load("descriptions")
     had_catalog = catalog_path.is_file()
     if had_catalog:
         catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
@@ -217,8 +217,7 @@ def package(args: argparse.Namespace) -> dict[str, Any]:
     if had_catalog and practice_episodes:
         catalog.setdefault("seasons", {}).setdefault(
             str(practice_episodes[0][2]["season"]),
-            {"sv": "Övningar", "pl": "Ćwiczenia", "en": "Practice",
-             "ru": "Практика", "es": "Práctica"}[catalog_source],
+            copy.PRACTICE_SEASONS[catalog_source],
         )
     catalog_path.write_text(
         json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

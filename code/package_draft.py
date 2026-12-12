@@ -22,7 +22,7 @@ def package(args: argparse.Namespace) -> dict:
         raise ValueError("Course must be a lowercase URL-safe slug.")
     source = "sv" if args.source in ("se", "sv") else args.source
     target = "sv" if args.target in ("se", "sv") else args.target
-    if source not in ("sv", "pl", "en", "ru", "es") or target not in descriptions.LANGUAGES:
+    if source not in descriptions.PRACTICE_SEASONS or target not in descriptions.LANGUAGES:
         raise ValueError("Unsupported podcast language direction.")
     if source == target:
         raise ValueError("Source and target must differ.")

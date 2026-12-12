@@ -157,7 +157,7 @@ podcast/<slug>/
   path; use `find_image` rather than checking for `cover.jpeg` directly.
 - Create the catalog using the existing schema. Use the source audience's
   language for the show description; explain pauses, double playback, and
-  AI-generated voices accurately. For Swedish-, Polish-, English- and Russian-source courses the copy comes
+  AI-generated voices accurately. For all supported source languages the copy comes
   from `code/descriptions.py` (audience: beginners of all ages, not only
   children); edit it there and refresh packaged courses with
   `.venv/bin/python code/descriptions.py podcast/<course>`. Polish practice
@@ -182,8 +182,9 @@ podcast/<slug>/
   Spanish descriptions, `summary.es` teasers, page labels and season names
   `Práctica` / `La radio mágica`; English-target title `Repeto.stream – Aprendo inglés`.
 - German (`de`, `de-DE-KatjaNeural`) and French (`fr`, `fr-FR-DeniseNeural`)
-  are target-only languages; add their names to every source's description
-  maps before packaging a new direction.
+  work as sources and targets. Use `summary.de` or `summary.fr` for source
+  teasers, and validate both sides' practice and story translations before
+  packaging. Narration remains in the target language.
 - Use bilingual episode titles, source first, without a numeric prefix:
   `Hälsningar — Greetings`. `code/podcast.py` adds the number.
 - Use season 1 and episodes 1 through the current topic count for a new course.

@@ -34,22 +34,24 @@ def tone(duration: int = 100) -> AudioSegment:
 def mini_story() -> dict:
     return {
         "story_id": "test_story",
-        "titles": {"pl": "Kot", "sv": "Katten", "en": "The Cat", "ru": "Кот", "es": "El gato"},
+        "titles": {"pl": "Kot", "sv": "Katten", "en": "The Cat", "ru": "Кот", "es": "El gato", "de": "Die Katze", "fr": "Le chat"},
         "chapters": [
             {
                 "chapter_number": 1,
-                "titles": {"pl": "Kot", "sv": "Katten", "en": "The Cat", "ru": "Кот", "es": "El gato"},
+                "titles": {"pl": "Kot", "sv": "Katten", "en": "The Cat", "ru": "Кот", "es": "El gato", "de": "Die Katze", "fr": "Le chat"},
                 "chapter_text": {
                     "pl": "Kot śpi.",
                     "sv": "Katten sover.",
                     "en": "The cat is sleeping.",
                     "ru": "Кот спит.",
                     "es": "El gato está durmiendo.",
+                    "de": "Die Katze schläft.",
+                    "fr": "Le chat dort.",
                 },
                 "vocabulary": [
                     {"id": 1, "text": {
                         "pl": "mały kot", "sv": "liten katt", "en": "little cat",
-                        "ru": "маленький кот", "es": "gato pequeño",
+                        "ru": "маленький кот", "es": "gato pequeño", "de": "kleine Katze", "fr": "petit chat",
                     }}
                 ],
             }
@@ -214,6 +216,7 @@ class StoryCourseTests(unittest.TestCase):
         self.assertEqual(story_course.create_parser().parse_args([]).narration_engine, "azure")
         for source_language, target in (
             ("sv", "pl"), ("pl", "sv"), ("sv", "en"), ("en", "sv"), ("ru", "es"),
+            ("de", "fr"), ("fr", "de"),
         ):
             with self.subTest(target=target), tempfile.TemporaryDirectory() as directory:
                 root = Path(directory)
