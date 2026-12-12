@@ -1,0 +1,2062 @@
+{
+  "schema_version": 1,
+  "pull_request": 64,
+  "approved_sha": "4da8fbf597a54eab28dadd6c0dd637c283a19725",
+  "input_sha256": "d7d21d19b4412cdda7a28b24818092fd6c62eef1e6781635da54430131c6da47",
+  "targets": [
+    {
+      "kind": "practice",
+      "course": "german-english",
+      "source": "de",
+      "target": "en",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "german-french",
+      "source": "de",
+      "target": "fr",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "german-polish",
+      "source": "de",
+      "target": "pl",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "german-russian",
+      "source": "de",
+      "target": "ru",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "german-spanish",
+      "source": "de",
+      "target": "es",
+      "story_id": null
+    },
+    {
+      "kind": "practice",
+      "course": "german-swedish",
+      "source": "de",
+      "target": "se",
+      "story_id": null
+    },
+    {
+      "kind": "story",
+      "course": "german-english",
+      "source": "de",
+      "target": "en",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "german-french",
+      "source": "de",
+      "target": "fr",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "german-polish",
+      "source": "de",
+      "target": "pl",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "german-russian",
+      "source": "de",
+      "target": "ru",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "german-spanish",
+      "source": "de",
+      "target": "es",
+      "story_id": "magical_radio"
+    },
+    {
+      "kind": "story",
+      "course": "german-swedish",
+      "source": "de",
+      "target": "sv",
+      "story_id": "magical_radio"
+    }
+  ],
+  "items": [
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-01",
+      "file": "practice/01_greetings_de_en_double_2026-12-12_08-34-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/01_greetings_de_en_double_2026-12-12_08-34-39.mp3",
+      "size": 2185438,
+      "sha256": "3bff0b67b6de648cb742aaa3c3346900a000731a0a337c34ad3c55d590237a6b"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-02",
+      "file": "practice/02_numbers_de_en_double_2026-12-12_08-35-07.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/02_numbers_de_en_double_2026-12-12_08-35-07.mp3",
+      "size": 1963898,
+      "sha256": "2e1a96c0960e480488602a7dac0b8551c9a0bf93a36e1330c9b8f4dadda3a64a"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-03",
+      "file": "practice/03_colors_de_en_double_2026-12-12_08-35-32.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/03_colors_de_en_double_2026-12-12_08-35-32.mp3",
+      "size": 1838482,
+      "sha256": "58dc9f44c9f696e87c08cf2798912aec26cf50f7e1d1459299ec2acb96b16501"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-04",
+      "file": "practice/04_animals_de_en_double_2026-12-12_08-35-54.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/04_animals_de_en_double_2026-12-12_08-35-54.mp3",
+      "size": 2459765,
+      "sha256": "d254b58f5ab358012e849ed1fc0689d9e3f1a90113250357496881660def8c29"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-05",
+      "file": "practice/05_family_de_en_double_2026-12-12_08-36-25.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/05_family_de_en_double_2026-12-12_08-36-25.mp3",
+      "size": 1766565,
+      "sha256": "3f4dca017c97486c98f6ddfb85f1b744e01957522e0268ff9be16778d82d21b2"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-06",
+      "file": "practice/06_food_de_en_double_2026-12-12_08-36-45.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/06_food_de_en_double_2026-12-12_08-36-45.mp3",
+      "size": 2897956,
+      "sha256": "1bad1c90b227520fa0472d3c801220016cb4a1681c25a0ea45e7048fd0c22786"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-07",
+      "file": "practice/07_body_de_en_double_2026-12-12_08-37-20.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/07_body_de_en_double_2026-12-12_08-37-20.mp3",
+      "size": 2131337,
+      "sha256": "d78e372d91680191a73d4ad812c7cadbc6b5038ded0874689c4ad198ac96b542"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-08",
+      "file": "practice/08_clothing_de_en_double_2026-12-12_08-37-48.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/08_clothing_de_en_double_2026-12-12_08-37-48.mp3",
+      "size": 1901241,
+      "sha256": "9e05abae2b97b0e977ef3ee3c905a7779cf2bc55b6c8fa3fb27ead6001aa0f77"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-09",
+      "file": "practice/09_home_de_en_double_2026-12-12_08-38-12.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/09_home_de_en_double_2026-12-12_08-38-12.mp3",
+      "size": 2262169,
+      "sha256": "1bfa6d0852a106e1ac5ba536599b48262fa069026359ec962b28f1d99f7f2c70"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-10",
+      "file": "practice/10_school_de_en_double_2026-12-12_08-38-40.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/10_school_de_en_double_2026-12-12_08-38-40.mp3",
+      "size": 2628327,
+      "sha256": "861d2f7cc89b17024401a54f14105755ec2f2fe5cd5a2c6c53854648386f758d"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-11",
+      "file": "practice/11_weather_de_en_double_2026-12-12_08-39-10.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/11_weather_de_en_double_2026-12-12_08-39-10.mp3",
+      "size": 1522912,
+      "sha256": "3063f752da1113adca187676d8e1c0734785656d0487e59031fe12e408ea5418"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-12",
+      "file": "practice/12_seasons_de_en_double_2026-12-12_08-39-28.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/12_seasons_de_en_double_2026-12-12_08-39-28.mp3",
+      "size": 1297348,
+      "sha256": "df95d7036a76ca5dc270b016b4d257e5d3e25d7a78ff72b62aaad2cba3f2d500"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-13",
+      "file": "practice/13_days_and_time_de_en_double_2026-12-12_08-39-42.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/13_days_and_time_de_en_double_2026-12-12_08-39-42.mp3",
+      "size": 1887026,
+      "sha256": "4226df69d25009269549199a0c6e7d471c57deb78a50f270855bcaca14601001"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-14",
+      "file": "practice/14_toys_and_play_de_en_double_2026-12-12_08-40-03.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/14_toys_and_play_de_en_double_2026-12-12_08-40-03.mp3",
+      "size": 2186499,
+      "sha256": "f31f61106ee1b3e8c302646165785af9c888bc773778a7374f4bd61323cb2155"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-15",
+      "file": "practice/15_sports_and_activities_de_en_double_2026-12-12_08-40-29.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/15_sports_and_activities_de_en_double_2026-12-12_08-40-29.mp3",
+      "size": 1667778,
+      "sha256": "36e5a757a2fbfe3efae1ee613c50c7e766435a7404bc2d16deeb08310cd3611a"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-16",
+      "file": "practice/16_i_want_i_need_de_en_double_2026-12-12_08-40-47.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/16_i_want_i_need_de_en_double_2026-12-12_08-40-47.mp3",
+      "size": 2023815,
+      "sha256": "1a143b9900b93d08c9cbb001d3cc9084d786f200cdfe6d6d549511187a439e79"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-17",
+      "file": "practice/17_where_is_de_en_double_2026-12-12_08-41-08.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/17_where_is_de_en_double_2026-12-12_08-41-08.mp3",
+      "size": 1993405,
+      "sha256": "caf03e355bde095457f6e06efb09eb2ad65e87f4c68015fcbc6256554569f03e"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-18",
+      "file": "practice/18_feelings_and_emotions_de_en_double_2026-12-12_08-41-28.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/18_feelings_and_emotions_de_en_double_2026-12-12_08-41-28.mp3",
+      "size": 1862181,
+      "sha256": "55781e1b0c7c9baba0422662678ce5941d93f2ba8b1a40b3b57f25e0d331d5cc"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-19",
+      "file": "practice/19_transport_de_en_double_2026-12-12_08-41-48.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/19_transport_de_en_double_2026-12-12_08-41-48.mp3",
+      "size": 1653163,
+      "sha256": "e99901766c0e9b2d47817c5da2c503f816884849e4269b3c45424781ceb2e1a3"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-20",
+      "file": "practice/20_nature_de_en_double_2026-12-12_08-42-06.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/20_nature_de_en_double_2026-12-12_08-42-06.mp3",
+      "size": 1625531,
+      "sha256": "49eeb4dde4b2751b6a31f8b941b134c2ca358f0857382adeb2bb10c982992ca0"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-21",
+      "file": "practice/21_holidays_and_celebrations_de_en_double_2026-12-12_08-42-26.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/21_holidays_and_celebrations_de_en_double_2026-12-12_08-42-26.mp3",
+      "size": 1638025,
+      "sha256": "74836c0963fdc4b4a99e5af704e8632e92eb655ac3dd9ed34ee71b1fc001a485"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-22",
+      "file": "practice/22_daily_routine_de_en_double_2026-12-12_08-42-43.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/22_daily_routine_de_en_double_2026-12-12_08-42-43.mp3",
+      "size": 2077066,
+      "sha256": "1198efa092eb31a3aee078c8856d3967e5ec3541b8f85d996faa675f7f967f9f"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-23",
+      "file": "practice/23_asking_and_requests_de_en_double_2026-12-12_08-43-05.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/23_asking_and_requests_de_en_double_2026-12-12_08-43-05.mp3",
+      "size": 1638204,
+      "sha256": "9cbd0d0fd107275646ef0347a586742bda85293fc132c3fbbe0a3ac92d574473"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-24",
+      "file": "practice/24_opposites_de_en_double_2026-12-12_08-43-23.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/24_opposites_de_en_double_2026-12-12_08-43-23.mp3",
+      "size": 1633067,
+      "sha256": "50477bfffc636d93d23fe50c84e3345ea2e56cac76c25f90deecdf6a259102a3"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-25",
+      "file": "practice/25_actions_and_verbs_de_en_double_2026-12-12_08-43-43.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/25_actions_and_verbs_de_en_double_2026-12-12_08-43-43.mp3",
+      "size": 2381025,
+      "sha256": "80b604e720d34dda8a0fce48be66582f251b0d067567ac5f9e734c2df99270ea"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-26",
+      "file": "practice/26_places_in_town_de_en_double_2026-12-12_08-44-13.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/26_places_in_town_de_en_double_2026-12-12_08-44-13.mp3",
+      "size": 1622767,
+      "sha256": "a54566113f9df0bacf7f6ec489106111833d21375d4e726cf2c5fa173a57e1a8"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-27",
+      "file": "practice/27_technology_de_en_double_2026-12-12_08-44-31.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/27_technology_de_en_double_2026-12-12_08-44-31.mp3",
+      "size": 1509588,
+      "sha256": "91f0743584fad0c0fcbb014a82dc29ec19be64cc6937c50e4a3a885176c8334a"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-28",
+      "file": "practice/28_music_and_art_de_en_double_2026-12-12_08-44-46.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/28_music_and_art_de_en_double_2026-12-12_08-44-46.mp3",
+      "size": 1510030,
+      "sha256": "a2ecada9a4719d58b7e880bd729ef27d429aee121a8b39b402815e605020b037"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-29",
+      "file": "practice/29_polite_phrases_de_en_double_2026-12-12_08-45-03.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/29_polite_phrases_de_en_double_2026-12-12_08-45-03.mp3",
+      "size": 1042286,
+      "sha256": "1d11d928c2b8a963cc92bca0091406a192dc34683a48de99b8b6b772a4171778"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-30",
+      "file": "practice/30_review_and_recap_de_en_double_2026-12-12_08-45-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/30_review_and_recap_de_en_double_2026-12-12_08-45-14.mp3",
+      "size": 806632,
+      "sha256": "9c9fea972886291297d7f4cefd0d9bf5e6e0d56bf06bb2238926cc227f62da70"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-31",
+      "file": "practice/31_winter_is_here_de_en_double_2026-12-12_08-45-22.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/31_winter_is_here_de_en_double_2026-12-12_08-45-22.mp3",
+      "size": 2044718,
+      "sha256": "979d65981b43f268c920ada07adb7efdc02392459990caeda0311dc512f2a224"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-32",
+      "file": "practice/32_at_the_christmas_market_de_en_double_2026-12-12_08-45-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/32_at_the_christmas_market_de_en_double_2026-12-12_08-45-39.mp3",
+      "size": 1958554,
+      "sha256": "9ed65dcd2253af9aacc168e95ebe3b88f19e1addcd53fb518e559d53a3df5101"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "repeto:german-english:topic-33",
+      "file": "practice/33_on_the_slopes_de_en_double_2026-12-12_08-45-57.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/practice/33_on_the_slopes_de_en_double_2026-12-12_08-45-57.mp3",
+      "size": 3419755,
+      "sha256": "9d47a6453e2e47f77185ca413e188e292466b8961c956ead916f8d7117fa6141"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "magical_radio:de:en:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_de_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/stories/magical_radio/01_chapter_01_de_en_2026-12-12_09-30-34.mp3",
+      "size": 1989705,
+      "sha256": "c1a52c8ae50e96d6b96fd1407081a8e300e318879390c2256d5ab733f5e69a4d"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "magical_radio:de:en:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_de_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/stories/magical_radio/02_chapter_02_de_en_2026-12-12_09-30-34.mp3",
+      "size": 1687613,
+      "sha256": "37d446c22b0d27f3b22225f8127cbf97d09b9922aac02dfd4d721634cdb87651"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "magical_radio:de:en:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_de_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/stories/magical_radio/03_chapter_03_de_en_2026-12-12_09-30-34.mp3",
+      "size": 2293246,
+      "sha256": "36be018c1dd1a46fe60ded559d68226df59495f8dd1df5dd04bd894f938f4b35"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "magical_radio:de:en:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_de_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/stories/magical_radio/04_chapter_04_de_en_2026-12-12_09-30-34.mp3",
+      "size": 1653143,
+      "sha256": "8ca970060457305e620061be56190ca0c4d82ddb4d321c01fd12dc140cdafe25"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "magical_radio:de:en:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_de_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/stories/magical_radio/05_chapter_05_de_en_2026-12-12_09-30-34.mp3",
+      "size": 1696334,
+      "sha256": "7f0650919888e2de0d8f92418893358b272cefd8a590946616433fcdfbaa48d9"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "magical_radio:de:en:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_de_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/stories/magical_radio/06_chapter_06_de_en_2026-12-12_09-30-34.mp3",
+      "size": 1401311,
+      "sha256": "2d809aab3235edb266daef09794a063007c21b6fe9680a1500588590cbfbcc46"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "magical_radio:de:en:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_de_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/stories/magical_radio/07_chapter_07_de_en_2026-12-12_09-30-34.mp3",
+      "size": 2353280,
+      "sha256": "36df1b206c056e37e3cb47d1a944331d01b53b0188b1eba69571b7ce8d9c8fbe"
+    },
+    {
+      "course": "german-english",
+      "episode_id": "magical_radio:de:en:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_de_en_2026-12-12_09-30-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-english/audio/stories/magical_radio/08_chapter_08_de_en_2026-12-12_09-30-34.mp3",
+      "size": 1463605,
+      "sha256": "875297ba4cd3286820f0e2ee03e78c9f49d742fbf3b364108e884c4039794a41"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-01",
+      "file": "practice/01_greetings_de_fr_double_2026-12-12_08-46-32.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/01_greetings_de_fr_double_2026-12-12_08-46-32.mp3",
+      "size": 2135126,
+      "sha256": "77268a5c9e8b412824ac2a073b20ce34142a720519a2bd3189ba6c5505ba36fb"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-02",
+      "file": "practice/02_numbers_de_fr_double_2026-12-12_08-46-49.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/02_numbers_de_fr_double_2026-12-12_08-46-49.mp3",
+      "size": 1862020,
+      "sha256": "c79f5028db4a81c92c34667b9bd0e84da8384f634a8e216f21b9db7f17b8bcff"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-03",
+      "file": "practice/03_colors_de_fr_double_2026-12-12_08-47-05.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/03_colors_de_fr_double_2026-12-12_08-47-05.mp3",
+      "size": 1801271,
+      "sha256": "f752f086acff2d1fec0a657bd8d9558a0916f244c363625f2bb259c95d5bfe15"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-04",
+      "file": "practice/04_animals_de_fr_double_2026-12-12_08-47-19.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/04_animals_de_fr_double_2026-12-12_08-47-19.mp3",
+      "size": 2497019,
+      "sha256": "1c2fbe551114a07e113df06536b5ebaf643c2da2a175b59f8e7efef60a0154ff"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-05",
+      "file": "practice/05_family_de_fr_double_2026-12-12_08-47-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/05_family_de_fr_double_2026-12-12_08-47-39.mp3",
+      "size": 1788205,
+      "sha256": "05475997059469820684f84394343e0f6c17e5d8e080b73d848f77c48bede59d"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-06",
+      "file": "practice/06_food_de_fr_double_2026-12-12_08-47-52.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/06_food_de_fr_double_2026-12-12_08-47-52.mp3",
+      "size": 2960761,
+      "sha256": "62b28b14f376e5b779d76b0a90f268a70d81a5a29b2c1847dacf231a58d43036"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-07",
+      "file": "practice/07_body_de_fr_double_2026-12-12_08-48-16.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/07_body_de_fr_double_2026-12-12_08-48-16.mp3",
+      "size": 2185993,
+      "sha256": "0d241e62c4cb71a74dee2c233a61c9f2a92b3c696b6445a663c5f3640d8b9c73"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-08",
+      "file": "practice/08_clothing_de_fr_double_2026-12-12_08-48-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/08_clothing_de_fr_double_2026-12-12_08-48-34.mp3",
+      "size": 1882388,
+      "sha256": "9e4d059dbe272bd7ee86ba9d0d1a76daa10e2a17b7f369484be9d35facf839d5"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-09",
+      "file": "practice/09_home_de_fr_double_2026-12-12_08-48-48.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/09_home_de_fr_double_2026-12-12_08-48-48.mp3",
+      "size": 2395861,
+      "sha256": "8acf828eb3867b40d55db202677ccade98bed9a58183b405c393a18232e545b0"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-10",
+      "file": "practice/10_school_de_fr_double_2026-12-12_08-49-07.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/10_school_de_fr_double_2026-12-12_08-49-07.mp3",
+      "size": 2636344,
+      "sha256": "c5762d55bed762a5891ec806224b36bbf657092d91168644f6dd9f66425e0ad6"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-11",
+      "file": "practice/11_weather_de_fr_double_2026-12-12_08-49-27.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/11_weather_de_fr_double_2026-12-12_08-49-27.mp3",
+      "size": 1517091,
+      "sha256": "008be6077d7bcfb42fe7016ff6ad93f553b2f63429095ae2022777dee4340612"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-12",
+      "file": "practice/12_seasons_de_fr_double_2026-12-12_08-49-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/12_seasons_de_fr_double_2026-12-12_08-49-39.mp3",
+      "size": 1294475,
+      "sha256": "33a7049bc4bf9696a1436a07a91ec900b7c7d8f53c9f3048849aec76f8e4be33"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-13",
+      "file": "practice/13_days_and_time_de_fr_double_2026-12-12_08-49-47.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/13_days_and_time_de_fr_double_2026-12-12_08-49-47.mp3",
+      "size": 1863104,
+      "sha256": "9f2554e803b6897e1cdbcd07cfce3837556d6d76c4b95a6c00fc2c79b49d4103"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-14",
+      "file": "practice/14_toys_and_play_de_fr_double_2026-12-12_08-50-01.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/14_toys_and_play_de_fr_double_2026-12-12_08-50-01.mp3",
+      "size": 2279051,
+      "sha256": "0652f767c5f2c116900b2f20c621e879ed19a9e2ff11fd7ba54df2aee7d2c286"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-15",
+      "file": "practice/15_sports_and_activities_de_fr_double_2026-12-12_08-50-17.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/15_sports_and_activities_de_fr_double_2026-12-12_08-50-17.mp3",
+      "size": 1763419,
+      "sha256": "4ea1c188d8a33133e19389c85fd2890b3e689afc42012a2e4153ff672674d8bb"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-16",
+      "file": "practice/16_i_want_i_need_de_fr_double_2026-12-12_08-50-29.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/16_i_want_i_need_de_fr_double_2026-12-12_08-50-29.mp3",
+      "size": 2069608,
+      "sha256": "c79a3b7a2aae884196c6751dce9303f5a8ef45b6f7c7553d0512cf648b9f2f53"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-17",
+      "file": "practice/17_where_is_de_fr_double_2026-12-12_08-50-43.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/17_where_is_de_fr_double_2026-12-12_08-50-43.mp3",
+      "size": 1895074,
+      "sha256": "69cfefe69333e428b76a366180e63c56d49848a55db14a7968e81e8ce3ccebcd"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-18",
+      "file": "practice/18_feelings_and_emotions_de_fr_double_2026-12-12_08-50-56.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/18_feelings_and_emotions_de_fr_double_2026-12-12_08-50-56.mp3",
+      "size": 1903860,
+      "sha256": "dc83449f3ec6c3ce960c20ea5d67e2f38bac503590e39ecb657ff12f073af9cc"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-19",
+      "file": "practice/19_transport_de_fr_double_2026-12-12_08-51-10.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/19_transport_de_fr_double_2026-12-12_08-51-10.mp3",
+      "size": 1636814,
+      "sha256": "481ae0faf5b9b1f1899b8439aa2ecd61a2d1a88bf4360dd26acc78422cf865fb"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-20",
+      "file": "practice/20_nature_de_fr_double_2026-12-12_08-51-21.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/20_nature_de_fr_double_2026-12-12_08-51-21.mp3",
+      "size": 1579885,
+      "sha256": "8ece1b6c761f6f195cf558874369a101fce8e723cab5ddf5ef65a38618bca986"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-21",
+      "file": "practice/21_holidays_and_celebrations_de_fr_double_2026-12-12_08-51-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/21_holidays_and_celebrations_de_fr_double_2026-12-12_08-51-34.mp3",
+      "size": 1629797,
+      "sha256": "5130ec23fd52a32e69135506ff3a3146f378e34c0606d8b4d4865439bd1add74"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-22",
+      "file": "practice/22_daily_routine_de_fr_double_2026-12-12_08-51-45.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/22_daily_routine_de_fr_double_2026-12-12_08-51-45.mp3",
+      "size": 2051981,
+      "sha256": "af41ec0fa3d17fdcef4595d0bc8d2747aede4477d6c3ecfb662c8b1392ffe0d1"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-23",
+      "file": "practice/23_asking_and_requests_de_fr_double_2026-12-12_08-51-59.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/23_asking_and_requests_de_fr_double_2026-12-12_08-51-59.mp3",
+      "size": 1657439,
+      "sha256": "0c5142698e88dda01035331b8fc7b121258f101ba41a2d4012b0dfab679069dc"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-24",
+      "file": "practice/24_opposites_de_fr_double_2026-12-12_08-52-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/24_opposites_de_fr_double_2026-12-12_08-52-11.mp3",
+      "size": 1624045,
+      "sha256": "f73a97458ece160de8d169f8cb284520de9f5774a20105eb7786d281ed0753ad"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-25",
+      "file": "practice/25_actions_and_verbs_de_fr_double_2026-12-12_08-52-24.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/25_actions_and_verbs_de_fr_double_2026-12-12_08-52-24.mp3",
+      "size": 2497940,
+      "sha256": "82460c950146c998c089c1ce25d8b5f0190683f0c87b702882d98c6af008432b"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-26",
+      "file": "practice/26_places_in_town_de_fr_double_2026-12-12_08-52-43.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/26_places_in_town_de_fr_double_2026-12-12_08-52-43.mp3",
+      "size": 1578905,
+      "sha256": "97590d925c0c1d05891f51426ad54733b590b1f27ad6e175bb40d2fcb27e36bf"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-27",
+      "file": "practice/27_technology_de_fr_double_2026-12-12_08-52-54.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/27_technology_de_fr_double_2026-12-12_08-52-54.mp3",
+      "size": 1559420,
+      "sha256": "4193e4111be7586b348ebbdd92b04888ed07468cee3846cbc490e9d274b0c36a"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-28",
+      "file": "practice/28_music_and_art_de_fr_double_2026-12-12_08-53-05.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/28_music_and_art_de_fr_double_2026-12-12_08-53-05.mp3",
+      "size": 1522317,
+      "sha256": "0f604e6b602442acf3fecaadd1298c1a67fec67a2505e47a31534f43ada7d1b1"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-29",
+      "file": "practice/29_polite_phrases_de_fr_double_2026-12-12_08-53-16.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/29_polite_phrases_de_fr_double_2026-12-12_08-53-16.mp3",
+      "size": 1072307,
+      "sha256": "17a85f4ed1f9d460337d2844eaa8c7b86caad97218803161ae43998917dd18f6"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-30",
+      "file": "practice/30_review_and_recap_de_fr_double_2026-12-12_08-53-23.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/30_review_and_recap_de_fr_double_2026-12-12_08-53-23.mp3",
+      "size": 819952,
+      "sha256": "dd5c5fc1c89f084ee5f69977c19559ba243eda1748c190c4c4e36402927b2a82"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-31",
+      "file": "practice/31_winter_is_here_de_fr_double_2026-12-12_08-53-28.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/31_winter_is_here_de_fr_double_2026-12-12_08-53-28.mp3",
+      "size": 2053643,
+      "sha256": "7323c01528a8309cdc239f3bddb1e0ed966fab14156e80a6d4f5f53b4d34a21f"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-32",
+      "file": "practice/32_at_the_christmas_market_de_fr_double_2026-12-12_08-53-40.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/32_at_the_christmas_market_de_fr_double_2026-12-12_08-53-40.mp3",
+      "size": 1979031,
+      "sha256": "92a4a4ec79e172086e33204128ef64ca19e04b82be33874b430c218187621dcd"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "repeto:german-french:topic-33",
+      "file": "practice/33_on_the_slopes_de_fr_double_2026-12-12_08-53-52.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/practice/33_on_the_slopes_de_fr_double_2026-12-12_08-53-52.mp3",
+      "size": 3576788,
+      "sha256": "e0f0086099b2d7f0c4768f305adfd42fdbd637a0f4c61cee5824314f817cd09a"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "magical_radio:de:fr:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_de_fr_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/stories/magical_radio/01_chapter_01_de_fr_2026-12-12_09-32-38.mp3",
+      "size": 1945527,
+      "sha256": "a13ada8de93ccc30ff97af7322de5749a71a7255e093fa4863a7f97c1c5971ce"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "magical_radio:de:fr:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_de_fr_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/stories/magical_radio/02_chapter_02_de_fr_2026-12-12_09-32-38.mp3",
+      "size": 1743675,
+      "sha256": "23f335926f1b3d8102f4e479aa64549729064a1ac65a2305b0025cb323acee1f"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "magical_radio:de:fr:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_de_fr_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/stories/magical_radio/03_chapter_03_de_fr_2026-12-12_09-32-38.mp3",
+      "size": 2398622,
+      "sha256": "54378863c6c0d769222f7ed14eb576426ca137c4c6121a6a8d5dc2f08bf061e8"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "magical_radio:de:fr:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_de_fr_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/stories/magical_radio/04_chapter_04_de_fr_2026-12-12_09-32-38.mp3",
+      "size": 1698764,
+      "sha256": "1c0a80fbdbb1087c779eb0c769ea0002fd6414a1395b02aacf076ed947a3d9ef"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "magical_radio:de:fr:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_de_fr_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/stories/magical_radio/05_chapter_05_de_fr_2026-12-12_09-32-38.mp3",
+      "size": 1649037,
+      "sha256": "7b98241182fe80b48cd3e13f0c6961bcc936a940f12aa9e8dcb0955837acf475"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "magical_radio:de:fr:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_de_fr_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/stories/magical_radio/06_chapter_06_de_fr_2026-12-12_09-32-38.mp3",
+      "size": 1360969,
+      "sha256": "44b9a2ec5f85353a1837930115da8b079a0c5a8283ff36068f47b4ade770937c"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "magical_radio:de:fr:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_de_fr_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/stories/magical_radio/07_chapter_07_de_fr_2026-12-12_09-32-38.mp3",
+      "size": 2324765,
+      "sha256": "7b1e0d744d3a792b9a89b63d185812c15ae830831c032bf4763ae30a525ee2d0"
+    },
+    {
+      "course": "german-french",
+      "episode_id": "magical_radio:de:fr:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_de_fr_2026-12-12_09-32-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-french/audio/stories/magical_radio/08_chapter_08_de_fr_2026-12-12_09-32-38.mp3",
+      "size": 1459006,
+      "sha256": "1ab7ec463a86638af1cf0318073369743027e1bed06dc2c9d1e3741b9cb2c9d7"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-01",
+      "file": "practice/01_greetings_de_pl_double_2026-12-12_08-54-18.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/01_greetings_de_pl_double_2026-12-12_08-54-18.mp3",
+      "size": 2265174,
+      "sha256": "c8a8673ff1f278f93fa43dc4fcd437649aae8ca244cb2130e3d02c4b37666798"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-02",
+      "file": "practice/02_numbers_de_pl_double_2026-12-12_08-54-35.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/02_numbers_de_pl_double_2026-12-12_08-54-35.mp3",
+      "size": 2076530,
+      "sha256": "1b3ba8952376a6a43730c2b2bae3325dd4434ccfa21b90e2f2927c1d18a0f863"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-03",
+      "file": "practice/03_colors_de_pl_double_2026-12-12_08-54-52.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/03_colors_de_pl_double_2026-12-12_08-54-52.mp3",
+      "size": 2001130,
+      "sha256": "7c3e9f9c9d8601bc63c0540a349fc14c946f0c09f9525cf6a8ca1b9c2bb79e73"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-04",
+      "file": "practice/04_animals_de_pl_double_2026-12-12_08-55-06.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/04_animals_de_pl_double_2026-12-12_08-55-06.mp3",
+      "size": 2405070,
+      "sha256": "6f4f64550bfbf8c9d8b1543f79816f79ec34793bc82c741b38175e769aedec00"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-05",
+      "file": "practice/05_family_de_pl_double_2026-12-12_08-55-26.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/05_family_de_pl_double_2026-12-12_08-55-26.mp3",
+      "size": 1888034,
+      "sha256": "91554356275b62cb76863c8f0124b97d7c02c23b52f67959a882bc5e51d9417c"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-06",
+      "file": "practice/06_food_de_pl_double_2026-12-12_08-55-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/06_food_de_pl_double_2026-12-12_08-55-39.mp3",
+      "size": 2966014,
+      "sha256": "fcc1d7437bcf1f42d4ec85099359219a247c981d6d025cf6ad59d643b5869f51"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-07",
+      "file": "practice/07_body_de_pl_double_2026-12-12_08-56-02.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/07_body_de_pl_double_2026-12-12_08-56-02.mp3",
+      "size": 2198575,
+      "sha256": "58b3010455674bcc6e027509c99824fd3ce0d28169e5d83d4caab4a70886c862"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-08",
+      "file": "practice/08_clothing_de_pl_double_2026-12-12_08-56-20.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/08_clothing_de_pl_double_2026-12-12_08-56-20.mp3",
+      "size": 1974182,
+      "sha256": "df52413e6652e78e902c27ae1f36b6e79d404602340b3c443c98a18fbfc96f9a"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-09",
+      "file": "practice/09_home_de_pl_double_2026-12-12_08-56-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/09_home_de_pl_double_2026-12-12_08-56-34.mp3",
+      "size": 2347893,
+      "sha256": "186be957ec517389ab9b290041832177c8dcf3a9e6b8eaabbdd57ee37e4970aa"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-10",
+      "file": "practice/10_school_de_pl_double_2026-12-12_08-56-52.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/10_school_de_pl_double_2026-12-12_08-56-52.mp3",
+      "size": 2728938,
+      "sha256": "11715d7ff1040619153d97fbea283ba688c3bee58f9deea5f0a7c92310bd4a49"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-11",
+      "file": "practice/11_weather_de_pl_double_2026-12-12_08-57-12.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/11_weather_de_pl_double_2026-12-12_08-57-12.mp3",
+      "size": 1579484,
+      "sha256": "1a7cc9d64e53071b365193b88950fe3b94721b506d882159ab69f1cc12e12a9b"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-12",
+      "file": "practice/12_seasons_de_pl_double_2026-12-12_08-57-24.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/12_seasons_de_pl_double_2026-12-12_08-57-24.mp3",
+      "size": 1333851,
+      "sha256": "6800173117bca3f8a8426da8208eaaa1f0b74dc833b3ee2d72d5b7c9d60e77a7"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-13",
+      "file": "practice/13_days_and_time_de_pl_double_2026-12-12_08-57-32.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/13_days_and_time_de_pl_double_2026-12-12_08-57-32.mp3",
+      "size": 1929324,
+      "sha256": "b2acb9f56dea25a4039f64f9ead9164509761d274f5972e1ffb17f2ca4f0f1ef"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-14",
+      "file": "practice/14_toys_and_play_de_pl_double_2026-12-12_08-57-46.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/14_toys_and_play_de_pl_double_2026-12-12_08-57-46.mp3",
+      "size": 2356525,
+      "sha256": "a5a11a89bde2783bbbfaac27836468bcea0cf546584595e763c4ee38f1aa6c6a"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-15",
+      "file": "practice/15_sports_and_activities_de_pl_double_2026-12-12_08-58-03.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/15_sports_and_activities_de_pl_double_2026-12-12_08-58-03.mp3",
+      "size": 1797432,
+      "sha256": "946c28e760f228a8a6365d0fc985b1ad1b983ae60e027f55029e0be731bd55ac"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-16",
+      "file": "practice/16_i_want_i_need_de_pl_double_2026-12-12_08-58-15.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/16_i_want_i_need_de_pl_double_2026-12-12_08-58-15.mp3",
+      "size": 2122004,
+      "sha256": "d40a78549f9b9772f47eea77bea2dad2807df8fd84fd5a74bfbd0113c2349305"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-17",
+      "file": "practice/17_where_is_de_pl_double_2026-12-12_08-58-28.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/17_where_is_de_pl_double_2026-12-12_08-58-28.mp3",
+      "size": 2079169,
+      "sha256": "eafc1613ddc7e20d8dca14b40500d4fe4a377a0ebe416c84e08c96f1f222e61d"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-18",
+      "file": "practice/18_feelings_and_emotions_de_pl_double_2026-12-12_08-58-42.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/18_feelings_and_emotions_de_pl_double_2026-12-12_08-58-42.mp3",
+      "size": 1999349,
+      "sha256": "582c281d79c112e1cd11b627d5b03fc0d6c8aaf804c0359ddafd62778c13bf0b"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-19",
+      "file": "practice/19_transport_de_pl_double_2026-12-12_08-58-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/19_transport_de_pl_double_2026-12-12_08-58-55.mp3",
+      "size": 1714341,
+      "sha256": "37faed1980e1b39c91d39e8cf1c4628841d79c3823339bb464d425615efde031"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-20",
+      "file": "practice/20_nature_de_pl_double_2026-12-12_08-59-07.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/20_nature_de_pl_double_2026-12-12_08-59-07.mp3",
+      "size": 1663074,
+      "sha256": "d13359794eae5b24a86b84b96e82dffa5e515798eebf82f99c9cf1729a5ad75e"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-21",
+      "file": "practice/21_holidays_and_celebrations_de_pl_double_2026-12-12_08-59-20.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/21_holidays_and_celebrations_de_pl_double_2026-12-12_08-59-20.mp3",
+      "size": 1790289,
+      "sha256": "6a98925749255eb1a0aeb750f01de1c482207d290484015b33d2d0d7d580f251"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-22",
+      "file": "practice/22_daily_routine_de_pl_double_2026-12-12_08-59-31.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/22_daily_routine_de_pl_double_2026-12-12_08-59-31.mp3",
+      "size": 2104957,
+      "sha256": "640589f49a76e55e6541fb3bce0e1db3a129ffceca249c4e6c7a471631826549"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-23",
+      "file": "practice/23_asking_and_requests_de_pl_double_2026-12-12_08-59-45.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/23_asking_and_requests_de_pl_double_2026-12-12_08-59-45.mp3",
+      "size": 1748866,
+      "sha256": "1d7cc23a53c094f695272ce785a3a238f4843fcd6c6f3a1aa6e70019f95d9491"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-24",
+      "file": "practice/24_opposites_de_pl_double_2026-12-12_08-59-56.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/24_opposites_de_pl_double_2026-12-12_08-59-56.mp3",
+      "size": 1724781,
+      "sha256": "e8be812dede9a86eccb5c5807a3db11169180d00f46241f5c184e808a7877db0"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-25",
+      "file": "practice/25_actions_and_verbs_de_pl_double_2026-12-12_09-00-10.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/25_actions_and_verbs_de_pl_double_2026-12-12_09-00-10.mp3",
+      "size": 2595787,
+      "sha256": "80ebb619caaa62cb049e89596e545edfc1923a8099b1475a7e3243a79b6457b5"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-26",
+      "file": "practice/26_places_in_town_de_pl_double_2026-12-12_09-00-30.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/26_places_in_town_de_pl_double_2026-12-12_09-00-30.mp3",
+      "size": 1685614,
+      "sha256": "3c30c01331584463765dcfeb5c43bdfba0fe60d997ce19f9f08b381e75c57789"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-27",
+      "file": "practice/27_technology_de_pl_double_2026-12-12_09-00-41.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/27_technology_de_pl_double_2026-12-12_09-00-41.mp3",
+      "size": 1615123,
+      "sha256": "118291139d29acdf21f047f9e4142d0cb3aeb6a33c6703de545960a4bfb81b19"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-28",
+      "file": "practice/28_music_and_art_de_pl_double_2026-12-12_09-00-52.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/28_music_and_art_de_pl_double_2026-12-12_09-00-52.mp3",
+      "size": 1549081,
+      "sha256": "a65716ea006c2ad9a58224c4c21cb3e0fe470da8b385f8df003198add41cb222"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-29",
+      "file": "practice/29_polite_phrases_de_pl_double_2026-12-12_09-01-02.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/29_polite_phrases_de_pl_double_2026-12-12_09-01-02.mp3",
+      "size": 1085149,
+      "sha256": "3e23969d89d75e6dcb3e523d6e030b85949346a911ea176e98c94e54283184d2"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-30",
+      "file": "practice/30_review_and_recap_de_pl_double_2026-12-12_09-01-10.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/30_review_and_recap_de_pl_double_2026-12-12_09-01-10.mp3",
+      "size": 867513,
+      "sha256": "7a93d2163b8efbba982b4101e8f697907added855d3471f15761389e74a4745a"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-31",
+      "file": "practice/31_winter_is_here_de_pl_double_2026-12-12_09-01-15.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/31_winter_is_here_de_pl_double_2026-12-12_09-01-15.mp3",
+      "size": 2091435,
+      "sha256": "dca8b033806837207904df1e1322a101ed7ab6fa22738c32d8111831b931b798"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-32",
+      "file": "practice/32_at_the_christmas_market_de_pl_double_2026-12-12_09-01-27.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/32_at_the_christmas_market_de_pl_double_2026-12-12_09-01-27.mp3",
+      "size": 1988459,
+      "sha256": "d455ac8f3bffa7ef402c4b0eee040f1da5e8e76c4b1bd77ad17735c0bd523d4d"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "repeto:german-polish:topic-33",
+      "file": "practice/33_on_the_slopes_de_pl_double_2026-12-12_09-01-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/practice/33_on_the_slopes_de_pl_double_2026-12-12_09-01-39.mp3",
+      "size": 3751050,
+      "sha256": "ab8659d3022ed4bae359dafa21a814b004ce0edbef07bc5085aa9d2230d6e96d"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "magical_radio:de:pl:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_de_pl_2026-12-12_09-33-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/stories/magical_radio/01_chapter_01_de_pl_2026-12-12_09-33-55.mp3",
+      "size": 2061861,
+      "sha256": "ce39195d689b520b5c6056d776afe00122da38e125bf799d6f067edd85c6a4fb"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "magical_radio:de:pl:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_de_pl_2026-12-12_09-33-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/stories/magical_radio/02_chapter_02_de_pl_2026-12-12_09-33-55.mp3",
+      "size": 1826221,
+      "sha256": "471c8e19fede37539ee718733f8fde8f99f28039e651c14c9c4efa428793bc71"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "magical_radio:de:pl:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_de_pl_2026-12-12_09-33-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/stories/magical_radio/03_chapter_03_de_pl_2026-12-12_09-33-55.mp3",
+      "size": 2323099,
+      "sha256": "a7b48cc07d0d7d5c74acc12936da4cba6fa62ea1d4d21d314a4d00959f920ad3"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "magical_radio:de:pl:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_de_pl_2026-12-12_09-33-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/stories/magical_radio/04_chapter_04_de_pl_2026-12-12_09-33-55.mp3",
+      "size": 1772280,
+      "sha256": "f3b363083118b60b06a0e7606054c014c0afc54262b8ce21810ab1cbc5886f82"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "magical_radio:de:pl:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_de_pl_2026-12-12_09-33-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/stories/magical_radio/05_chapter_05_de_pl_2026-12-12_09-33-55.mp3",
+      "size": 1760008,
+      "sha256": "4ebaacaa2faf3ecc33f801be8681252d5751e6091d28d9b3356960ca7cb911ab"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "magical_radio:de:pl:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_de_pl_2026-12-12_09-33-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/stories/magical_radio/06_chapter_06_de_pl_2026-12-12_09-33-55.mp3",
+      "size": 1435397,
+      "sha256": "a9d895a82af11e80af79b74d4526f14c6b167d93fc208b8eb044ed651de2ba4a"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "magical_radio:de:pl:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_de_pl_2026-12-12_09-33-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/stories/magical_radio/07_chapter_07_de_pl_2026-12-12_09-33-55.mp3",
+      "size": 2503474,
+      "sha256": "93851652cb597649daad28bb259057ecf0334788a971fa6335ad5de158dedc82"
+    },
+    {
+      "course": "german-polish",
+      "episode_id": "magical_radio:de:pl:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_de_pl_2026-12-12_09-33-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-polish/audio/stories/magical_radio/08_chapter_08_de_pl_2026-12-12_09-33-55.mp3",
+      "size": 1558982,
+      "sha256": "001a37e1b23e4cbf828fdb933983eb47ba73b315912e48dec1f30e6d4c3e1468"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-01",
+      "file": "practice/01_greetings_de_ru_double_2026-12-12_09-02-07.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/01_greetings_de_ru_double_2026-12-12_09-02-07.mp3",
+      "size": 2348815,
+      "sha256": "d74b6ea85d768a9fb2a67a064eed4ec6c9c22916ce7fc71179a4797553982f83"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-02",
+      "file": "practice/02_numbers_de_ru_double_2026-12-12_09-02-25.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/02_numbers_de_ru_double_2026-12-12_09-02-25.mp3",
+      "size": 2142530,
+      "sha256": "c565eb92092c48deaae136b581d59f358fa5cc8f3b5ff99166f94e80d82d1ae8"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-03",
+      "file": "practice/03_colors_de_ru_double_2026-12-12_09-02-42.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/03_colors_de_ru_double_2026-12-12_09-02-42.mp3",
+      "size": 2006867,
+      "sha256": "7c3cd884c5441127cc2cc8e43bad3ca42fe15a707748da7d2c00817dbc516ffa"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-04",
+      "file": "practice/04_animals_de_ru_double_2026-12-12_09-02-56.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/04_animals_de_ru_double_2026-12-12_09-02-56.mp3",
+      "size": 2599833,
+      "sha256": "400c35a31aa50cc17f6e7d7a9ce888c6875c9ba30cc848bb7b6fb8831ce5c5ac"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-05",
+      "file": "practice/05_family_de_ru_double_2026-12-12_09-03-17.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/05_family_de_ru_double_2026-12-12_09-03-17.mp3",
+      "size": 1977710,
+      "sha256": "e7cd7051aa4d3d334c0df9d75591d8d320ea0797401bf82ec00126c67a913ebc"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-06",
+      "file": "practice/06_food_de_ru_double_2026-12-12_09-03-29.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/06_food_de_ru_double_2026-12-12_09-03-29.mp3",
+      "size": 3030741,
+      "sha256": "8c4ea0760834bd4ed414932b6ba1ae3d265cdc9dd46f0b96376a4c253bc5ae68"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-07",
+      "file": "practice/07_body_de_ru_double_2026-12-12_09-03-53.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/07_body_de_ru_double_2026-12-12_09-03-53.mp3",
+      "size": 2289408,
+      "sha256": "18b321fe22ce75c62e84af02ae0b69e600cc96baec3b15cd1bbc24f90db78abf"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-08",
+      "file": "practice/08_clothing_de_ru_double_2026-12-12_09-04-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/08_clothing_de_ru_double_2026-12-12_09-04-11.mp3",
+      "size": 1970653,
+      "sha256": "c62d8ff1cb1c4ebcf6b3f50d207a1032d7d08aad4c348fb2b7a45a6bc9bec4cb"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-09",
+      "file": "practice/09_home_de_ru_double_2026-12-12_09-04-25.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/09_home_de_ru_double_2026-12-12_09-04-25.mp3",
+      "size": 2388083,
+      "sha256": "4a037c34aa36a55836427936017438dcd00d8db7e520db4c5f1c3f29bdbfcdec"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-10",
+      "file": "practice/10_school_de_ru_double_2026-12-12_09-04-44.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/10_school_de_ru_double_2026-12-12_09-04-44.mp3",
+      "size": 2810431,
+      "sha256": "0bc10ccc076c759eaeb82076921a3ac907ab2cc69db6359c0aa553ee63f5f33f"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-11",
+      "file": "practice/11_weather_de_ru_double_2026-12-12_09-05-04.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/11_weather_de_ru_double_2026-12-12_09-05-04.mp3",
+      "size": 1607633,
+      "sha256": "cd20c3854c96d9bfba79bb04a77cbd870e786741f7ba147da45a7e6b7f20ec9a"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-12",
+      "file": "practice/12_seasons_de_ru_double_2026-12-12_09-05-16.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/12_seasons_de_ru_double_2026-12-12_09-05-16.mp3",
+      "size": 1395373,
+      "sha256": "f192cc9a6213507abf585e9224d22abdeeaaeb528f0313317043dd0957205f90"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-13",
+      "file": "practice/13_days_and_time_de_ru_double_2026-12-12_09-05-25.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/13_days_and_time_de_ru_double_2026-12-12_09-05-25.mp3",
+      "size": 2002772,
+      "sha256": "02ff44d871b1b7adfdbf7121956a9937eb1732225c2eadfd7cc6a2f9cef03c51"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-14",
+      "file": "practice/14_toys_and_play_de_ru_double_2026-12-12_09-05-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/14_toys_and_play_de_ru_double_2026-12-12_09-05-39.mp3",
+      "size": 2474397,
+      "sha256": "5fe8f90e6d4184834353418f55154a1c42bfb9838c0446446c9d9af0dd428baf"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-15",
+      "file": "practice/15_sports_and_activities_de_ru_double_2026-12-12_09-05-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/15_sports_and_activities_de_ru_double_2026-12-12_09-05-55.mp3",
+      "size": 1872837,
+      "sha256": "782f9ec32670e7f6f67ad5516bc624d77d811c5e143abfca7336bc78178ef633"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-16",
+      "file": "practice/16_i_want_i_need_de_ru_double_2026-12-12_09-06-08.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/16_i_want_i_need_de_ru_double_2026-12-12_09-06-08.mp3",
+      "size": 2219491,
+      "sha256": "03ae524b32e3d224ba8380bfea32d1a54fd5de3b45b08caf42da157646d3c0c3"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-17",
+      "file": "practice/17_where_is_de_ru_double_2026-12-12_09-06-21.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/17_where_is_de_ru_double_2026-12-12_09-06-21.mp3",
+      "size": 2042587,
+      "sha256": "ef38dc149fce966b40380f7b107f551d9058373ebc2b2d84a9cad42da8e40e95"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-18",
+      "file": "practice/18_feelings_and_emotions_de_ru_double_2026-12-12_09-06-35.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/18_feelings_and_emotions_de_ru_double_2026-12-12_09-06-35.mp3",
+      "size": 1976169,
+      "sha256": "e59a6362e41da7a3a75233b1f8f7d8302024fcb12fa077c4f3c471217272f673"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-19",
+      "file": "practice/19_transport_de_ru_double_2026-12-12_09-06-48.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/19_transport_de_ru_double_2026-12-12_09-06-48.mp3",
+      "size": 1774340,
+      "sha256": "f798849cd4c1d48659102278184c59e6177cc8f4ee01d48e0516ddae69192c5a"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-20",
+      "file": "practice/20_nature_de_ru_double_2026-12-12_09-07-00.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/20_nature_de_ru_double_2026-12-12_09-07-00.mp3",
+      "size": 1669965,
+      "sha256": "7affd8dc1ac7145fbcf5e05967cd88e5754cd51d91ad2860265d91aad1270143"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-21",
+      "file": "practice/21_holidays_and_celebrations_de_ru_double_2026-12-12_09-07-13.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/21_holidays_and_celebrations_de_ru_double_2026-12-12_09-07-13.mp3",
+      "size": 1756419,
+      "sha256": "f81b21ac85bc29914e1d475b4338e9aca45b54824117fce4968ef36df4fafc0b"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-22",
+      "file": "practice/22_daily_routine_de_ru_double_2026-12-12_09-07-24.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/22_daily_routine_de_ru_double_2026-12-12_09-07-24.mp3",
+      "size": 2150051,
+      "sha256": "bc6780fdd566aace2cc3011616adc9ab12a869587e50ef6eb727ae9ae0878439"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-23",
+      "file": "practice/23_asking_and_requests_de_ru_double_2026-12-12_09-07-38.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/23_asking_and_requests_de_ru_double_2026-12-12_09-07-38.mp3",
+      "size": 1839058,
+      "sha256": "be6026701fae317d9fc34cbd1fb6ad3a5274f83dcaa7d6629f05d6ba90d486e5"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-24",
+      "file": "practice/24_opposites_de_ru_double_2026-12-12_09-07-50.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/24_opposites_de_ru_double_2026-12-12_09-07-50.mp3",
+      "size": 1788320,
+      "sha256": "52829d01d5774ff0d2fff22b69c43a617a67ff1443faa5ffb8a314693cf57a25"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-25",
+      "file": "practice/25_actions_and_verbs_de_ru_double_2026-12-12_09-08-04.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/25_actions_and_verbs_de_ru_double_2026-12-12_09-08-04.mp3",
+      "size": 2695581,
+      "sha256": "5b2bbf11f300f52b6579a07461b6e5d904e2aabfd45c3558c92eb6f26f40dec7"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-26",
+      "file": "practice/26_places_in_town_de_ru_double_2026-12-12_09-08-23.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/26_places_in_town_de_ru_double_2026-12-12_09-08-23.mp3",
+      "size": 1721007,
+      "sha256": "c23ba6242228fd1503b0cb608c4f4d090c22f90696f24b225cde821df6b6fa9f"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-27",
+      "file": "practice/27_technology_de_ru_double_2026-12-12_09-08-35.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/27_technology_de_ru_double_2026-12-12_09-08-35.mp3",
+      "size": 1660439,
+      "sha256": "b4f7cc294c1a546275077ed15303ea45e58c231f0f0224a8a7477c0f3d5bc6d1"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-28",
+      "file": "practice/28_music_and_art_de_ru_double_2026-12-12_09-08-45.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/28_music_and_art_de_ru_double_2026-12-12_09-08-45.mp3",
+      "size": 1620860,
+      "sha256": "bbc68b7d5c069462ae73ea4c7b7a0c3aa5d95edd059111cb111fdaa082ef426d"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-29",
+      "file": "practice/29_polite_phrases_de_ru_double_2026-12-12_09-08-56.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/29_polite_phrases_de_ru_double_2026-12-12_09-08-56.mp3",
+      "size": 1135972,
+      "sha256": "d6e1c661114660c035a668ff0210f835afb2b132be3feee1459bb423527b3827"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-30",
+      "file": "practice/30_review_and_recap_de_ru_double_2026-12-12_09-09-03.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/30_review_and_recap_de_ru_double_2026-12-12_09-09-03.mp3",
+      "size": 901812,
+      "sha256": "8d044ac51e9289c08d302f50dc6446872a5a4f9481b3ed1a87c71c634d82dd87"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-31",
+      "file": "practice/31_winter_is_here_de_ru_double_2026-12-12_09-09-09.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/31_winter_is_here_de_ru_double_2026-12-12_09-09-09.mp3",
+      "size": 2212467,
+      "sha256": "4a5f8351a51dcd75ea15b94af710b8eec37299db3e147ea8180e07692afbe123"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-32",
+      "file": "practice/32_at_the_christmas_market_de_ru_double_2026-12-12_09-09-21.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/32_at_the_christmas_market_de_ru_double_2026-12-12_09-09-21.mp3",
+      "size": 2167572,
+      "sha256": "f652f7c1fda83c6ee9c1efb65c884b1751cefd0ff8c498f40a3271791e33cdee"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "repeto:german-russian:topic-33",
+      "file": "practice/33_on_the_slopes_de_ru_double_2026-12-12_09-09-33.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/practice/33_on_the_slopes_de_ru_double_2026-12-12_09-09-33.mp3",
+      "size": 3815596,
+      "sha256": "ca48cc398eda1caf25d963f5858dfc7cdd47d16d8596b2fe17e9562d0cfb19bf"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "magical_radio:de:ru:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_de_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/stories/magical_radio/01_chapter_01_de_ru_2026-12-12_09-35-14.mp3",
+      "size": 2079311,
+      "sha256": "3033d64ce614daa79af586249f407fca830f85ec652c205810f11590c054f7ed"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "magical_radio:de:ru:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_de_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/stories/magical_radio/02_chapter_02_de_ru_2026-12-12_09-35-14.mp3",
+      "size": 1891926,
+      "sha256": "c7d43be6b5e39ebc5a730c796d151419704d711c7c7c5ccdf7a6a42a8b6b0959"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "magical_radio:de:ru:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_de_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/stories/magical_radio/03_chapter_03_de_ru_2026-12-12_09-35-14.mp3",
+      "size": 2389241,
+      "sha256": "d8b91c721550843e335af0c8f52336e6c142284fed13cc6a3af67e8a96adee62"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "magical_radio:de:ru:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_de_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/stories/magical_radio/04_chapter_04_de_ru_2026-12-12_09-35-14.mp3",
+      "size": 1900765,
+      "sha256": "7eec0133acd2f7d27a9a4dba4667b983621e321f09bbea2f5f6fef051d42410a"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "magical_radio:de:ru:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_de_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/stories/magical_radio/05_chapter_05_de_ru_2026-12-12_09-35-14.mp3",
+      "size": 1818402,
+      "sha256": "7515d948efa03211eda9bcb6dcabb855742eb260bc712b2c35a2102b5466fef9"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "magical_radio:de:ru:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_de_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/stories/magical_radio/06_chapter_06_de_ru_2026-12-12_09-35-14.mp3",
+      "size": 1470680,
+      "sha256": "3e7dbf355f8e032c32c1d4510bd07992b8251a5292231930ec2786ebe8fc7d0e"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "magical_radio:de:ru:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_de_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/stories/magical_radio/07_chapter_07_de_ru_2026-12-12_09-35-14.mp3",
+      "size": 2503536,
+      "sha256": "2bf3bedebece57657fa133e1909d8398a625cc04569f562fcf5f901d986bf368"
+    },
+    {
+      "course": "german-russian",
+      "episode_id": "magical_radio:de:ru:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_de_ru_2026-12-12_09-35-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-russian/audio/stories/magical_radio/08_chapter_08_de_ru_2026-12-12_09-35-14.mp3",
+      "size": 1644363,
+      "sha256": "b086b2259dc2bd328b99089c2fe063ed1d9e2f083799cb70666e563302698609"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-01",
+      "file": "practice/01_greetings_de_es_double_2026-12-12_09-10-01.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/01_greetings_de_es_double_2026-12-12_09-10-01.mp3",
+      "size": 2341237,
+      "sha256": "9671d032c49c4e2d2cdfaf86ea6d802c72c478e0048c06bd2e9aacd81470295b"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-02",
+      "file": "practice/02_numbers_de_es_double_2026-12-12_09-10-24.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/02_numbers_de_es_double_2026-12-12_09-10-24.mp3",
+      "size": 2078402,
+      "sha256": "9ff8d75f1aca76d1f821d6a01bc9e28dfdf56c767d8611f20ab3b2c4e7cdb0b9"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-03",
+      "file": "practice/03_colors_de_es_double_2026-12-12_09-10-47.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/03_colors_de_es_double_2026-12-12_09-10-47.mp3",
+      "size": 1960385,
+      "sha256": "19a9ba3612c95f96b257a12d6d10b520853d22bbcabe453476646aadfbf85601"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-04",
+      "file": "practice/04_animals_de_es_double_2026-12-12_09-11-05.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/04_animals_de_es_double_2026-12-12_09-11-05.mp3",
+      "size": 2636387,
+      "sha256": "489f29b14d0822f35b439985dae0d1ec4e722c2efa657fd9b18089b0c8655884"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-05",
+      "file": "practice/05_family_de_es_double_2026-12-12_09-11-31.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/05_family_de_es_double_2026-12-12_09-11-31.mp3",
+      "size": 1862320,
+      "sha256": "bf39b2b8605faa383a9a55b0816fb334d352f2270db21da84516fd8368dff003"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-06",
+      "file": "practice/06_food_de_es_double_2026-12-12_09-11-48.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/06_food_de_es_double_2026-12-12_09-11-48.mp3",
+      "size": 2998471,
+      "sha256": "e8ad5e1824a4ce6aa1d155faf2055d931c16be1f216b296016f86ef4ad1965bf"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-07",
+      "file": "practice/07_body_de_es_double_2026-12-12_09-12-19.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/07_body_de_es_double_2026-12-12_09-12-19.mp3",
+      "size": 2371026,
+      "sha256": "2c64ddefe74979f8763e46686cfffbf48e961b1a9d550227eda5ce48f704f512"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-08",
+      "file": "practice/08_clothing_de_es_double_2026-12-12_09-12-42.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/08_clothing_de_es_double_2026-12-12_09-12-42.mp3",
+      "size": 2083724,
+      "sha256": "2a80081e40d2db2d79a6cd36f71f16e3e43ae855adf3a68fd22a2cd51e0fc75f"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-09",
+      "file": "practice/09_home_de_es_double_2026-12-12_09-13-02.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/09_home_de_es_double_2026-12-12_09-13-02.mp3",
+      "size": 2439545,
+      "sha256": "1167d54c36a066704aa6e08263048a1ccf6ce4ed98800c95907d38a37ea20f88"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-10",
+      "file": "practice/10_school_de_es_double_2026-12-12_09-13-26.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/10_school_de_es_double_2026-12-12_09-13-26.mp3",
+      "size": 2759386,
+      "sha256": "91e371a8c41505e27ee63bb66e6424416a4416d74fe8052522a80fe11972991e"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-11",
+      "file": "practice/11_weather_de_es_double_2026-12-12_09-13-52.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/11_weather_de_es_double_2026-12-12_09-13-52.mp3",
+      "size": 1583046,
+      "sha256": "00557a58981bd5da5323aed553d8eac43d5a3790dfcb85e49fff8066319bff66"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-12",
+      "file": "practice/12_seasons_de_es_double_2026-12-12_09-14-09.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/12_seasons_de_es_double_2026-12-12_09-14-09.mp3",
+      "size": 1416045,
+      "sha256": "d02d4c4700a27e8a9b7ba4e176443cac6bf80e457a8e5a9edad6a658067bcc21"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-13",
+      "file": "practice/13_days_and_time_de_es_double_2026-12-12_09-14-21.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/13_days_and_time_de_es_double_2026-12-12_09-14-21.mp3",
+      "size": 1959810,
+      "sha256": "6d8f300f3e5d031c6352c1fa25fb0cc16fc64f3b7626e5291d47c9796da999af"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-14",
+      "file": "practice/14_toys_and_play_de_es_double_2026-12-12_09-14-40.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/14_toys_and_play_de_es_double_2026-12-12_09-14-40.mp3",
+      "size": 2361999,
+      "sha256": "68ec7d476cce6b26a79f40daf92ee2c99e3efe22b52b3f50875720bc4ab433b5"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-15",
+      "file": "practice/15_sports_and_activities_de_es_double_2026-12-12_09-15-03.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/15_sports_and_activities_de_es_double_2026-12-12_09-15-03.mp3",
+      "size": 1763494,
+      "sha256": "aaf39da780574aa2de26bd0f4548536ed2dd5438e1e08cf5eea9f4bff45765a5"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-16",
+      "file": "practice/16_i_want_i_need_de_es_double_2026-12-12_09-15-19.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/16_i_want_i_need_de_es_double_2026-12-12_09-15-19.mp3",
+      "size": 2075370,
+      "sha256": "76f47db057dfd198be6dba98d1a6fdc27111503f3b49567044f79eebacbd7394"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-17",
+      "file": "practice/17_where_is_de_es_double_2026-12-12_09-15-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/17_where_is_de_es_double_2026-12-12_09-15-36.mp3",
+      "size": 2168930,
+      "sha256": "0e182d211aff2613142db20ea16a5568e98d1fa846a99cc0b72d18836cea7301"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-18",
+      "file": "practice/18_feelings_and_emotions_de_es_double_2026-12-12_09-15-54.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/18_feelings_and_emotions_de_es_double_2026-12-12_09-15-54.mp3",
+      "size": 2040772,
+      "sha256": "842578c33c374a9a28d3f3876fd709838b235e753cf0adc4d1507bd2ca8bfae3"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-19",
+      "file": "practice/19_transport_de_es_double_2026-12-12_09-16-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/19_transport_de_es_double_2026-12-12_09-16-11.mp3",
+      "size": 1736881,
+      "sha256": "e15e9906b5541cb35406b64caf300490ac77138ab08b46d6a22c175d3cfdc61d"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-20",
+      "file": "practice/20_nature_de_es_double_2026-12-12_09-16-27.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/20_nature_de_es_double_2026-12-12_09-16-27.mp3",
+      "size": 1676451,
+      "sha256": "b427a3bd23113c9ad80c4371cd54118ce7d040ac9af04d9b474af3fd93521c8d"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-21",
+      "file": "practice/21_holidays_and_celebrations_de_es_double_2026-12-12_09-16-44.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/21_holidays_and_celebrations_de_es_double_2026-12-12_09-16-44.mp3",
+      "size": 1760843,
+      "sha256": "6eee7129a5e77ff313379138557ca628d409bcd109e91c2d652aa51df7d13394"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-22",
+      "file": "practice/22_daily_routine_de_es_double_2026-12-12_09-16-58.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/22_daily_routine_de_es_double_2026-12-12_09-16-58.mp3",
+      "size": 2188650,
+      "sha256": "8449a99eb43e0435b5985a66176dd18f7856787e17be470578212aa9349aa652"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-23",
+      "file": "practice/23_asking_and_requests_de_es_double_2026-12-12_09-17-17.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/23_asking_and_requests_de_es_double_2026-12-12_09-17-17.mp3",
+      "size": 1739890,
+      "sha256": "2a924bcb9913748c46ce98375b85b15a8f99f26137d4287a5e3f692a0dd0b5ff"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-24",
+      "file": "practice/24_opposites_de_es_double_2026-12-12_09-17-32.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/24_opposites_de_es_double_2026-12-12_09-17-32.mp3",
+      "size": 1762218,
+      "sha256": "32a84cd8ba173935b7a788151d77a332289b6403a0cd0998ee7151b98c44fda2"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-25",
+      "file": "practice/25_actions_and_verbs_de_es_double_2026-12-12_09-17-49.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/25_actions_and_verbs_de_es_double_2026-12-12_09-17-49.mp3",
+      "size": 2601321,
+      "sha256": "4dffe8aa0d71606d3567f5d401bfdd49b7e74d77762ba3f3a0dbe54a84dbf543"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-26",
+      "file": "practice/26_places_in_town_de_es_double_2026-12-12_09-18-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/26_places_in_town_de_es_double_2026-12-12_09-18-14.mp3",
+      "size": 1673561,
+      "sha256": "b1060889e29ea609d9965769908b882e8d8c8ef20bd32a2d31473dd7cd7b112c"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-27",
+      "file": "practice/27_technology_de_es_double_2026-12-12_09-18-29.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/27_technology_de_es_double_2026-12-12_09-18-29.mp3",
+      "size": 1567798,
+      "sha256": "8878c76cab8a8f59b2ca4d7e098df4e917d082a4e77b1ad5c42259c8c19632d2"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-28",
+      "file": "practice/28_music_and_art_de_es_double_2026-12-12_09-18-43.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/28_music_and_art_de_es_double_2026-12-12_09-18-43.mp3",
+      "size": 1574952,
+      "sha256": "7f716501c4888ad572a1aae584a343a074318f2eb46d637e61fc62399b8929a9"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-29",
+      "file": "practice/29_polite_phrases_de_es_double_2026-12-12_09-18-57.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/29_polite_phrases_de_es_double_2026-12-12_09-18-57.mp3",
+      "size": 1084547,
+      "sha256": "f683897ca7b5be4cbf34841a351e7efc9eb3adf9086d4a757fa214e3f6da1aa5"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-30",
+      "file": "practice/30_review_and_recap_de_es_double_2026-12-12_09-19-07.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/30_review_and_recap_de_es_double_2026-12-12_09-19-07.mp3",
+      "size": 853201,
+      "sha256": "ebcfbc827f2bef5fc30b2ef83f6eb099860987cd3275bc220dec9fc7e7f2771a"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-31",
+      "file": "practice/31_winter_is_here_de_es_double_2026-12-12_09-19-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/31_winter_is_here_de_es_double_2026-12-12_09-19-14.mp3",
+      "size": 2166957,
+      "sha256": "32fc1537e86a0d0cef9f0f3a0967bb73a668d5ef7c02219746fbfb69c55efd0a"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-32",
+      "file": "practice/32_at_the_christmas_market_de_es_double_2026-12-12_09-19-26.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/32_at_the_christmas_market_de_es_double_2026-12-12_09-19-26.mp3",
+      "size": 2040827,
+      "sha256": "1163593daa4a824873141b4911632b77c44f1ef28aa2e0457f74850ee91dcff4"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "repeto:german-spanish:topic-33",
+      "file": "practice/33_on_the_slopes_de_es_double_2026-12-12_09-19-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/practice/33_on_the_slopes_de_es_double_2026-12-12_09-19-39.mp3",
+      "size": 3745122,
+      "sha256": "c0e66f51d56a6dadb91f8dfd55575afafce7b422c91db3806a99940526038dbf"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "magical_radio:de:es:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_de_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/stories/magical_radio/01_chapter_01_de_es_2026-12-12_09-36-36.mp3",
+      "size": 2126424,
+      "sha256": "0ad54e1175c39487919ad7f16d65129ce3122f81ff9e9c9a4a98b403f78b874f"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "magical_radio:de:es:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_de_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/stories/magical_radio/02_chapter_02_de_es_2026-12-12_09-36-36.mp3",
+      "size": 1783079,
+      "sha256": "1ff1154e9a4686dd587a832b117d96c38d81249a2297d434dd0b67721b7e09d7"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "magical_radio:de:es:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_de_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/stories/magical_radio/03_chapter_03_de_es_2026-12-12_09-36-36.mp3",
+      "size": 2456341,
+      "sha256": "83973e8f7651b6877c393a652d2c3e92f19a8c64dd8abdf4035a0b3e44fb8ba4"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "magical_radio:de:es:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_de_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/stories/magical_radio/04_chapter_04_de_es_2026-12-12_09-36-36.mp3",
+      "size": 1848995,
+      "sha256": "940beab38e71a98b7fed9a3ee1637f020e4762d85bee412b0fb45fd25eb2bdeb"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "magical_radio:de:es:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_de_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/stories/magical_radio/05_chapter_05_de_es_2026-12-12_09-36-36.mp3",
+      "size": 1734258,
+      "sha256": "987e87f05a13d349a655d83b5558830e01605c33ef423f13608a8f92d5651597"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "magical_radio:de:es:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_de_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/stories/magical_radio/06_chapter_06_de_es_2026-12-12_09-36-36.mp3",
+      "size": 1464719,
+      "sha256": "aa6f8488a4db8f2b0dcc2a18d3665bf90b4381c818abb515b2da9418ddc9cea9"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "magical_radio:de:es:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_de_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/stories/magical_radio/07_chapter_07_de_es_2026-12-12_09-36-36.mp3",
+      "size": 2430729,
+      "sha256": "3cbec2f766938326b62abc0da006112aa1323974ed0a669d48abf9b4e5e39076"
+    },
+    {
+      "course": "german-spanish",
+      "episode_id": "magical_radio:de:es:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_de_es_2026-12-12_09-36-36.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-spanish/audio/stories/magical_radio/08_chapter_08_de_es_2026-12-12_09-36-36.mp3",
+      "size": 1601779,
+      "sha256": "c4b07a581f29a8d631b65c12f3229fa2c097cf9854b3b051d7d015e55b7ab30e"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-01",
+      "file": "practice/01_greetings_de_se_double_2026-12-12_09-20-08.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/01_greetings_de_se_double_2026-12-12_09-20-08.mp3",
+      "size": 2195156,
+      "sha256": "b57678fc63b30fece48eeb862344bb552e4307aa632c584c162987b205b62835"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-02",
+      "file": "practice/02_numbers_de_se_double_2026-12-12_09-20-31.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/02_numbers_de_se_double_2026-12-12_09-20-31.mp3",
+      "size": 1975580,
+      "sha256": "4e7076d0ba744592a372383f773d7b8736bf1a61f81d10e0492a0a43a9a5be2c"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-03",
+      "file": "practice/03_colors_de_se_double_2026-12-12_09-20-54.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/03_colors_de_se_double_2026-12-12_09-20-54.mp3",
+      "size": 1867278,
+      "sha256": "aa5f04935eb03c3f1a4b55fc757f967ef60be42f99b7e424cfcf0ff568ea624b"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-04",
+      "file": "practice/04_animals_de_se_double_2026-12-12_09-21-14.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/04_animals_de_se_double_2026-12-12_09-21-14.mp3",
+      "size": 2471419,
+      "sha256": "1aa35c0874cf71a89dd660525e117de74febe28597e6b8536eac2b0205ea680c"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-05",
+      "file": "practice/05_family_de_se_double_2026-12-12_09-21-42.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/05_family_de_se_double_2026-12-12_09-21-42.mp3",
+      "size": 1834881,
+      "sha256": "f93fec8700f2083ab512e5101fbb701a53e03da942a51756faf30bc7c0234ec4"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-06",
+      "file": "practice/06_food_de_se_double_2026-12-12_09-21-59.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/06_food_de_se_double_2026-12-12_09-21-59.mp3",
+      "size": 2963364,
+      "sha256": "ca610937536e0f5d2e8ae54c5c73276158d89bfc5ce063fc7e3bcf6ab7d8ade8"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-07",
+      "file": "practice/07_body_de_se_double_2026-12-12_09-22-32.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/07_body_de_se_double_2026-12-12_09-22-32.mp3",
+      "size": 2169827,
+      "sha256": "1085c45730ad3e2ceaa7b2e291186c7c9177d76e747059c9cc72f617755c4678"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-08",
+      "file": "practice/08_clothing_de_se_double_2026-12-12_09-22-55.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/08_clothing_de_se_double_2026-12-12_09-22-55.mp3",
+      "size": 1888304,
+      "sha256": "3bc6b0812c14820e48a7bf644a04b38814f4c932bc0094c1c6bab758ec12b64d"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-09",
+      "file": "practice/09_home_de_se_double_2026-12-12_09-23-13.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/09_home_de_se_double_2026-12-12_09-23-13.mp3",
+      "size": 2347714,
+      "sha256": "387514e7c3cd2ab945958b0549c09c70f0ec216797184c45f4eecde65325a6a9"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-10",
+      "file": "practice/10_school_de_se_double_2026-12-12_09-23-39.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/10_school_de_se_double_2026-12-12_09-23-39.mp3",
+      "size": 2630360,
+      "sha256": "a352b87dc10d4603f252a7189aafd7d8b9a0bf9a2c8fdc1dde6122d0f2585943"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-11",
+      "file": "practice/11_weather_de_se_double_2026-12-12_09-24-06.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/11_weather_de_se_double_2026-12-12_09-24-06.mp3",
+      "size": 1531109,
+      "sha256": "12b158295bdcbf190ce8c4c48711c008a1c86483431138526d161bfd4363099f"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-12",
+      "file": "practice/12_seasons_de_se_double_2026-12-12_09-24-22.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/12_seasons_de_se_double_2026-12-12_09-24-22.mp3",
+      "size": 1308758,
+      "sha256": "329bb71f8873e59c7b4b5a26347b8f093176078dd4601f90f799b2c92dc434c2"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-13",
+      "file": "practice/13_days_and_time_de_se_double_2026-12-12_09-24-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/13_days_and_time_de_se_double_2026-12-12_09-24-34.mp3",
+      "size": 1858015,
+      "sha256": "9345345d66a91d26486412785a0ef77181ab183ff66936710fc6f2c7efe38017"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-14",
+      "file": "practice/14_toys_and_play_de_se_double_2026-12-12_09-24-53.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/14_toys_and_play_de_se_double_2026-12-12_09-24-53.mp3",
+      "size": 2240134,
+      "sha256": "7036fdd6251c8d0e5cd459c6f16e1665b3c7607239ad1744bbaccda98c8f6f29"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-15",
+      "file": "practice/15_sports_and_activities_de_se_double_2026-12-12_09-25-15.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/15_sports_and_activities_de_se_double_2026-12-12_09-25-15.mp3",
+      "size": 1714961,
+      "sha256": "e8ca6470a1f995435c16ec07168218f6610fc1e1000793007946ef2ba58beb78"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-16",
+      "file": "practice/16_i_want_i_need_de_se_double_2026-12-12_09-25-32.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/16_i_want_i_need_de_se_double_2026-12-12_09-25-32.mp3",
+      "size": 2015063,
+      "sha256": "675ff257bf995a12c60637b8908145bb551381aa04fafa6ff2ed0d124d846775"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-17",
+      "file": "practice/17_where_is_de_se_double_2026-12-12_09-25-51.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/17_where_is_de_se_double_2026-12-12_09-25-51.mp3",
+      "size": 1980031,
+      "sha256": "2a204bb5c54c949ee7a4e2cdde9fca94ed699b309a16f029f8c739edcc404fbb"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-18",
+      "file": "practice/18_feelings_and_emotions_de_se_double_2026-12-12_09-26-10.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/18_feelings_and_emotions_de_se_double_2026-12-12_09-26-10.mp3",
+      "size": 1881910,
+      "sha256": "1cbd41943da808f5b74e3932c5aa000e1202a02a18173692021ff4d50664f76e"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-19",
+      "file": "practice/19_transport_de_se_double_2026-12-12_09-26-28.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/19_transport_de_se_double_2026-12-12_09-26-28.mp3",
+      "size": 1659283,
+      "sha256": "a28b12ff8d956cae8dbbfca62864f5c28159733578f61904c71d942c43a8bcc6"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-20",
+      "file": "practice/20_nature_de_se_double_2026-12-12_09-26-43.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/20_nature_de_se_double_2026-12-12_09-26-43.mp3",
+      "size": 1613527,
+      "sha256": "e14d0d3970e1e463dabbe9e93610beab8f7d4ecb7653669a0fde95683c298e82"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-21",
+      "file": "practice/21_holidays_and_celebrations_de_se_double_2026-12-12_09-27-00.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/21_holidays_and_celebrations_de_se_double_2026-12-12_09-27-00.mp3",
+      "size": 1645324,
+      "sha256": "71e88c1ac44ed4da4b00e69ccc885a3812cd2034a30bbaa240d333d2f62167b8"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-22",
+      "file": "practice/22_daily_routine_de_se_double_2026-12-12_09-27-16.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/22_daily_routine_de_se_double_2026-12-12_09-27-16.mp3",
+      "size": 2085955,
+      "sha256": "ed6c2d1203bfb01f31c093f08d2e34ea444c35e860778620f8a7ca62bd9a91f2"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-23",
+      "file": "practice/23_asking_and_requests_de_se_double_2026-12-12_09-27-34.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/23_asking_and_requests_de_se_double_2026-12-12_09-27-34.mp3",
+      "size": 1667422,
+      "sha256": "608933571f39b738a3c36beb70750cab01ff861702f9f617ea678f724778ce8f"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-24",
+      "file": "practice/24_opposites_de_se_double_2026-12-12_09-27-50.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/24_opposites_de_se_double_2026-12-12_09-27-50.mp3",
+      "size": 1692176,
+      "sha256": "d80b718965a17fffa864ca32ff207aa4f1b9649eb2d48387b3759bade3ced8f5"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-25",
+      "file": "practice/25_actions_and_verbs_de_se_double_2026-12-12_09-28-08.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/25_actions_and_verbs_de_se_double_2026-12-12_09-28-08.mp3",
+      "size": 2485123,
+      "sha256": "619f8da11f6bc807fe94ec45f0cfb44859bc945ebf2e0eb698e1211a1a6c6e69"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-26",
+      "file": "practice/26_places_in_town_de_se_double_2026-12-12_09-28-37.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/26_places_in_town_de_se_double_2026-12-12_09-28-37.mp3",
+      "size": 1598775,
+      "sha256": "8f6f2b1569fe7c2fb93541ef5079292b0a847eb5b5f9fc29704e5931210d81af"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-27",
+      "file": "practice/27_technology_de_se_double_2026-12-12_09-28-52.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/27_technology_de_se_double_2026-12-12_09-28-52.mp3",
+      "size": 1535365,
+      "sha256": "39f5f38dac753e4da49233efe84f42c49db20b92acb09438ecac2b5d10ef0d77"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-28",
+      "file": "practice/28_music_and_art_de_se_double_2026-12-12_09-29-06.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/28_music_and_art_de_se_double_2026-12-12_09-29-06.mp3",
+      "size": 1524236,
+      "sha256": "363f0e919ab4ae12fcae517ad3ee5473e553467abf411c139c5c9228b5fce6ac"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-29",
+      "file": "practice/29_polite_phrases_de_se_double_2026-12-12_09-29-20.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/29_polite_phrases_de_se_double_2026-12-12_09-29-20.mp3",
+      "size": 1059458,
+      "sha256": "1afc8bd39c29f1bc942be1e893cda66f64a7374ab07115d143be0f4607a0eb2f"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-30",
+      "file": "practice/30_review_and_recap_de_se_double_2026-12-12_09-29-30.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/30_review_and_recap_de_se_double_2026-12-12_09-29-30.mp3",
+      "size": 828584,
+      "sha256": "baf089ab5fa4681ff929723ed5fa621e31efd3c60f094243decf0948d33df106"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-31",
+      "file": "practice/31_winter_is_here_de_se_double_2026-12-12_09-29-37.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/31_winter_is_here_de_se_double_2026-12-12_09-29-37.mp3",
+      "size": 2064898,
+      "sha256": "4153be607685ea2813c8df27c15fc7f4dfe725fae87858863a6fd24f210b0bc8"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-32",
+      "file": "practice/32_at_the_christmas_market_de_se_double_2026-12-12_09-29-50.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/32_at_the_christmas_market_de_se_double_2026-12-12_09-29-50.mp3",
+      "size": 1951460,
+      "sha256": "c713cfc89743128ee76c54c61c20f2883770ebf8830d883f47ff613a5b15aadc"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "repeto:german-swedish:topic-33",
+      "file": "practice/33_on_the_slopes_de_se_double_2026-12-12_09-30-03.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/practice/33_on_the_slopes_de_se_double_2026-12-12_09-30-03.mp3",
+      "size": 3388622,
+      "sha256": "99334489e4a9efdfb96779a099a282bbee7eadad44a3f5703b1c8af8783a5ef6"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "magical_radio:de:sv:chapter-01",
+      "file": "stories/magical_radio/01_chapter_01_de_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/stories/magical_radio/01_chapter_01_de_sv_2026-12-12_09-41-11.mp3",
+      "size": 2059284,
+      "sha256": "b86d7a8c1b505499882f77aea3bf1d736d1972b625d0c845de0a6355a822a9b8"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "magical_radio:de:sv:chapter-02",
+      "file": "stories/magical_radio/02_chapter_02_de_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/stories/magical_radio/02_chapter_02_de_sv_2026-12-12_09-41-11.mp3",
+      "size": 1749455,
+      "sha256": "8111430d6162c0c3f4e5d4660b8e22bbc85bf286dffa3198b9228cda141e64b5"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "magical_radio:de:sv:chapter-03",
+      "file": "stories/magical_radio/03_chapter_03_de_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/stories/magical_radio/03_chapter_03_de_sv_2026-12-12_09-41-11.mp3",
+      "size": 2335103,
+      "sha256": "91bf290b24a91d92c16221bf46208c33e195000f6a673faaa9a0fe6c57c4b951"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "magical_radio:de:sv:chapter-04",
+      "file": "stories/magical_radio/04_chapter_04_de_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/stories/magical_radio/04_chapter_04_de_sv_2026-12-12_09-41-11.mp3",
+      "size": 1753474,
+      "sha256": "49f19106d909b63f2c63f8c98dc57e4e6f02e0068c7c9d78fbb2eb7b72b91975"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "magical_radio:de:sv:chapter-05",
+      "file": "stories/magical_radio/05_chapter_05_de_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/stories/magical_radio/05_chapter_05_de_sv_2026-12-12_09-41-11.mp3",
+      "size": 1805830,
+      "sha256": "3f57445d8ce09a5a756e2df2691325d49b63339f3b78f17fa6b3ec89fa1663f6"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "magical_radio:de:sv:chapter-06",
+      "file": "stories/magical_radio/06_chapter_06_de_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/stories/magical_radio/06_chapter_06_de_sv_2026-12-12_09-41-11.mp3",
+      "size": 1435435,
+      "sha256": "c51c2682e61ada2c3155a92c6df0a678068fbb7416e30d85ed01a5bd2b1e2b28"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "magical_radio:de:sv:chapter-07",
+      "file": "stories/magical_radio/07_chapter_07_de_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/stories/magical_radio/07_chapter_07_de_sv_2026-12-12_09-41-11.mp3",
+      "size": 2539857,
+      "sha256": "b1ec5f2ba9ef663196ddbe361c7e030a6a03b055ccd3165c1192503a9eb49833"
+    },
+    {
+      "course": "german-swedish",
+      "episode_id": "magical_radio:de:sv:chapter-08",
+      "file": "stories/magical_radio/08_chapter_08_de_sv_2026-12-12_09-41-11.mp3",
+      "staging_key": "staging/pr-64/4da8fbf597a54eab28dadd6c0dd637c283a19725/german-swedish/audio/stories/magical_radio/08_chapter_08_de_sv_2026-12-12_09-41-11.mp3",
+      "size": 1561477,
+      "sha256": "a51eed00c6034a31cf2ff8ef737d6f48142073b4168319393b9234084978b9c9"
+    }
+  ]
+}
