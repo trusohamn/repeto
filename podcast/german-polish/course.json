@@ -15,7 +15,8 @@
       "season": 1,
       "episode": 1,
       "bytes": 2265174,
-      "sha256": "c8a8673ff1f278f93fa43dc4fcd437649aae8ca244cb2130e3d02c4b37666798"
+      "sha256": "c8a8673ff1f278f93fa43dc4fcd437649aae8ca244cb2130e3d02c4b37666798",
+      "spotify_episode_id": "2tG6uDrYTXoN5dN86z9uok"
     },
     {
       "id": "repeto:german-polish:topic-02",
@@ -27,7 +28,8 @@
       "season": 1,
       "episode": 2,
       "bytes": 2076530,
-      "sha256": "1b3ba8952376a6a43730c2b2bae3325dd4434ccfa21b90e2f2927c1d18a0f863"
+      "sha256": "1b3ba8952376a6a43730c2b2bae3325dd4434ccfa21b90e2f2927c1d18a0f863",
+      "spotify_episode_id": "6up9FrYhv47hBLWFJUpTym"
     },
     {
       "id": "repeto:german-polish:topic-03",
@@ -39,7 +41,8 @@
       "season": 1,
       "episode": 3,
       "bytes": 2001130,
-      "sha256": "7c3e9f9c9d8601bc63c0540a349fc14c946f0c09f9525cf6a8ca1b9c2bb79e73"
+      "sha256": "7c3e9f9c9d8601bc63c0540a349fc14c946f0c09f9525cf6a8ca1b9c2bb79e73",
+      "spotify_episode_id": "5JkWyeF95LsBKSqVpWzVm8"
     },
     {
       "id": "repeto:german-polish:topic-04",
@@ -51,7 +54,8 @@
       "season": 1,
       "episode": 4,
       "bytes": 2405070,
-      "sha256": "6f4f64550bfbf8c9d8b1543f79816f79ec34793bc82c741b38175e769aedec00"
+      "sha256": "6f4f64550bfbf8c9d8b1543f79816f79ec34793bc82c741b38175e769aedec00",
+      "spotify_episode_id": "7FjdtTtqSLw0chzXnb9m0h"
     },
     {
       "id": "repeto:german-polish:topic-05",
@@ -63,7 +67,8 @@
       "season": 1,
       "episode": 5,
       "bytes": 1888034,
-      "sha256": "91554356275b62cb76863c8f0124b97d7c02c23b52f67959a882bc5e51d9417c"
+      "sha256": "91554356275b62cb76863c8f0124b97d7c02c23b52f67959a882bc5e51d9417c",
+      "spotify_episode_id": "6ETO1NkDCVBNrSh6c26Fc7"
     },
     {
       "id": "repeto:german-polish:topic-06",
@@ -75,7 +80,8 @@
       "season": 1,
       "episode": 6,
       "bytes": 2966014,
-      "sha256": "fcc1d7437bcf1f42d4ec85099359219a247c981d6d025cf6ad59d643b5869f51"
+      "sha256": "fcc1d7437bcf1f42d4ec85099359219a247c981d6d025cf6ad59d643b5869f51",
+      "spotify_episode_id": "1nz2ya4ZuY4rZZX9QRet0h"
     },
     {
       "id": "repeto:german-polish:topic-07",
@@ -87,7 +93,8 @@
       "season": 1,
       "episode": 7,
       "bytes": 2198575,
-      "sha256": "58b3010455674bcc6e027509c99824fd3ce0d28169e5d83d4caab4a70886c862"
+      "sha256": "58b3010455674bcc6e027509c99824fd3ce0d28169e5d83d4caab4a70886c862",
+      "spotify_episode_id": "607KfDNuzAzrU01DW3W0QO"
     },
     {
       "id": "repeto:german-polish:topic-08",
@@ -99,7 +106,8 @@
       "season": 1,
       "episode": 8,
       "bytes": 1974182,
-      "sha256": "df52413e6652e78e902c27ae1f36b6e79d404602340b3c443c98a18fbfc96f9a"
+      "sha256": "df52413e6652e78e902c27ae1f36b6e79d404602340b3c443c98a18fbfc96f9a",
+      "spotify_episode_id": "3w6dwCzBsFmuDXvDLGvKfS"
     },
     {
       "id": "repeto:german-polish:topic-09",
@@ -111,7 +119,8 @@
       "season": 1,
       "episode": 9,
       "bytes": 2347893,
-      "sha256": "186be957ec517389ab9b290041832177c8dcf3a9e6b8eaabbdd57ee37e4970aa"
+      "sha256": "186be957ec517389ab9b290041832177c8dcf3a9e6b8eaabbdd57ee37e4970aa",
+      "spotify_episode_id": "1Psq4BAqaF8WLNSYKMig5e"
     },
     {
       "id": "repeto:german-polish:topic-10",
@@ -123,7 +132,8 @@
       "season": 1,
       "episode": 10,
       "bytes": 2728938,
-      "sha256": "11715d7ff1040619153d97fbea283ba688c3bee58f9deea5f0a7c92310bd4a49"
+      "sha256": "11715d7ff1040619153d97fbea283ba688c3bee58f9deea5f0a7c92310bd4a49",
+      "spotify_episode_id": "7nftzBKKHqJeqiM2qa1Ocr"
     },
     {
       "id": "repeto:german-polish:topic-11",
@@ -135,7 +145,8 @@
       "season": 1,
       "episode": 11,
       "bytes": 1579484,
-      "sha256": "1a7cc9d64e53071b365193b88950fe3b94721b506d882159ab69f1cc12e12a9b"
+      "sha256": "1a7cc9d64e53071b365193b88950fe3b94721b506d882159ab69f1cc12e12a9b",
+      "spotify_episode_id": "5tNtbgAkzibPzSHCoIrzgX"
     },
     {
       "id": "repeto:german-polish:topic-12",
@@ -147,7 +158,8 @@
       "season": 1,
       "episode": 12,
       "bytes": 1333851,
-      "sha256": "6800173117bca3f8a8426da8208eaaa1f0b74dc833b3ee2d72d5b7c9d60e77a7"
+      "sha256": "6800173117bca3f8a8426da8208eaaa1f0b74dc833b3ee2d72d5b7c9d60e77a7",
+      "spotify_episode_id": "1SFNsyPlvdXRAugzwf4oJN"
     },
     {
       "id": "repeto:german-polish:topic-13",
@@ -159,7 +171,8 @@
       "season": 1,
       "episode": 13,
       "bytes": 1929324,
-      "sha256": "b2acb9f56dea25a4039f64f9ead9164509761d274f5972e1ffb17f2ca4f0f1ef"
+      "sha256": "b2acb9f56dea25a4039f64f9ead9164509761d274f5972e1ffb17f2ca4f0f1ef",
+      "spotify_episode_id": "0b0s0N8DlfiKFIrSCJeRN3"
     },
     {
       "id": "repeto:german-polish:topic-14",
@@ -171,7 +184,8 @@
       "season": 1,
       "episode": 14,
       "bytes": 2356525,
-      "sha256": "a5a11a89bde2783bbbfaac27836468bcea0cf546584595e763c4ee38f1aa6c6a"
+      "sha256": "a5a11a89bde2783bbbfaac27836468bcea0cf546584595e763c4ee38f1aa6c6a",
+      "spotify_episode_id": "59IelujZ2TbC27iITHNmcb"
     },
     {
       "id": "repeto:german-polish:topic-15",
@@ -183,7 +197,8 @@
       "season": 1,
       "episode": 15,
       "bytes": 1797432,
-      "sha256": "946c28e760f228a8a6365d0fc985b1ad1b983ae60e027f55029e0be731bd55ac"
+      "sha256": "946c28e760f228a8a6365d0fc985b1ad1b983ae60e027f55029e0be731bd55ac",
+      "spotify_episode_id": "2Y8HPEFCy74JhKrvNOpdxu"
     },
     {
       "id": "repeto:german-polish:topic-16",
@@ -195,7 +210,8 @@
       "season": 1,
       "episode": 16,
       "bytes": 2122004,
-      "sha256": "d40a78549f9b9772f47eea77bea2dad2807df8fd84fd5a74bfbd0113c2349305"
+      "sha256": "d40a78549f9b9772f47eea77bea2dad2807df8fd84fd5a74bfbd0113c2349305",
+      "spotify_episode_id": "16P7oAgQY3rt54HXyaEGk8"
     },
     {
       "id": "repeto:german-polish:topic-17",
@@ -207,7 +223,8 @@
       "season": 1,
       "episode": 17,
       "bytes": 2079169,
-      "sha256": "eafc1613ddc7e20d8dca14b40500d4fe4a377a0ebe416c84e08c96f1f222e61d"
+      "sha256": "eafc1613ddc7e20d8dca14b40500d4fe4a377a0ebe416c84e08c96f1f222e61d",
+      "spotify_episode_id": "5fjYMW58YL5Mx80cGemLaY"
     },
     {
       "id": "repeto:german-polish:topic-18",
@@ -219,7 +236,8 @@
       "season": 1,
       "episode": 18,
       "bytes": 1999349,
-      "sha256": "582c281d79c112e1cd11b627d5b03fc0d6c8aaf804c0359ddafd62778c13bf0b"
+      "sha256": "582c281d79c112e1cd11b627d5b03fc0d6c8aaf804c0359ddafd62778c13bf0b",
+      "spotify_episode_id": "6lMOQKurv6bMdY91oayBVA"
     },
     {
       "id": "repeto:german-polish:topic-19",
@@ -231,7 +249,8 @@
       "season": 1,
       "episode": 19,
       "bytes": 1714341,
-      "sha256": "37faed1980e1b39c91d39e8cf1c4628841d79c3823339bb464d425615efde031"
+      "sha256": "37faed1980e1b39c91d39e8cf1c4628841d79c3823339bb464d425615efde031",
+      "spotify_episode_id": "0aTmGDXDwnpnqBKKW4Mwdj"
     },
     {
       "id": "repeto:german-polish:topic-20",
@@ -243,7 +262,8 @@
       "season": 1,
       "episode": 20,
       "bytes": 1663074,
-      "sha256": "d13359794eae5b24a86b84b96e82dffa5e515798eebf82f99c9cf1729a5ad75e"
+      "sha256": "d13359794eae5b24a86b84b96e82dffa5e515798eebf82f99c9cf1729a5ad75e",
+      "spotify_episode_id": "1xQyXjPtbwQFJtrTV6LnS6"
     },
     {
       "id": "repeto:german-polish:topic-21",
@@ -255,7 +275,8 @@
       "season": 1,
       "episode": 21,
       "bytes": 1790289,
-      "sha256": "6a98925749255eb1a0aeb750f01de1c482207d290484015b33d2d0d7d580f251"
+      "sha256": "6a98925749255eb1a0aeb750f01de1c482207d290484015b33d2d0d7d580f251",
+      "spotify_episode_id": "3gFrIVW09jafVQOpsSUD99"
     },
     {
       "id": "repeto:german-polish:topic-22",
@@ -267,7 +288,8 @@
       "season": 1,
       "episode": 22,
       "bytes": 2104957,
-      "sha256": "640589f49a76e55e6541fb3bce0e1db3a129ffceca249c4e6c7a471631826549"
+      "sha256": "640589f49a76e55e6541fb3bce0e1db3a129ffceca249c4e6c7a471631826549",
+      "spotify_episode_id": "3H1UikQKYoLskf4aE7dq4c"
     },
     {
       "id": "repeto:german-polish:topic-23",
@@ -279,7 +301,8 @@
       "season": 1,
       "episode": 23,
       "bytes": 1748866,
-      "sha256": "1d7cc23a53c094f695272ce785a3a238f4843fcd6c6f3a1aa6e70019f95d9491"
+      "sha256": "1d7cc23a53c094f695272ce785a3a238f4843fcd6c6f3a1aa6e70019f95d9491",
+      "spotify_episode_id": "5U3ib0tkfhjqDo9XQCW5FZ"
     },
     {
       "id": "repeto:german-polish:topic-24",
@@ -291,7 +314,8 @@
       "season": 1,
       "episode": 24,
       "bytes": 1724781,
-      "sha256": "e8be812dede9a86eccb5c5807a3db11169180d00f46241f5c184e808a7877db0"
+      "sha256": "e8be812dede9a86eccb5c5807a3db11169180d00f46241f5c184e808a7877db0",
+      "spotify_episode_id": "1oh75iSO8Cv3aqZ4bBvzAL"
     },
     {
       "id": "repeto:german-polish:topic-25",
@@ -303,7 +327,8 @@
       "season": 1,
       "episode": 25,
       "bytes": 2595787,
-      "sha256": "80ebb619caaa62cb049e89596e545edfc1923a8099b1475a7e3243a79b6457b5"
+      "sha256": "80ebb619caaa62cb049e89596e545edfc1923a8099b1475a7e3243a79b6457b5",
+      "spotify_episode_id": "3vfnYiPpow8OVcQF7DaFhf"
     },
     {
       "id": "repeto:german-polish:topic-26",
@@ -315,7 +340,8 @@
       "season": 1,
       "episode": 26,
       "bytes": 1685614,
-      "sha256": "3c30c01331584463765dcfeb5c43bdfba0fe60d997ce19f9f08b381e75c57789"
+      "sha256": "3c30c01331584463765dcfeb5c43bdfba0fe60d997ce19f9f08b381e75c57789",
+      "spotify_episode_id": "4gnaz1gQkZCWzEeDgXXQh4"
     },
     {
       "id": "repeto:german-polish:topic-27",
@@ -327,7 +353,8 @@
       "season": 1,
       "episode": 27,
       "bytes": 1615123,
-      "sha256": "118291139d29acdf21f047f9e4142d0cb3aeb6a33c6703de545960a4bfb81b19"
+      "sha256": "118291139d29acdf21f047f9e4142d0cb3aeb6a33c6703de545960a4bfb81b19",
+      "spotify_episode_id": "4hn20tWxDhJeMD7HNJk73w"
     },
     {
       "id": "repeto:german-polish:topic-28",
@@ -339,7 +366,8 @@
       "season": 1,
       "episode": 28,
       "bytes": 1549081,
-      "sha256": "a65716ea006c2ad9a58224c4c21cb3e0fe470da8b385f8df003198add41cb222"
+      "sha256": "a65716ea006c2ad9a58224c4c21cb3e0fe470da8b385f8df003198add41cb222",
+      "spotify_episode_id": "4Vl8xjnOc6zHSEiJzoQOFd"
     },
     {
       "id": "repeto:german-polish:topic-29",
@@ -351,7 +379,8 @@
       "season": 1,
       "episode": 29,
       "bytes": 1085149,
-      "sha256": "3e23969d89d75e6dcb3e523d6e030b85949346a911ea176e98c94e54283184d2"
+      "sha256": "3e23969d89d75e6dcb3e523d6e030b85949346a911ea176e98c94e54283184d2",
+      "spotify_episode_id": "6l4cGeiJ1T4TwoljBtsrHj"
     },
     {
       "id": "repeto:german-polish:topic-30",
@@ -363,7 +392,8 @@
       "season": 1,
       "episode": 30,
       "bytes": 867513,
-      "sha256": "7a93d2163b8efbba982b4101e8f697907added855d3471f15761389e74a4745a"
+      "sha256": "7a93d2163b8efbba982b4101e8f697907added855d3471f15761389e74a4745a",
+      "spotify_episode_id": "5OnrSHCfnUjeWfjxH7tp9x"
     },
     {
       "id": "repeto:german-polish:topic-31",
@@ -375,7 +405,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2091435,
-      "sha256": "dca8b033806837207904df1e1322a101ed7ab6fa22738c32d8111831b931b798"
+      "sha256": "dca8b033806837207904df1e1322a101ed7ab6fa22738c32d8111831b931b798",
+      "spotify_episode_id": "6JIkI8k2k4TX0T7HslpJie"
     },
     {
       "id": "repeto:german-polish:topic-32",
@@ -387,7 +418,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 1988459,
-      "sha256": "d455ac8f3bffa7ef402c4b0eee040f1da5e8e76c4b1bd77ad17735c0bd523d4d"
+      "sha256": "d455ac8f3bffa7ef402c4b0eee040f1da5e8e76c4b1bd77ad17735c0bd523d4d",
+      "spotify_episode_id": "5rMTQuV9Y8DOTdo4OrQbMW"
     },
     {
       "id": "repeto:german-polish:topic-33",
@@ -399,7 +431,8 @@
       "season": 1,
       "episode": 33,
       "bytes": 3751050,
-      "sha256": "ab8659d3022ed4bae359dafa21a814b004ce0edbef07bc5085aa9d2230d6e96d"
+      "sha256": "ab8659d3022ed4bae359dafa21a814b004ce0edbef07bc5085aa9d2230d6e96d",
+      "spotify_episode_id": "0px3y8wsiToiqGrm8vRNQZ"
     },
     {
       "id": "magical_radio:de:pl:chapter-01",
@@ -412,7 +445,8 @@
       "season": 2,
       "episode": 1,
       "bytes": 2061861,
-      "sha256": "ce39195d689b520b5c6056d776afe00122da38e125bf799d6f067edd85c6a4fb"
+      "sha256": "ce39195d689b520b5c6056d776afe00122da38e125bf799d6f067edd85c6a4fb",
+      "spotify_episode_id": "1WpoP7SRYMa1DCXo2ufhpf"
     },
     {
       "id": "magical_radio:de:pl:chapter-02",
@@ -425,7 +459,8 @@
       "season": 2,
       "episode": 2,
       "bytes": 1826221,
-      "sha256": "471c8e19fede37539ee718733f8fde8f99f28039e651c14c9c4efa428793bc71"
+      "sha256": "471c8e19fede37539ee718733f8fde8f99f28039e651c14c9c4efa428793bc71",
+      "spotify_episode_id": "2zmI91unaPN01VuptGzXPw"
     },
     {
       "id": "magical_radio:de:pl:chapter-03",
@@ -438,7 +473,8 @@
       "season": 2,
       "episode": 3,
       "bytes": 2323099,
-      "sha256": "a7b48cc07d0d7d5c74acc12936da4cba6fa62ea1d4d21d314a4d00959f920ad3"
+      "sha256": "a7b48cc07d0d7d5c74acc12936da4cba6fa62ea1d4d21d314a4d00959f920ad3",
+      "spotify_episode_id": "2Lz5VF2V96zDlm5Z3Ammci"
     },
     {
       "id": "magical_radio:de:pl:chapter-04",
@@ -451,7 +487,8 @@
       "season": 2,
       "episode": 4,
       "bytes": 1772280,
-      "sha256": "f3b363083118b60b06a0e7606054c014c0afc54262b8ce21810ab1cbc5886f82"
+      "sha256": "f3b363083118b60b06a0e7606054c014c0afc54262b8ce21810ab1cbc5886f82",
+      "spotify_episode_id": "0bglttSksT6X9Dtss4tJ8n"
     },
     {
       "id": "magical_radio:de:pl:chapter-05",
@@ -464,7 +501,8 @@
       "season": 2,
       "episode": 5,
       "bytes": 1760008,
-      "sha256": "4ebaacaa2faf3ecc33f801be8681252d5751e6091d28d9b3356960ca7cb911ab"
+      "sha256": "4ebaacaa2faf3ecc33f801be8681252d5751e6091d28d9b3356960ca7cb911ab",
+      "spotify_episode_id": "0uflohW0wSHpfGkPlVu7I3"
     },
     {
       "id": "magical_radio:de:pl:chapter-06",
@@ -477,7 +515,8 @@
       "season": 2,
       "episode": 6,
       "bytes": 1435397,
-      "sha256": "a9d895a82af11e80af79b74d4526f14c6b167d93fc208b8eb044ed651de2ba4a"
+      "sha256": "a9d895a82af11e80af79b74d4526f14c6b167d93fc208b8eb044ed651de2ba4a",
+      "spotify_episode_id": "0OsXuyfRtHgz5XPTY7aT9n"
     },
     {
       "id": "magical_radio:de:pl:chapter-07",
@@ -490,7 +529,8 @@
       "season": 2,
       "episode": 7,
       "bytes": 2503474,
-      "sha256": "93851652cb597649daad28bb259057ecf0334788a971fa6335ad5de158dedc82"
+      "sha256": "93851652cb597649daad28bb259057ecf0334788a971fa6335ad5de158dedc82",
+      "spotify_episode_id": "2EKT76jV1N4SnS7QNiqxPJ"
     },
     {
       "id": "magical_radio:de:pl:chapter-08",
@@ -503,7 +543,8 @@
       "season": 2,
       "episode": 8,
       "bytes": 1558982,
-      "sha256": "001a37e1b23e4cbf828fdb933983eb47ba73b315912e48dec1f30e6d4c3e1468"
+      "sha256": "001a37e1b23e4cbf828fdb933983eb47ba73b315912e48dec1f30e6d4c3e1468",
+      "spotify_episode_id": "6jJL6tJKUHWEy6q7SBc5g1"
     }
   ],
   "seasons": {
@@ -511,5 +552,9 @@
     "2": "Das magische Radio"
   },
   "title": "Repeto.stream – Ich lerne Polnisch",
-  "description": "Lerne Polnisch durch Zuhören und Sprechen, mit Hinweisen auf Deutsch. Repeto.stream ist ein Audiokurs für Anfängerinnen und Anfänger jeden Alters. Du brauchst weder Vorkenntnisse noch ein Lehrbuch.\n\nDu hörst ein Wort oder einen Satz auf Deutsch und kannst ihn in der Pause auf Polnisch sagen. Danach hörst du die Antwort zweimal und kannst sie wiederholen.\n\nDas erwartet dich:\n• Übungen: 33 kurze Themen mit Wörtern und Sätzen für den Alltag.\n• Geschichte „Das magische Radio“ (Magiczne Radio): Höre ein Kapitel auf Polnisch, übe die Wörter und höre es noch einmal.\n\nBeginne mit der ersten Übung und antworte in den Pausen laut. Höre die Folgen auch mehrmals.\n\nFragen, Korrekturen und Ideen sind willkommen: repeto.stream@gmail.com\n\nDie Stimmen sind KI-generiert (Microsoft Azure)."
+  "description": "Lerne Polnisch durch Zuhören und Sprechen, mit Hinweisen auf Deutsch. Repeto.stream ist ein Audiokurs für Anfängerinnen und Anfänger jeden Alters. Du brauchst weder Vorkenntnisse noch ein Lehrbuch.\n\nDu hörst ein Wort oder einen Satz auf Deutsch und kannst ihn in der Pause auf Polnisch sagen. Danach hörst du die Antwort zweimal und kannst sie wiederholen.\n\nDas erwartet dich:\n• Übungen: 33 kurze Themen mit Wörtern und Sätzen für den Alltag.\n• Geschichte „Das magische Radio“ (Magiczne Radio): Höre ein Kapitel auf Polnisch, übe die Wörter und höre es noch einmal.\n\nBeginne mit der ersten Übung und antworte in den Pausen laut. Höre die Folgen auch mehrmals.\n\nFragen, Korrekturen und Ideen sind willkommen: repeto.stream@gmail.com\n\nDie Stimmen sind KI-generiert (Microsoft Azure).",
+  "links": {
+    "Spotify": "https://open.spotify.com/show/5utcABe4AopZuw32ZLz3Hv"
+  },
+  "spotify_show_id": "5utcABe4AopZuw32ZLz3Hv"
 }

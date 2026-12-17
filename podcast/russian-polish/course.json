@@ -15,7 +15,8 @@
       "season": 1,
       "episode": 1,
       "bytes": 2327407,
-      "sha256": "1a08d05e357212a783d7c82cd4ccc8fc3510d740c950e0aa4f37127aa7530cae"
+      "sha256": "1a08d05e357212a783d7c82cd4ccc8fc3510d740c950e0aa4f37127aa7530cae",
+      "spotify_episode_id": "0y4yYdguNWvpYltgfBRVvb"
     },
     {
       "id": "repeto:russian-polish:topic-02",
@@ -27,7 +28,8 @@
       "season": 1,
       "episode": 2,
       "bytes": 2162800,
-      "sha256": "eb1a1dff5d5c26f24c96fe8ccfc6cd9261d4e5be85fdad59173533059ab45d34"
+      "sha256": "eb1a1dff5d5c26f24c96fe8ccfc6cd9261d4e5be85fdad59173533059ab45d34",
+      "spotify_episode_id": "0g9GOdPGYQ6mKXR89cazVY"
     },
     {
       "id": "repeto:russian-polish:topic-03",
@@ -39,7 +41,8 @@
       "season": 1,
       "episode": 3,
       "bytes": 2047761,
-      "sha256": "531402f9f50dd6e4bc0baf6e518d0ef4137f23afd7f3595b8d884da2249a530a"
+      "sha256": "531402f9f50dd6e4bc0baf6e518d0ef4137f23afd7f3595b8d884da2249a530a",
+      "spotify_episode_id": "4caPTXXjhK1q3ormLoy4Il"
     },
     {
       "id": "repeto:russian-polish:topic-04",
@@ -51,7 +54,8 @@
       "season": 1,
       "episode": 4,
       "bytes": 2456239,
-      "sha256": "fcef20a08599420c61914f13bf46b977be7fc638415966a3a4709ebbff991f48"
+      "sha256": "fcef20a08599420c61914f13bf46b977be7fc638415966a3a4709ebbff991f48",
+      "spotify_episode_id": "7v0abLlJNxrtfRZEXavtqH"
     },
     {
       "id": "repeto:russian-polish:topic-05",
@@ -63,7 +67,8 @@
       "season": 1,
       "episode": 5,
       "bytes": 1960038,
-      "sha256": "bbfd1beca02c06d76b40ee58f5feab52e1d975d35e21d12e08ea6044e92eb417"
+      "sha256": "bbfd1beca02c06d76b40ee58f5feab52e1d975d35e21d12e08ea6044e92eb417",
+      "spotify_episode_id": "3TWVeUU7IfAGic8fdIvkX0"
     },
     {
       "id": "repeto:russian-polish:topic-06",
@@ -75,7 +80,8 @@
       "season": 1,
       "episode": 6,
       "bytes": 3024455,
-      "sha256": "f86c30ff2f8581af36f73a613c927b6271ef261b3dfc9746e21db3099706eb12"
+      "sha256": "f86c30ff2f8581af36f73a613c927b6271ef261b3dfc9746e21db3099706eb12",
+      "spotify_episode_id": "2OcVRJZG8PXkQ92t9LOiDB"
     },
     {
       "id": "repeto:russian-polish:topic-07",
@@ -87,7 +93,8 @@
       "season": 1,
       "episode": 7,
       "bytes": 2256252,
-      "sha256": "327005ae5ea482cce3d546ea5dd44faa2b646dbddaf45ee42c67371e8253eda3"
+      "sha256": "327005ae5ea482cce3d546ea5dd44faa2b646dbddaf45ee42c67371e8253eda3",
+      "spotify_episode_id": "2JwXwyS0ccW7f1vIPoPpcx"
     },
     {
       "id": "repeto:russian-polish:topic-08",
@@ -99,7 +106,8 @@
       "season": 1,
       "episode": 8,
       "bytes": 2002310,
-      "sha256": "830c0df001de677743188a972937242b96935aceeaf35520d898f7f2a363a2dc"
+      "sha256": "830c0df001de677743188a972937242b96935aceeaf35520d898f7f2a363a2dc",
+      "spotify_episode_id": "4evbqgYYsepE8brvPuTZpA"
     },
     {
       "id": "repeto:russian-polish:topic-09",
@@ -111,7 +119,8 @@
       "season": 1,
       "episode": 9,
       "bytes": 2370171,
-      "sha256": "fb45ffb984c264b31d5f1ed5cdb32d1f5449b5de59a51f286ed7ce4e509e3175"
+      "sha256": "fb45ffb984c264b31d5f1ed5cdb32d1f5449b5de59a51f286ed7ce4e509e3175",
+      "spotify_episode_id": "5QoiWZp81nMQ9vcnFeW7ne"
     },
     {
       "id": "repeto:russian-polish:topic-10",
@@ -123,7 +132,8 @@
       "season": 1,
       "episode": 10,
       "bytes": 2787868,
-      "sha256": "bef04d9e542a0acc28c5a206ad39c575fb4821a3ad6839be4f00a447056b1648"
+      "sha256": "bef04d9e542a0acc28c5a206ad39c575fb4821a3ad6839be4f00a447056b1648",
+      "spotify_episode_id": "58Xih4zMLho2jqxe3Do5T6"
     },
     {
       "id": "repeto:russian-polish:topic-11",
@@ -135,7 +145,8 @@
       "season": 1,
       "episode": 11,
       "bytes": 1611059,
-      "sha256": "1f57faec46e911de57004dbdb409cd1240fa058b3c417a15bed1b9207208e4fb"
+      "sha256": "1f57faec46e911de57004dbdb409cd1240fa058b3c417a15bed1b9207208e4fb",
+      "spotify_episode_id": "3X52afRFBpbOCXrFr1WGZ6"
     },
     {
       "id": "repeto:russian-polish:topic-12",
@@ -147,7 +158,8 @@
       "season": 1,
       "episode": 12,
       "bytes": 1369366,
-      "sha256": "51a06a8375304cbd939c0b68b56a47e8d9c1aef9a527c41446f8c349453dc6a1"
+      "sha256": "51a06a8375304cbd939c0b68b56a47e8d9c1aef9a527c41446f8c349453dc6a1",
+      "spotify_episode_id": "1SmmBriRhi5WtceyJIB9xH"
     },
     {
       "id": "repeto:russian-polish:topic-13",
@@ -159,7 +171,8 @@
       "season": 1,
       "episode": 13,
       "bytes": 1998751,
-      "sha256": "7b764631a2aca795a8e23c72f41d1d3e1f6bbf7b4030e2c1dacedac918acd0f3"
+      "sha256": "7b764631a2aca795a8e23c72f41d1d3e1f6bbf7b4030e2c1dacedac918acd0f3",
+      "spotify_episode_id": "27dQJk6kjMPL7EtY1hWP94"
     },
     {
       "id": "repeto:russian-polish:topic-14",
@@ -171,7 +184,8 @@
       "season": 1,
       "episode": 14,
       "bytes": 2441199,
-      "sha256": "2abe95e658e01253a5ef8109eb948fbc18a8200788ba28a3d9719d1c53432fc2"
+      "sha256": "2abe95e658e01253a5ef8109eb948fbc18a8200788ba28a3d9719d1c53432fc2",
+      "spotify_episode_id": "7j7W0CLwcwtlPL5GfD7dJf"
     },
     {
       "id": "repeto:russian-polish:topic-15",
@@ -183,7 +197,8 @@
       "season": 1,
       "episode": 15,
       "bytes": 1879242,
-      "sha256": "5b511407322f168dfb5b1843d00b69aa5d66d04fa6056122099edc94eb560237"
+      "sha256": "5b511407322f168dfb5b1843d00b69aa5d66d04fa6056122099edc94eb560237",
+      "spotify_episode_id": "7AtmRe7cEnREg24upZKTLZ"
     },
     {
       "id": "repeto:russian-polish:topic-16",
@@ -195,7 +210,8 @@
       "season": 1,
       "episode": 16,
       "bytes": 2206536,
-      "sha256": "82066536ac722ba00de55eefbb4a11eab055c61fe2d08fbf2bfca5fc5950c031"
+      "sha256": "82066536ac722ba00de55eefbb4a11eab055c61fe2d08fbf2bfca5fc5950c031",
+      "spotify_episode_id": "68DL1ht9Zu8Ich7K3k8lmq"
     },
     {
       "id": "repeto:russian-polish:topic-17",
@@ -207,7 +223,8 @@
       "season": 1,
       "episode": 17,
       "bytes": 2075547,
-      "sha256": "9e572af2eadfbc9a9ea09694c6f6a6464d2a6c32028c386f0cda1dfe4c4615d8"
+      "sha256": "9e572af2eadfbc9a9ea09694c6f6a6464d2a6c32028c386f0cda1dfe4c4615d8",
+      "spotify_episode_id": "1zK4oygybvmlp0eq1tZaRE"
     },
     {
       "id": "repeto:russian-polish:topic-18",
@@ -219,7 +236,8 @@
       "season": 1,
       "episode": 18,
       "bytes": 1990433,
-      "sha256": "eb08eb69622d0ecc451d64f4ef9a57366a085360e7971b93b34d8d5c7b65698f"
+      "sha256": "eb08eb69622d0ecc451d64f4ef9a57366a085360e7971b93b34d8d5c7b65698f",
+      "spotify_episode_id": "4W2Z5nyv8O6ZecuxLgjbds"
     },
     {
       "id": "repeto:russian-polish:topic-19",
@@ -231,7 +249,8 @@
       "season": 1,
       "episode": 19,
       "bytes": 1746043,
-      "sha256": "e3def4e3c717877325cbc30c618482250a1e1dfb3e53683c6a0c3fd373673891"
+      "sha256": "e3def4e3c717877325cbc30c618482250a1e1dfb3e53683c6a0c3fd373673891",
+      "spotify_episode_id": "1jIzpaaxsLRaQv3VMhK4I7"
     },
     {
       "id": "repeto:russian-polish:topic-20",
@@ -243,7 +262,8 @@
       "season": 1,
       "episode": 20,
       "bytes": 1701226,
-      "sha256": "a59cd4d2fd9b923116ed87926821d808dd691d26ce7f13c0e1dbdf947f45a481"
+      "sha256": "a59cd4d2fd9b923116ed87926821d808dd691d26ce7f13c0e1dbdf947f45a481",
+      "spotify_episode_id": "45tnwah4pqZpwPk2xY1vjF"
     },
     {
       "id": "repeto:russian-polish:topic-21",
@@ -255,7 +275,8 @@
       "season": 1,
       "episode": 21,
       "bytes": 1777453,
-      "sha256": "5cd5cf7507f7a5516967c1a18e94f34fef6b1e138c751fa3cf81aa5df3af705e"
+      "sha256": "5cd5cf7507f7a5516967c1a18e94f34fef6b1e138c751fa3cf81aa5df3af705e",
+      "spotify_episode_id": "634GYx3ClfOugzlGrih2cg"
     },
     {
       "id": "repeto:russian-polish:topic-22",
@@ -267,7 +288,8 @@
       "season": 1,
       "episode": 22,
       "bytes": 2098279,
-      "sha256": "d300048251b726eb15b73cac468a23779c8ee3e76da7dd8612afa41eabd18c7c"
+      "sha256": "d300048251b726eb15b73cac468a23779c8ee3e76da7dd8612afa41eabd18c7c",
+      "spotify_episode_id": "1S4yqMAweW3dZmv1C05Qif"
     },
     {
       "id": "repeto:russian-polish:topic-23",
@@ -279,7 +301,8 @@
       "season": 1,
       "episode": 23,
       "bytes": 1787504,
-      "sha256": "bb7cd5719a30b446b2c8f9c726c3a14c2d39e43d970540c7bf0081ffb95817de"
+      "sha256": "bb7cd5719a30b446b2c8f9c726c3a14c2d39e43d970540c7bf0081ffb95817de",
+      "spotify_episode_id": "2QLazylkMy4v3D1F4KVD2a"
     },
     {
       "id": "repeto:russian-polish:topic-24",
@@ -291,7 +314,8 @@
       "season": 1,
       "episode": 24,
       "bytes": 1768898,
-      "sha256": "19ff6d47fb36f7caf96d8d9b6ce41cb910ce3d379fe43282e66499c3c296136a"
+      "sha256": "19ff6d47fb36f7caf96d8d9b6ce41cb910ce3d379fe43282e66499c3c296136a",
+      "spotify_episode_id": "7MXONHNiQcrZcVfm3haefY"
     },
     {
       "id": "repeto:russian-polish:topic-25",
@@ -303,7 +327,8 @@
       "season": 1,
       "episode": 25,
       "bytes": 2692579,
-      "sha256": "b8f888d0025e8124ca307303ba0c61748513e12ba4cf7414a59ad9cc73869e72"
+      "sha256": "b8f888d0025e8124ca307303ba0c61748513e12ba4cf7414a59ad9cc73869e72",
+      "spotify_episode_id": "4ApQoYSXT8hCDV6gY8W6op"
     },
     {
       "id": "repeto:russian-polish:topic-26",
@@ -315,7 +340,8 @@
       "season": 1,
       "episode": 26,
       "bytes": 1672254,
-      "sha256": "738bb62e164966d4782d41e533213408a09ec7a17ed10a42a3d99c7aec179b07"
+      "sha256": "738bb62e164966d4782d41e533213408a09ec7a17ed10a42a3d99c7aec179b07",
+      "spotify_episode_id": "6W4ER29PRf2Jz00DWiUZs9"
     },
     {
       "id": "repeto:russian-polish:topic-27",
@@ -327,7 +353,8 @@
       "season": 1,
       "episode": 27,
       "bytes": 1641420,
-      "sha256": "90b66942cf5c283bd417662ae6a6ec7abd7bea4bb1f15e8f82a4db65047a4fbc"
+      "sha256": "90b66942cf5c283bd417662ae6a6ec7abd7bea4bb1f15e8f82a4db65047a4fbc",
+      "spotify_episode_id": "3lNRc2EUzoOdBZBk31xDKE"
     },
     {
       "id": "repeto:russian-polish:topic-28",
@@ -339,7 +366,8 @@
       "season": 1,
       "episode": 28,
       "bytes": 1578716,
-      "sha256": "a790b9830218cdac53dec4db02a06e06b76f95c8170cab48924825e20ce1f7d4"
+      "sha256": "a790b9830218cdac53dec4db02a06e06b76f95c8170cab48924825e20ce1f7d4",
+      "spotify_episode_id": "2yrMC5yYRtUfwLGKPVDrHx"
     },
     {
       "id": "repeto:russian-polish:topic-29",
@@ -351,7 +379,8 @@
       "season": 1,
       "episode": 29,
       "bytes": 1113148,
-      "sha256": "88162afa066226b9f72d8f6f119f04d357ee9a4d3a591fafa448dbd20b3bd0fe"
+      "sha256": "88162afa066226b9f72d8f6f119f04d357ee9a4d3a591fafa448dbd20b3bd0fe",
+      "spotify_episode_id": "223lm2UXIymM24F9IQWzlt"
     },
     {
       "id": "repeto:russian-polish:topic-30",
@@ -363,7 +392,8 @@
       "season": 1,
       "episode": 30,
       "bytes": 904294,
-      "sha256": "7712bc28dc82df7d2ddc075ed6203347f9b82985f8dd44e6c7fb76fe2a7b90e8"
+      "sha256": "7712bc28dc82df7d2ddc075ed6203347f9b82985f8dd44e6c7fb76fe2a7b90e8",
+      "spotify_episode_id": "6wVGPKDIpgv7l2IUC6Ktop"
     },
     {
       "id": "repeto:russian-polish:topic-31",
@@ -375,7 +405,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2121555,
-      "sha256": "2974c4d2f3c8e6d4b2e5e969e6131c139956cacf74e51d6ff152ef461b84871e"
+      "sha256": "2974c4d2f3c8e6d4b2e5e969e6131c139956cacf74e51d6ff152ef461b84871e",
+      "spotify_episode_id": "0MGf5i6oqfcO69nkzUKexg"
     },
     {
       "id": "repeto:russian-polish:topic-32",
@@ -387,7 +418,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 2038025,
-      "sha256": "c03889238eee8228478582f1cd3b4b8f13098d83b4204122762a468d7ed2e58c"
+      "sha256": "c03889238eee8228478582f1cd3b4b8f13098d83b4204122762a468d7ed2e58c",
+      "spotify_episode_id": "36m3O4HdVQvw21zIpF0FW7"
     },
     {
       "id": "repeto:russian-polish:topic-33",
@@ -399,7 +431,8 @@
       "season": 1,
       "episode": 33,
       "bytes": 3808196,
-      "sha256": "a99bde6286d053eff3db0222373784b8a5aac7a9f8ffadf8b9c802596bceac25"
+      "sha256": "a99bde6286d053eff3db0222373784b8a5aac7a9f8ffadf8b9c802596bceac25",
+      "spotify_episode_id": "7KyKyOsQcE9EeulgLCG7bK"
     },
     {
       "id": "magical_radio:ru:pl:chapter-01",
@@ -412,7 +445,8 @@
       "season": 2,
       "episode": 1,
       "bytes": 2084987,
-      "sha256": "e5e3062b64e8f4081209db4baaa9247738babff0c20b7f3f752c3fe647aeba4a"
+      "sha256": "e5e3062b64e8f4081209db4baaa9247738babff0c20b7f3f752c3fe647aeba4a",
+      "spotify_episode_id": "4tYRpzDCZXDohabSpiZLaL"
     },
     {
       "id": "magical_radio:ru:pl:chapter-02",
@@ -425,7 +459,8 @@
       "season": 2,
       "episode": 2,
       "bytes": 1862991,
-      "sha256": "5bcaf87d600029601bc2b83c244df963d73bae22d5283dc83ab5f1c1167eee2f"
+      "sha256": "5bcaf87d600029601bc2b83c244df963d73bae22d5283dc83ab5f1c1167eee2f",
+      "spotify_episode_id": "0HNhQDpjgqaRKqLvFDZ4zx"
     },
     {
       "id": "magical_radio:ru:pl:chapter-03",
@@ -438,7 +473,8 @@
       "season": 2,
       "episode": 3,
       "bytes": 2340769,
-      "sha256": "c3b2bce36304fe734d75cb8f46149d6562bdf55fd92ab59bd548ce0505711306"
+      "sha256": "c3b2bce36304fe734d75cb8f46149d6562bdf55fd92ab59bd548ce0505711306",
+      "spotify_episode_id": "4vKvqbfTz2eYMdKg08QNz5"
     },
     {
       "id": "magical_radio:ru:pl:chapter-04",
@@ -451,7 +487,8 @@
       "season": 2,
       "episode": 4,
       "bytes": 1843148,
-      "sha256": "a9c0d417dc253d52296fcf05079ecd26f227a87ecc8a63d6f38b80c3add8688f"
+      "sha256": "a9c0d417dc253d52296fcf05079ecd26f227a87ecc8a63d6f38b80c3add8688f",
+      "spotify_episode_id": "0NwjekSeAZiVRMg5LBnNUT"
     },
     {
       "id": "magical_radio:ru:pl:chapter-05",
@@ -464,7 +501,8 @@
       "season": 2,
       "episode": 5,
       "bytes": 1799909,
-      "sha256": "886de87bfbf9cfedcbaf28b8485e9ad8b87c9cf52b2d7137dbd73528fd9dff37"
+      "sha256": "886de87bfbf9cfedcbaf28b8485e9ad8b87c9cf52b2d7137dbd73528fd9dff37",
+      "spotify_episode_id": "3zp0k0IPdL4QuytN0EQoiz"
     },
     {
       "id": "magical_radio:ru:pl:chapter-06",
@@ -477,7 +515,8 @@
       "season": 2,
       "episode": 6,
       "bytes": 1459556,
-      "sha256": "cb21f9d88ec38265385040636acca549368e56fb4211a17788810fa4df6bd990"
+      "sha256": "cb21f9d88ec38265385040636acca549368e56fb4211a17788810fa4df6bd990",
+      "spotify_episode_id": "7nx9Cul4PUuq1W5oOboLOo"
     },
     {
       "id": "magical_radio:ru:pl:chapter-07",
@@ -490,7 +529,8 @@
       "season": 2,
       "episode": 7,
       "bytes": 2529450,
-      "sha256": "7b0a89e0421e890471606ac2f64c7a68de0bba65e69463f01234000d86d05b5e"
+      "sha256": "7b0a89e0421e890471606ac2f64c7a68de0bba65e69463f01234000d86d05b5e",
+      "spotify_episode_id": "0kQT5Gz2dDYujcHXq9G7Q8"
     },
     {
       "id": "magical_radio:ru:pl:chapter-08",
@@ -503,7 +543,8 @@
       "season": 2,
       "episode": 8,
       "bytes": 1599519,
-      "sha256": "8dafc9c2457314656da16c0e8dbf6fd894bbcceef417be4b103ac2ce9f2d6054"
+      "sha256": "8dafc9c2457314656da16c0e8dbf6fd894bbcceef417be4b103ac2ce9f2d6054",
+      "spotify_episode_id": "3QRyXnkMIvqBmCyHEwPLrB"
     }
   ],
   "seasons": {
@@ -511,5 +552,9 @@
     "2": "Волшебное радио"
   },
   "title": "Repeto.stream – Я учу польский",
-  "description": "Учи польский: слушай и говори с подсказками на русском. Repeto.stream — аудиокурс для начинающих любого возраста: детей, родителей, бабушек, дедушек и всех, кто хочет начать учить польский. Предварительные знания и учебник не нужны.\n\nКак это работает: ты слышишь слово или предложение по-русски, а затем во время паузы пробуешь сказать то же самое по-польски. После этого ответ звучит дважды, с паузами для повторения.\n\nЧто входит в курс:\n• Фразы: 33 короткие темы — от приветствий и чисел до еды, чувств и повседневных ситуаций.\n• История «Волшебное радио» (Magiczne Radio): по одной главе в каждом выпуске. Сначала слушай главу по-польски, затем тренируй слова и слушай главу ещё раз.\n• Новые истории уже в работе. Подпишись на подкаст, чтобы не пропустить выпуски.\n\nКак заниматься:\n• Начни с первого выпуска с фразами и слушай по порядку.\n• Отвечай вслух во время пауз — попробуй вспомнить слова самостоятельно.\n• Слушай выпуск снова, пока не начнёшь отвечать раньше диктора.\n• Фоновое прослушивание помогает привыкнуть к звукам и ритму языка. Занимайся и активно: повторяй и отвечай во время пауз.\n\nНравится такой формат? У Repeto.stream есть курсы и для других языков с такой же структурой. Ищи Repeto.stream в своём приложении для подкастов.\n\nНапиши нам! Предложения новых языков, исправления и идеи для историй приветствуются: repeto.stream@gmail.com\n\nГолоса созданы с помощью ИИ (Microsoft Azure)."
+  "description": "Учи польский: слушай и говори с подсказками на русском. Repeto.stream — аудиокурс для начинающих любого возраста: детей, родителей, бабушек, дедушек и всех, кто хочет начать учить польский. Предварительные знания и учебник не нужны.\n\nКак это работает: ты слышишь слово или предложение по-русски, а затем во время паузы пробуешь сказать то же самое по-польски. После этого ответ звучит дважды, с паузами для повторения.\n\nЧто входит в курс:\n• Фразы: 33 короткие темы — от приветствий и чисел до еды, чувств и повседневных ситуаций.\n• История «Волшебное радио» (Magiczne Radio): по одной главе в каждом выпуске. Сначала слушай главу по-польски, затем тренируй слова и слушай главу ещё раз.\n• Новые истории уже в работе. Подпишись на подкаст, чтобы не пропустить выпуски.\n\nКак заниматься:\n• Начни с первого выпуска с фразами и слушай по порядку.\n• Отвечай вслух во время пауз — попробуй вспомнить слова самостоятельно.\n• Слушай выпуск снова, пока не начнёшь отвечать раньше диктора.\n• Фоновое прослушивание помогает привыкнуть к звукам и ритму языка. Занимайся и активно: повторяй и отвечай во время пауз.\n\nНравится такой формат? У Repeto.stream есть курсы и для других языков с такой же структурой. Ищи Repeto.stream в своём приложении для подкастов.\n\nНапиши нам! Предложения новых языков, исправления и идеи для историй приветствуются: repeto.stream@gmail.com\n\nГолоса созданы с помощью ИИ (Microsoft Azure).",
+  "links": {
+    "Spotify": "https://open.spotify.com/show/3XbW4D742eYFS5jl8mnFbQ"
+  },
+  "spotify_show_id": "3XbW4D742eYFS5jl8mnFbQ"
 }

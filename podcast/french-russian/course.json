@@ -15,7 +15,8 @@
       "season": 1,
       "episode": 1,
       "bytes": 2304163,
-      "sha256": "c1af6c9123d40bb615981e59d736b40cabf11fdbef4afc11219f59065f20c1ea"
+      "sha256": "c1af6c9123d40bb615981e59d736b40cabf11fdbef4afc11219f59065f20c1ea",
+      "spotify_episode_id": "7zbq1dFTJJbaIveJ47dtNh"
     },
     {
       "id": "repeto:french-russian:topic-02",
@@ -27,7 +28,8 @@
       "season": 1,
       "episode": 2,
       "bytes": 2087245,
-      "sha256": "d8bf6e255588ca36b175ebeb2c6b52b69961d705f0164e3621932a1016c71847"
+      "sha256": "d8bf6e255588ca36b175ebeb2c6b52b69961d705f0164e3621932a1016c71847",
+      "spotify_episode_id": "32jB8s1BTIuVnZTvRenqqF"
     },
     {
       "id": "repeto:french-russian:topic-03",
@@ -39,7 +41,8 @@
       "season": 1,
       "episode": 3,
       "bytes": 1948652,
-      "sha256": "dd2e9d7f53e4a5515fc77d1f923dc057a21e49307704091cef25fe3436cdd044"
+      "sha256": "dd2e9d7f53e4a5515fc77d1f923dc057a21e49307704091cef25fe3436cdd044",
+      "spotify_episode_id": "06CZfDekAYLoXUwpmBXyR0"
     },
     {
       "id": "repeto:french-russian:topic-04",
@@ -51,7 +54,8 @@
       "season": 1,
       "episode": 4,
       "bytes": 2600706,
-      "sha256": "c9f65cea7017c490b4213600667066f6307cfe1b700b9af1bfd9fb8f19c7c0d8"
+      "sha256": "c9f65cea7017c490b4213600667066f6307cfe1b700b9af1bfd9fb8f19c7c0d8",
+      "spotify_episode_id": "4y1ozqySgj3Tg569DLUZeR"
     },
     {
       "id": "repeto:french-russian:topic-05",
@@ -63,7 +67,8 @@
       "season": 1,
       "episode": 5,
       "bytes": 1952058,
-      "sha256": "09253b7ae985d09d44087d130f0328faba73e150df2b083770a085d122723a03"
+      "sha256": "09253b7ae985d09d44087d130f0328faba73e150df2b083770a085d122723a03",
+      "spotify_episode_id": "5XaslQvPJwPSd1X2IqhHGK"
     },
     {
       "id": "repeto:french-russian:topic-06",
@@ -75,7 +80,8 @@
       "season": 1,
       "episode": 6,
       "bytes": 3057568,
-      "sha256": "25c39f6e1caec845a81705cf69e291c7c6a2f6d70a4d2549bdaa325ba0ec0c6d"
+      "sha256": "25c39f6e1caec845a81705cf69e291c7c6a2f6d70a4d2549bdaa325ba0ec0c6d",
+      "spotify_episode_id": "12whKru9EErb2v3uUNZOXM"
     },
     {
       "id": "repeto:french-russian:topic-07",
@@ -87,7 +93,8 @@
       "season": 1,
       "episode": 7,
       "bytes": 2292979,
-      "sha256": "651b5443b2e11e4de5abdc8b144c7d137ecc9a75f1837ce1b7163731ffb02658"
+      "sha256": "651b5443b2e11e4de5abdc8b144c7d137ecc9a75f1837ce1b7163731ffb02658",
+      "spotify_episode_id": "645SyYrfJzgxksxYfR6L3g"
     },
     {
       "id": "repeto:french-russian:topic-08",
@@ -99,7 +106,8 @@
       "season": 1,
       "episode": 8,
       "bytes": 1958325,
-      "sha256": "879340ba2151277d2f0f5f7be047d9925a1c6385ac1c3ee57b25ba0c5d9a0254"
+      "sha256": "879340ba2151277d2f0f5f7be047d9925a1c6385ac1c3ee57b25ba0c5d9a0254",
+      "spotify_episode_id": "6SNmxMcBDCrE5S68joflVV"
     },
     {
       "id": "repeto:french-russian:topic-09",
@@ -111,7 +119,8 @@
       "season": 1,
       "episode": 9,
       "bytes": 2415979,
-      "sha256": "1ff4d9a9427e7e4fbc578b7daefba9e4352bc1e6dcfacf122cb5ab24709e02fa"
+      "sha256": "1ff4d9a9427e7e4fbc578b7daefba9e4352bc1e6dcfacf122cb5ab24709e02fa",
+      "spotify_episode_id": "7lyPdHq87v8I7M9WQn7UDD"
     },
     {
       "id": "repeto:french-russian:topic-10",
@@ -123,7 +132,8 @@
       "season": 1,
       "episode": 10,
       "bytes": 2784339,
-      "sha256": "a45d71a9d22af06b5dc068bb9deb77fd09d83254481aa9c3e6260ae225ef6410"
+      "sha256": "a45d71a9d22af06b5dc068bb9deb77fd09d83254481aa9c3e6260ae225ef6410",
+      "spotify_episode_id": "1CbLRDAbtRZ6315liDneiN"
     },
     {
       "id": "repeto:french-russian:topic-11",
@@ -135,7 +145,8 @@
       "season": 1,
       "episode": 11,
       "bytes": 1593763,
-      "sha256": "d399abeb61f0e5ad21be0925ae5ec5cc1c5de54d61c4a6e2e1da5a1e4168f1c6"
+      "sha256": "d399abeb61f0e5ad21be0925ae5ec5cc1c5de54d61c4a6e2e1da5a1e4168f1c6",
+      "spotify_episode_id": "22xMHiPeqZzw7ibRyjz6nH"
     },
     {
       "id": "repeto:french-russian:topic-12",
@@ -147,7 +158,8 @@
       "season": 1,
       "episode": 12,
       "bytes": 1374329,
-      "sha256": "6e2f55c59b038f300eefef800941a2c5c9690dba65fe9e6be5c9ce18299dc6de"
+      "sha256": "6e2f55c59b038f300eefef800941a2c5c9690dba65fe9e6be5c9ce18299dc6de",
+      "spotify_episode_id": "3wK47C0sRoFmbzZ1cVx2pp"
     },
     {
       "id": "repeto:french-russian:topic-13",
@@ -159,7 +171,8 @@
       "season": 1,
       "episode": 13,
       "bytes": 1996881,
-      "sha256": "c2950d5f96c1eaa86ff885af68cf969c90eb80397be1bfd7f6c9586cbddabb9c"
+      "sha256": "c2950d5f96c1eaa86ff885af68cf969c90eb80397be1bfd7f6c9586cbddabb9c",
+      "spotify_episode_id": "7wttT48YmLoecgbX2Xy6Vq"
     },
     {
       "id": "repeto:french-russian:topic-14",
@@ -171,7 +184,8 @@
       "season": 1,
       "episode": 14,
       "bytes": 2461361,
-      "sha256": "fc09a1df8d3674a214c3a2273048449dcddc7f760e366ed9a814e9bd86ba54b2"
+      "sha256": "fc09a1df8d3674a214c3a2273048449dcddc7f760e366ed9a814e9bd86ba54b2",
+      "spotify_episode_id": "7q9uORT5bsY1WTynmK6w2e"
     },
     {
       "id": "repeto:french-russian:topic-15",
@@ -183,7 +197,8 @@
       "season": 1,
       "episode": 15,
       "bytes": 1903859,
-      "sha256": "289cb454941c223345d209ac2a6abcfc95a6270516a6ae6e8c20582c0ff43f06"
+      "sha256": "289cb454941c223345d209ac2a6abcfc95a6270516a6ae6e8c20582c0ff43f06",
+      "spotify_episode_id": "3xRwIxQW3l2N1a2cylx33Z"
     },
     {
       "id": "repeto:french-russian:topic-16",
@@ -195,7 +210,8 @@
       "season": 1,
       "episode": 16,
       "bytes": 2223126,
-      "sha256": "123186bdf465c311b5959cd5fe21c6c00182c867821ca2d8594c6772380d4ebc"
+      "sha256": "123186bdf465c311b5959cd5fe21c6c00182c867821ca2d8594c6772380d4ebc",
+      "spotify_episode_id": "3zeWl7tQd6loPSQQ50ngI1"
     },
     {
       "id": "repeto:french-russian:topic-17",
@@ -207,7 +223,8 @@
       "season": 1,
       "episode": 17,
       "bytes": 1967068,
-      "sha256": "7e8fce45803a72215e33c1d3e5a8245e7238f810b373de48ad2d179788d0a107"
+      "sha256": "7e8fce45803a72215e33c1d3e5a8245e7238f810b373de48ad2d179788d0a107",
+      "spotify_episode_id": "2MD7gelIRzLgqs1rF38HKW"
     },
     {
       "id": "repeto:french-russian:topic-18",
@@ -219,7 +236,8 @@
       "season": 1,
       "episode": 18,
       "bytes": 1937756,
-      "sha256": "8cd361bd02a11cf15ed93ff12ce940b5361891ee68b0d980647b03a88a7ab5f7"
+      "sha256": "8cd361bd02a11cf15ed93ff12ce940b5361891ee68b0d980647b03a88a7ab5f7",
+      "spotify_episode_id": "03D6fg4AZdGLQqylHetv5N"
     },
     {
       "id": "repeto:french-russian:topic-19",
@@ -231,7 +249,8 @@
       "season": 1,
       "episode": 19,
       "bytes": 1737356,
-      "sha256": "dc2cb6f8a638716305aeed8e0fc56b8c3b0df8c59165c0b31ee8d0b7738217bb"
+      "sha256": "dc2cb6f8a638716305aeed8e0fc56b8c3b0df8c59165c0b31ee8d0b7738217bb",
+      "spotify_episode_id": "39wM1njHGCNAOoFXZq0OpE"
     },
     {
       "id": "repeto:french-russian:topic-20",
@@ -243,7 +262,8 @@
       "season": 1,
       "episode": 20,
       "bytes": 1663163,
-      "sha256": "7b517f000d42c6f6b6518d63b4fce2d8ebc81a6aee570977722fc85ff929d2c5"
+      "sha256": "7b517f000d42c6f6b6518d63b4fce2d8ebc81a6aee570977722fc85ff929d2c5",
+      "spotify_episode_id": "5jyQh6cDvCGAzgv2mt5woO"
     },
     {
       "id": "repeto:french-russian:topic-21",
@@ -255,7 +275,8 @@
       "season": 1,
       "episode": 21,
       "bytes": 1685469,
-      "sha256": "45c7c036b9aed8f07520616c897ec8b9ccd41548331f6a83eb76b1b831827366"
+      "sha256": "45c7c036b9aed8f07520616c897ec8b9ccd41548331f6a83eb76b1b831827366",
+      "spotify_episode_id": "4xJpJAYax0O0yxAEUNsNJV"
     },
     {
       "id": "repeto:french-russian:topic-22",
@@ -267,7 +288,8 @@
       "season": 1,
       "episode": 22,
       "bytes": 2094123,
-      "sha256": "b5f173f30463a7551e1891d5af140e983a810a669c67f9848478ec61449ccf14"
+      "sha256": "b5f173f30463a7551e1891d5af140e983a810a669c67f9848478ec61449ccf14",
+      "spotify_episode_id": "2abYSbTAF6m4oVUy3mTAAw"
     },
     {
       "id": "repeto:french-russian:topic-23",
@@ -279,7 +301,8 @@
       "season": 1,
       "episode": 23,
       "bytes": 1794122,
-      "sha256": "edc1673402f2612dcdc733d58654d788b1493523e76dfe9d681e850cb3487be6"
+      "sha256": "edc1673402f2612dcdc733d58654d788b1493523e76dfe9d681e850cb3487be6",
+      "spotify_episode_id": "7vNVOVKrZ2FHNhja8vD5u4"
     },
     {
       "id": "repeto:french-russian:topic-24",
@@ -291,7 +314,8 @@
       "season": 1,
       "episode": 24,
       "bytes": 1751395,
-      "sha256": "6f825ca368df7887fd585ec4b6923b740a61574bbe012526cf2aeb62656c788e"
+      "sha256": "6f825ca368df7887fd585ec4b6923b740a61574bbe012526cf2aeb62656c788e",
+      "spotify_episode_id": "3Ib77ffdBMlqZdf4X2GqBp"
     },
     {
       "id": "repeto:french-russian:topic-25",
@@ -303,7 +327,8 @@
       "season": 1,
       "episode": 25,
       "bytes": 2687712,
-      "sha256": "34cda5a851344c0201c11efdb40fd4883bb6547fd9542969e20669f534879c34"
+      "sha256": "34cda5a851344c0201c11efdb40fd4883bb6547fd9542969e20669f534879c34",
+      "spotify_episode_id": "1GlB1HLIwGlYYIrfrLKF5j"
     },
     {
       "id": "repeto:french-russian:topic-26",
@@ -315,7 +340,8 @@
       "season": 1,
       "episode": 26,
       "bytes": 1642257,
-      "sha256": "28e132df1a3697b33f8c75e26a38090cf35921afce6efc9d47d4c0a15c0a3831"
+      "sha256": "28e132df1a3697b33f8c75e26a38090cf35921afce6efc9d47d4c0a15c0a3831",
+      "spotify_episode_id": "42tNBLu91p1IyliP1PASPn"
     },
     {
       "id": "repeto:french-russian:topic-27",
@@ -327,7 +353,8 @@
       "season": 1,
       "episode": 27,
       "bytes": 1632170,
-      "sha256": "5cc3d32fbd6b12946fce56d7b034626037cc2b18e6b3571e63831b1ea4caa04e"
+      "sha256": "5cc3d32fbd6b12946fce56d7b034626037cc2b18e6b3571e63831b1ea4caa04e",
+      "spotify_episode_id": "1g8YIym7BilEMAKNG3OUHm"
     },
     {
       "id": "repeto:french-russian:topic-28",
@@ -339,7 +366,8 @@
       "season": 1,
       "episode": 28,
       "bytes": 1600920,
-      "sha256": "253ed44488d45a6e4fcab5d70ef68b0e72ed8d51f1d20a919301a72ea9585e75"
+      "sha256": "253ed44488d45a6e4fcab5d70ef68b0e72ed8d51f1d20a919301a72ea9585e75",
+      "spotify_episode_id": "4SZJgh4YxIMrpoGR8SeTG9"
     },
     {
       "id": "repeto:french-russian:topic-29",
@@ -351,7 +379,8 @@
       "season": 1,
       "episode": 29,
       "bytes": 1128254,
-      "sha256": "97941de275b0f0ed5d89b2de20231462ccabee569de25cb00416419538285098"
+      "sha256": "97941de275b0f0ed5d89b2de20231462ccabee569de25cb00416419538285098",
+      "spotify_episode_id": "7CVr14HbJaRy7JQONId2Tx"
     },
     {
       "id": "repeto:french-russian:topic-30",
@@ -363,7 +392,8 @@
       "season": 1,
       "episode": 30,
       "bytes": 898896,
-      "sha256": "1b4fd3596db559d7e4a3fa197009e9a3bd5d1cf1f8468473575ab534c3d4fab3"
+      "sha256": "1b4fd3596db559d7e4a3fa197009e9a3bd5d1cf1f8468473575ab534c3d4fab3",
+      "spotify_episode_id": "1iggS2S7N4HWh7P89KZlae"
     },
     {
       "id": "repeto:french-russian:topic-31",
@@ -375,7 +405,8 @@
       "season": 1,
       "episode": 31,
       "bytes": 2161629,
-      "sha256": "41c5ccd40ac2c9112f7f0f6ab9e37ac62154816d6ce6af5c6f79e05f02284fa1"
+      "sha256": "41c5ccd40ac2c9112f7f0f6ab9e37ac62154816d6ce6af5c6f79e05f02284fa1",
+      "spotify_episode_id": "4GZj63u9CGDUa9J9UP3pR0"
     },
     {
       "id": "repeto:french-russian:topic-32",
@@ -387,7 +418,8 @@
       "season": 1,
       "episode": 32,
       "bytes": 2119921,
-      "sha256": "132ca90e63e4291a122a6333e944247282c2fc32076b42f7f98f12ceeba0899b"
+      "sha256": "132ca90e63e4291a122a6333e944247282c2fc32076b42f7f98f12ceeba0899b",
+      "spotify_episode_id": "6YqKFRFaxDWvDAfhsGGwQw"
     },
     {
       "id": "repeto:french-russian:topic-33",
@@ -399,7 +431,8 @@
       "season": 1,
       "episode": 33,
       "bytes": 3759765,
-      "sha256": "2211a0390fe29a07feff2a5053ad7a83f741eedd29c0d38e674b26d98466584d"
+      "sha256": "2211a0390fe29a07feff2a5053ad7a83f741eedd29c0d38e674b26d98466584d",
+      "spotify_episode_id": "5tawkJIE9TAjlBcuvVyzj8"
     },
     {
       "id": "magical_radio:fr:ru:chapter-01",
@@ -412,7 +445,8 @@
       "season": 2,
       "episode": 1,
       "bytes": 2050736,
-      "sha256": "fbc0d754a5dba78ce37ffa5631e7b9db76ad5a3d916ed9b329ebb867b9e1bf99"
+      "sha256": "fbc0d754a5dba78ce37ffa5631e7b9db76ad5a3d916ed9b329ebb867b9e1bf99",
+      "spotify_episode_id": "3lZbnEqAQ9U89Dt9d26zq8"
     },
     {
       "id": "magical_radio:fr:ru:chapter-02",
@@ -425,7 +459,8 @@
       "season": 2,
       "episode": 2,
       "bytes": 1899146,
-      "sha256": "655ddd7247e4c25b195a933f236e98b16921b48c3cabb2fc7f046be1ac6858fc"
+      "sha256": "655ddd7247e4c25b195a933f236e98b16921b48c3cabb2fc7f046be1ac6858fc",
+      "spotify_episode_id": "0quvcPaagi7tLkLDnLJoCc"
     },
     {
       "id": "magical_radio:fr:ru:chapter-03",
@@ -438,7 +473,8 @@
       "season": 2,
       "episode": 3,
       "bytes": 2404463,
-      "sha256": "d35b71123180539eae7b3325573777014aded12d68f93893a7169cecd38bd33c"
+      "sha256": "d35b71123180539eae7b3325573777014aded12d68f93893a7169cecd38bd33c",
+      "spotify_episode_id": "2hgSe5MV8C1NNMIQF3GmhG"
     },
     {
       "id": "magical_radio:fr:ru:chapter-04",
@@ -451,7 +487,8 @@
       "season": 2,
       "episode": 4,
       "bytes": 1916526,
-      "sha256": "0c4456dd3f16a64dc34bec83e69f5e4e279d45f11d8e339da7f019e86627e59b"
+      "sha256": "0c4456dd3f16a64dc34bec83e69f5e4e279d45f11d8e339da7f019e86627e59b",
+      "spotify_episode_id": "1bayTG7btdUnMm0cSb5d7F"
     },
     {
       "id": "magical_radio:fr:ru:chapter-05",
@@ -464,7 +501,8 @@
       "season": 2,
       "episode": 5,
       "bytes": 1802506,
-      "sha256": "a992f136219b2942889fd8de3735b51cf3a2952d3862928b67b7c6da06740bc3"
+      "sha256": "a992f136219b2942889fd8de3735b51cf3a2952d3862928b67b7c6da06740bc3",
+      "spotify_episode_id": "0RlpCNin16xlmBZbR4yNH6"
     },
     {
       "id": "magical_radio:fr:ru:chapter-06",
@@ -477,7 +515,8 @@
       "season": 2,
       "episode": 6,
       "bytes": 1459989,
-      "sha256": "c45139ee972eab68b42b143b0c7ad857944c94fae1cfad1de1738e63ec55ae60"
+      "sha256": "c45139ee972eab68b42b143b0c7ad857944c94fae1cfad1de1738e63ec55ae60",
+      "spotify_episode_id": "5ApNf4sSUgqJsS8YrbJ7tp"
     },
     {
       "id": "magical_radio:fr:ru:chapter-07",
@@ -490,7 +529,8 @@
       "season": 2,
       "episode": 7,
       "bytes": 2480716,
-      "sha256": "5b2a628e9c0b4aec0158f3c1943a27965da36061ee8f65280103ffe85db6022e"
+      "sha256": "5b2a628e9c0b4aec0158f3c1943a27965da36061ee8f65280103ffe85db6022e",
+      "spotify_episode_id": "6DE84ce1mdWcSD0r0szVNr"
     },
     {
       "id": "magical_radio:fr:ru:chapter-08",
@@ -503,7 +543,8 @@
       "season": 2,
       "episode": 8,
       "bytes": 1642087,
-      "sha256": "f3a98f61f7a614668c6daf3fa260090382d5a4f5b4a85d425dcc65968aa1c924"
+      "sha256": "f3a98f61f7a614668c6daf3fa260090382d5a4f5b4a85d425dcc65968aa1c924",
+      "spotify_episode_id": "1lTq7YzZnPXfoP2oCAJYC4"
     }
   ],
   "seasons": {
@@ -511,5 +552,9 @@
     "2": "La radio magique"
   },
   "title": "Repeto.stream – J’apprends le russe",
-  "description": "Apprends le russe en écoutant et en parlant, avec des indications en français. Repeto.stream est un cours audio pour les débutants de tous âges. Aucune connaissance préalable ni manuel n’est nécessaire.\n\nTu entends un mot ou une phrase en français, puis tu essaies de le dire dans la langue apprise pendant la pause. Tu entends ensuite la réponse deux fois et tu peux la répéter.\n\nAu programme :\n• Exercices : 33 thèmes courts avec des mots et des phrases du quotidien.\n• Histoire « La radio magique » (Волшебное радио) : écoute un chapitre, entraîne-toi avec ses mots, puis écoute-le à nouveau.\n\nCommence par le premier exercice et réponds à voix haute pendant les pauses. Réécoute les épisodes autant que tu veux.\n\nQuestions, corrections et idées sont les bienvenues : repeto.stream@gmail.com\n\nLes voix sont générées par IA (Microsoft Azure)."
+  "description": "Apprends le russe en écoutant et en parlant, avec des indications en français. Repeto.stream est un cours audio pour les débutants de tous âges. Aucune connaissance préalable ni manuel n’est nécessaire.\n\nTu entends un mot ou une phrase en français, puis tu essaies de le dire dans la langue apprise pendant la pause. Tu entends ensuite la réponse deux fois et tu peux la répéter.\n\nAu programme :\n• Exercices : 33 thèmes courts avec des mots et des phrases du quotidien.\n• Histoire « La radio magique » (Волшебное радио) : écoute un chapitre, entraîne-toi avec ses mots, puis écoute-le à nouveau.\n\nCommence par le premier exercice et réponds à voix haute pendant les pauses. Réécoute les épisodes autant que tu veux.\n\nQuestions, corrections et idées sont les bienvenues : repeto.stream@gmail.com\n\nLes voix sont générées par IA (Microsoft Azure).",
+  "links": {
+    "Spotify": "https://open.spotify.com/show/1aAJ9V9AlsfteD1JQPaLiy"
+  },
+  "spotify_show_id": "1aAJ9V9AlsfteD1JQPaLiy"
 }
