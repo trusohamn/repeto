@@ -129,6 +129,33 @@ class PodcastTests(unittest.TestCase):
             self.assertIn("3 avsnitt", swedish.replace("<b>3</b><span>", "3 "))
             self.assertIn("Hittat ett fel?", swedish)
 
+    def test_pages_expose_json_ld_canonicals_and_hreflang(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self._site(root)
+            for relative, expected_type in (
+                ('index.html', 'WebSite'),
+                ('swedish-spanish/index.html', 'PodcastSeries'),
+                ('swedish-spanish/transcripts/season-1-episode-01.html', 'PodcastEpisode'),
+                ('swedish-spanish/transcripts/season-1.html', 'CollectionPage'),
+            ):
+                page = (root / relative).read_text(encoding='utf-8')
+                match = re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)
+                self.assertIsNotNone(match, relative)
+                data = json.loads(match.group(1))
+                self.assertEqual(data['@context'], 'https://schema.org')
+                self.assertEqual(data['@type'], expected_type)
+                self.assertIn('<link rel="canonical"', page)
+                self.assertIn('rel="alternate" hreflang=', page)
+            course = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',
+                                         (root / 'swedish-spanish/index.html').read_text(encoding='utf-8'), re.S).group(1))
+            self.assertIn('Swedish', course['inLanguage'])
+            self.assertIn('Spanish', course['inLanguage'])
+            self.assertGreaterEqual(len(course['hasPart']), 3)
+            episode = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',
+                                           (root / 'swedish-spanish/transcripts/season-1-episode-01.html').read_text(encoding='utf-8'), re.S).group(1))
+            self.assertEqual(episode['isPartOf']['url'], 'https://example.com/swedish-spanish/')
+
     def test_published_german_courses_link_to_their_spotify_shows(self):
         repository = Path(__file__).resolve().parents[1]
         expected = {
