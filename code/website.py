@@ -18,6 +18,9 @@ ROOT = Path(__file__).resolve().parent.parent
 BRAND = 'Repeto.stream'
 GITHUB_URL = 'https://github.com/trusohamn/repeto'
 EMAIL = 'repeto.stream@gmail.com'
+HOME_COPY = json.loads((Path(__file__).parent / 'homepage_copy.json').read_text(encoding='utf-8'))
+HOME_LANGUAGES = [('en', 'English'), ('sv', 'Svenska'), ('de', 'Deutsch'), ('fr', 'Français'),
+                  ('es', 'Español'), ('ru', 'Русский')]
 
 ORDER = ['sv', 'pl', 'en', 'ru', 'es', 'de', 'fr']
 NATIVE = {
@@ -391,39 +394,19 @@ def structured_data(data: dict) -> Markup:
 
 def render(template: str, *, assets: dict, title: str, lang: str, prefix: str, description: str, canonical: str,
            image: str | None, ui: str = 'en', json_ld: dict | None = None,
-           hreflangs: list[dict[str, str]] | None = None, **context) -> str:
+           hreflangs: list[dict[str, str]] | None = None, home_copy: dict | None = None,
+           language_pages: list[dict[str, str]] | None = None, **context) -> str:
     return ENV.get_template(template).render(
         assets=assets, title=title, lang=lang, prefix=prefix, description=description, canonical=canonical,
         image=image, hreflangs=hreflangs or [], json_ld=structured_data(json_ld) if json_ld else None,
-        t=UI[ui], **context)
+        home_copy=home_copy or {}, language_pages=language_pages or [], t=UI[ui], **context)
 
 
 # ---------------------------------------------------------------------------
 # Homepage
 
 WORD_PAIRS = [('Hej!', '¡Hola!'), ('Cześć!', 'Hello!'), ('Привет!', 'Hej!'), ('Hello!', 'Bonjour!'), ('¡Hola!', 'Hallo!')]
-
-MOMENTS = ['Walking to school', 'Car rides', 'Cooking together', 'Quiet play', 'On the bus',
-           'Doing chores', 'Winding down', 'Out for a run', 'Travelling']
-
-STEPS = [
-    ('step-1-pick.jpg', 'Pick a course', 'Choose the language you speak and the one you want to learn.'),
-    ('step-2-play.jpg', 'Press play', "Put the screen away and enjoy listening."),
-    ('step-3-say.jpg', 'Say it', 'You hear a phrase in your language. Say it in the new language during the pause.'),
-    ('step-4-repeat.jpg', 'Check and repeat', 'The answer is played twice. Check what you said and say it again.'),
-]
-
-AUDIENCE = [
-    ('family-1-screen-free.jpg', 'Screen-free', 'Nothing to look at, so you can listen while walking, driving or cooking.'),
-    ('family-2-free.jpg', 'Free to use', 'No account or payment is needed. Spotify embeds are hosted by Spotify and may show ads or collect data.'),
-    ('family-3-print.jpg', 'Printable transcripts', 'Every episode has a transcript you can read or print.'),
-    ('family-4-beginner.jpg', 'Beginner-friendly', 'Starts from zero and repeats each phrase several times. No reading needed.'),
-]
-
-PLANNED = [
-    ('soon-correction.jpg', 'Suggest a correction', 'Found a mistake in a phrase? You will be able to report it from the transcript page.'),
-    ('soon-request.jpg', 'Request a language', 'You will be able to vote for the next language pair.'),
-]
+STEPS = HOME_COPY['en']['steps']
 
 
 def course_counts(course: dict) -> dict:
@@ -445,7 +428,16 @@ def episode_meta(course: dict, ui: str) -> str:
     return result
 
 
-def build_home(courses: list[dict], base_url: str, assets: dict) -> str:
+def build_home(courses: list[dict], base_url: str, assets: dict, locale: str = 'en') -> str:
+    if locale not in HOME_COPY:
+        raise ValueError(f'Unsupported homepage locale: {locale}')
+    copy = HOME_COPY[locale]
+    prefix = '../' if locale != 'en' else ''
+    page_url = f'{base_url}/' if locale == 'en' else f'{base_url}/{locale}/'
+    language_pages = [
+        {'code': code, 'label': label, 'href': (prefix or './') if code == 'en' else f'{prefix}{code}/'}
+        for code, label in HOME_LANGUAGES
+    ]
     by_source: dict[str, list[dict]] = {}
     for course in courses:
         by_source.setdefault(course['source_language'], []).append(course)
@@ -453,11 +445,12 @@ def build_home(courses: list[dict], base_url: str, assets: dict) -> str:
         group.sort(key=lambda c: ORDER.index(c['target_language']))
     sources = sorted(by_source, key=ORDER.index)
     groups = [{
-        'source': source, 'native': NATIVE[source], 'name': NAMES['en'][source],
+        'source': source, 'native': NATIVE[source],
+        'name': NAMES[locale][source].lower() if locale in {'sv', 'fr', 'es', 'ru'} else NAMES[locale][source],
         'cards': [{
             'slug': c['slug'], 'target': c['target_language'],
-            'pair': f'{NAMES["en"][source]} → {NAMES["en"][c["target_language"]]}',
-            'title': short_title(c['title']), 'meta': episode_meta(c, 'en'),
+            'pair': f'{NAMES[locale][source]} → {NAMES[locale][c["target_language"]]}',
+            'title': short_title(c['title']), 'meta': episode_meta(c, locale),
         } for c in by_source[source]],
     } for source in sources]
     picker_data = {}
@@ -468,31 +461,34 @@ def build_home(courses: list[dict], base_url: str, assets: dict) -> str:
             'speak_label': PICKER_LABELS[source][0], 'learn_label': PICKER_LABELS[source][1],
             'courses': [{
                 'target': c['target_language'], 'name': words['targets'][c['target_language']],
-                'href': f'{c["slug"]}/', 'cover': f'{c["slug"]}/{c["cover"]}', 'title': short_title(c['title']),
+                'href': f'{prefix}{c["slug"]}/', 'cover': f'{prefix}{c["slug"]}/{c["cover"]}',
+                'title': short_title(c['title']),
                 'pair': f'{NAMES[source][source]} → {NAMES[source][c["target_language"]]}',
                 'meta': episode_meta(c, source),
             } for c in by_source[source]],
         }
-    default = 'en' if 'en' in by_source else sources[0]
+    default = locale if locale in by_source else 'en' if 'en' in by_source else sources[0]
     picker = {
         'source': default, 'first': picker_data[default], 'course': picker_data[default]['courses'][0],
         'speak_options': [(s, PICKER[s]['self']) for s in sources],
         'json': Markup(json.dumps(picker_data, ensure_ascii=False).replace('</', '<\\/')),
     }
     total = len(courses)
-    canonical = f'{base_url}/'
+    canonical = page_url
     json_ld = {
         '@context': 'https://schema.org', '@type': 'WebSite', 'name': BRAND, 'url': canonical,
-        'description': f'Free audio language courses for children and adults. {total} language pairs.',
-        'inLanguage': 'en',
+        'description': copy['description'].format(total=total), 'inLanguage': locale,
     }
     return render(
-        'home.html', assets=assets, title=f'{BRAND} – screen-free language learning on the go', lang='en', prefix='',
-        description=f'Free audio language courses for children and adults. {total} language pairs.',
+        'home.html', assets=assets, title=copy['title'], lang=locale, prefix=prefix, ui=locale,
+        description=copy['description'].format(total=total),
         canonical=canonical, image=f'{base_url}/social.jpeg', json_ld=json_ld,
-        hreflangs=[{'code': 'en', 'href': canonical}, {'code': 'x-default', 'href': canonical}],
-        total=total, groups=groups, picker=picker, word_pairs=WORD_PAIRS, moments=MOMENTS,
-        steps=STEPS, audience=AUDIENCE, planned=PLANNED,
+        hreflangs=[
+            {'code': code, 'href': f'{base_url}/' if code == 'en' else f'{base_url}/{code}/'}
+            for code, _ in HOME_LANGUAGES
+        ] + [{'code': 'x-default', 'href': f'{base_url}/'}],
+        home_copy=copy, language_pages=language_pages, total=total, groups=groups, picker=picker,
+        word_pairs=WORD_PAIRS,
         story_cover=next((c['story_cover'] for c in courses if c.get('story_cover')), None),
     )
 
@@ -728,6 +724,13 @@ def build_site(root: Path, courses: list[dict], base_url: str, practice: dict | 
         stories = {sid: data for sid in story_ids if (data := load_story(sid))}
     assets = write_assets(root)
     urls = [f'{base_url}/']
+    for locale in HOME_COPY:
+        if locale == 'en':
+            continue
+        directory = root / locale
+        directory.mkdir(parents=True, exist_ok=True)
+        (directory / 'index.html').write_text(build_home(courses, base_url, assets, locale), encoding='utf-8')
+        urls.append(f'{base_url}/{locale}/')
     for course in courses:
         course['ui'] = course_ui(course)
         directory = root / course['slug']

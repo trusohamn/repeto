@@ -3,9 +3,21 @@
 This is the manual verification and submission record for Repeto discovery surfaces.
 It does not authorize paid audio generation or publication.
 
+## Homepage locales
+
+- English remains at `/`; localized homepage copies are generated at `/sv/`,
+  `/de/`, `/fr/`, `/es/`, and `/ru/`.
+- The locale menu is available on desktop and mobile. Course and asset links
+  from localized paths resolve back to the same canonical course pages.
+- Every homepage locale has its own canonical URL and reciprocal `hreflang`
+  links, including `x-default` to the English homepage. The sitemap includes
+  each locale.
+- Localized title and description copy uses language-learning audio-course and
+  podcast terminology where natural. The initial copy still needs independent
+  native-speaker review in each language before production publication.
+
 ## Repository-owned metadata
 
-- The homepage is the canonical English discovery page.
 - Every course and transcript page has a canonical URL, an `hreflang` declaration,
   and Schema.org JSON-LD matching the visible page content.
 - Course pages use `PodcastSeries`; episode and transcript pages use
@@ -42,7 +54,8 @@ course or audio publication.
 
 Search Console or equivalent tooling should record:
 
-1. the exact homepage, sitemap and representative course/transcript URLs;
+1. the exact English and localized homepage URLs, sitemap and representative
+   course/transcript URLs;
 2. sitemap submission and processing status;
 3. indexing and rendering results for those exact URLs;
 4. canonical and `hreflang` behavior shown by the verification tool; and

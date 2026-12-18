@@ -114,7 +114,9 @@ and optional `links.Spotify` / `links.YouTube`. Keep episode IDs and publication
 dates stable when updating audio. Cover filenames are fingerprinted automatically.
 
 `code/podcast.py` writes each `feed.xml`; `code/website.py` builds the site:
-the homepage with a course picker, a localized page per course (Spotify/YouTube
+the English homepage at `/` and localized homepage copies at `/sv/`,
+`/de/`, `/fr/`, `/es/` and `/ru/`, each with canonical and reciprocal
+`hreflang` metadata; a course picker; a localized page per course (Spotify/YouTube
 links and a Spotify player beside the episode list when episode mappings are
 available), an episode page with a printable
 transcript for every episode under `<slug>/transcripts/` from `courses/practice/transcript.json`
@@ -137,8 +139,9 @@ Packaging does **not** commit, push, or publish. To use GitHub Pages, configure
 **Settings → Pages → Source: GitHub Actions**, then review the deployment
 workflow before pushing. Submit your published RSS URL to podcast platforms.
 See the [packaging skill](.github/skills/package-podcast/SKILL.md) and
-[discovery submission status](docs/discovery.md) for discovery metadata,
-directory submission and search verification records.
+[discovery guide](docs/discovery.md) for metadata, directory submission,
+homepage locale review and search verification. New localized homepage copy
+must receive native-speaker review before it is published.
 For existing Repeto courses, approved PRs generate audio into public staging
 for listening; after review and merge, the workflow promotes those exact bytes
 to Cloudflare R2 before deploying feeds. Story changes render affected chapters;
