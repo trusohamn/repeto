@@ -384,11 +384,18 @@ def write_assets(root: Path) -> dict[str, str]:
     return urls
 
 
+def structured_data(data: dict) -> Markup:
+    """Serialize Schema.org JSON-LD safely for a Jinja script element."""
+    return Markup(json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+
+
 def render(template: str, *, assets: dict, title: str, lang: str, prefix: str, description: str, canonical: str,
-           image: str | None, ui: str = 'en', **context) -> str:
+           image: str | None, ui: str = 'en', json_ld: dict | None = None,
+           hreflangs: list[dict[str, str]] | None = None, **context) -> str:
     return ENV.get_template(template).render(
         assets=assets, title=title, lang=lang, prefix=prefix, description=description, canonical=canonical,
-        image=image, t=UI[ui], **context)
+        image=image, hreflangs=hreflangs or [], json_ld=structured_data(json_ld) if json_ld else None,
+        t=UI[ui], **context)
 
 
 # ---------------------------------------------------------------------------
@@ -473,10 +480,17 @@ def build_home(courses: list[dict], base_url: str, assets: dict) -> str:
         'json': Markup(json.dumps(picker_data, ensure_ascii=False).replace('</', '<\\/')),
     }
     total = len(courses)
+    canonical = f'{base_url}/'
+    json_ld = {
+        '@context': 'https://schema.org', '@type': 'WebSite', 'name': BRAND, 'url': canonical,
+        'description': f'Free audio language courses for children and adults. {total} language pairs.',
+        'inLanguage': 'en',
+    }
     return render(
         'home.html', assets=assets, title=f'{BRAND} – screen-free language learning on the go', lang='en', prefix='',
         description=f'Free audio language courses for children and adults. {total} language pairs.',
-        canonical=f'{base_url}/', image=f'{base_url}/social.jpeg',
+        canonical=canonical, image=f'{base_url}/social.jpeg', json_ld=json_ld,
+        hreflangs=[{'code': 'en', 'href': canonical}, {'code': 'x-default', 'href': canonical}],
         total=total, groups=groups, picker=picker, word_pairs=WORD_PAIRS, moments=MOMENTS,
         steps=STEPS, audience=AUDIENCE, planned=PLANNED,
         story_cover=next((c['story_cover'] for c in courses if c.get('story_cover')), None),
@@ -557,9 +571,28 @@ def course_page(course: dict, base_url: str, assets: dict) -> str:
     player = next(({'spotify': ep['spotify'], 'title': ep['title'], 'number': ep['number'],
                     'season': season['key']}
                    for season in seasons for ep in season['episodes'] if ep['spotify']), None)
+    canonical = f'{base_url}/{course["slug"]}/'
+    image = f'{base_url}/{course["slug"]}/{course["cover"]}'
+    json_ld = {
+        '@context': 'https://schema.org', '@type': 'PodcastSeries', 'name': course['title'],
+        'description': lead[:300], 'url': canonical, 'image': image, 'inLanguage': [NAMES['en'][source], NAMES['en'][target]],
+        'about': [
+            {'@type': 'Language', 'name': NAMES['en'][source]},
+            {'@type': 'Language', 'name': NAMES['en'][target]},
+        ],
+        'numberOfEpisodes': counts['episodes'],
+        'hasPart': [
+            {'@type': 'PodcastEpisode', 'name': ep['title'],
+             'url': episode_url(base_url, course['slug'], ep)}
+            for ep in course['episodes']
+        ],
+    }
+    if course.get('links', {}).get('Spotify'):
+        json_ld['sameAs'] = [course['links']['Spotify']]
     return render(
         'course.html', assets=assets, title=course['title'], lang=ui, prefix='../', ui=ui, description=lead[:300],
-        canonical=f'{base_url}/{course["slug"]}/', image=f'{base_url}/{course["slug"]}/{course["cover"]}',
+        canonical=canonical, image=image, json_ld=json_ld,
+        hreflangs=[{'code': ui, 'href': canonical}, {'code': 'x-default', 'href': f'{base_url}/'}],
         course=course, pair=f'{NAMES[ui][source]} → {NAMES[ui][target]}', heading=short_title(course['title']),
         lead=lead, stats=stats, links=course.get('links', {}), seasons=seasons, player=player,
     )
@@ -623,10 +656,32 @@ def doc_page(course: dict, title: str, sheets: list[dict], base_url: str, path: 
             'length': None if episode.get('pending_audio') is True else minutes(ui, int(episode.get('duration_ms') or 0)), 'links': course.get('links', {}),
             'spotify_episode_url': spotify_url,
         }
+    canonical = f'{base_url}/{course["slug"]}/transcripts/{path}'
+    course_url = f'{base_url}/{course["slug"]}/'
+    image = f'{base_url}/{course["slug"]}/{course["cover"]}'
+    if episode is not None:
+        json_ld = {
+            '@context': 'https://schema.org', '@type': 'PodcastEpisode', 'name': title,
+            'description': listen['summary'] or f'{title} – {course["title"]}', 'url': canonical,
+            'image': image, 'inLanguage': [NAMES['en'][source], NAMES['en'][target]],
+            'isPartOf': {'@type': 'PodcastSeries', 'name': course['title'], 'url': course_url},
+        }
+        if listen['spotify_episode_url']:
+            json_ld['sameAs'] = [listen['spotify_episode_url']]
+        elif course.get('links', {}).get('Spotify'):
+            json_ld['sameAs'] = [course['links']['Spotify']]
+    else:
+        json_ld = {
+            '@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title,
+            'description': f'{UI[ui]["transcript"]}: {title}', 'url': canonical,
+            'isPartOf': {'@type': 'PodcastSeries', 'name': course['title'], 'url': course_url},
+        }
     return render(
         'transcript.html', assets=assets, title=f'{title} – {course["title"]}', lang=ui, prefix='../../', ui=ui,
-        description=f'{UI[ui]["transcript"]}: {title}', canonical=f'{base_url}/{course["slug"]}/transcripts/{path}',
-        image=None, sheets=sheets, heading=heading, course_title=course['title'], listen=listen,
+        description=f'{UI[ui]["transcript"]}: {title}', canonical=canonical,
+        image=image, json_ld=json_ld,
+        hreflangs=[{'code': ui, 'href': canonical}, {'code': 'x-default', 'href': f'{base_url}/'}],
+        sheets=sheets, heading=heading, course_title=course['title'], listen=listen,
         langs={'source': source, 'target': target}, names={'source': NAMES[ui][source], 'target': NAMES[ui][target]},
     )
 

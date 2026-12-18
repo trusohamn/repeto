@@ -6,6 +6,8 @@
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
 <link rel="canonical" href="{{ canonical }}">
+{% for alternate in hreflangs or [] %}<link rel="alternate" hreflang="{{ alternate.code }}" href="{{ alternate.href }}">
+{% endfor %}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ BRAND }}">
 <meta property="og:title" content="{{ title }}">
@@ -22,6 +24,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <script src="{{ prefix }}{{ assets.player }}" defer></script>
 <script src="{{ prefix }}{{ assets.js }}" defer></script>
+{% if json_ld %}<script type="application/ld+json">{{ json_ld }}</script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">{{ t.skip }}</a>
