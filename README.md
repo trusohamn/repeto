@@ -1,8 +1,12 @@
-# Repeto.stream – make your own listen-and-speak courses
+# Repeto.stream – listen-and-speak language courses
 
-I share this repository so you can clone it, adapt the material, and generate
-your own language courses. Use it to make screen-free audio practice for your
-family, students, or yourself—not just to listen to the courses I have made.
+This repository contains the software and official material behind Repeto.
+The software is MIT-licensed, while Repeto's course text, artwork, recordings,
+website copy, and branding have separate, reserved rights. See
+[content and branding terms](CONTENT-LICENSE.md) and [LICENSE](LICENSE).
+To make your own course, use material and artwork you have permission to use;
+the official Repeto material is not offered for adaptation or republication
+under the MIT license.
 
 The scripts turn multilingual phrases and stories into MP3s with timestamp
 JSON files, and can package them as podcast feeds. Practice follows
@@ -33,11 +37,18 @@ Edge endpoint is not a substitute for licensed publishing.
 The commands below use macOS/Linux paths. On Windows, use
 `.venv\Scripts\python.exe` instead of `.venv/bin/python`.
 
-## 2. Choose or adapt the material
+## 2. Choose the material
+
+The repository includes official Repeto material for its own courses:
 
 - [Practice transcript](courses/practice/transcript.json): words and phrases.
 - [Topic titles](courses/practice/topics.json): localized practice headings.
 - [Stories](courses/stories/): chapter texts, vocabulary, and narration settings.
+
+These files are reserved content, not MIT-licensed examples for reuse. Supply
+your own appropriately licensed material for a separate course. The commands
+below show the existing Repeto workflow and may require adaptation for a
+different dataset.
 
 Supported language codes are `en`, `pl`, `ru`, `es` (Spain Spanish),
 `de` (Germany German), `fr` (France French), and
