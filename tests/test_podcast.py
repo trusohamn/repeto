@@ -102,6 +102,39 @@ class PodcastTests(unittest.TestCase):
                                 practice={"topics": []}, stories=self.stories)
             self.assertEqual((root / "index.html").read_text(encoding="utf-8"), original)
 
+    def test_localized_homepages_have_reciprocal_metadata_and_working_relative_links(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self._site(root)
+            sitemap = (root / "sitemap.xml").read_text(encoding="utf-8")
+            expected_locales = {
+                "sv": ("Språk", "Välj ditt språkpar"),
+                "de": ("Sprache", "Wähle deine Sprachkombination"),
+                "fr": ("Langue", "Choisissez votre combinaison de langues"),
+                "es": ("Idioma", "Elige tu combinación de idiomas"),
+                "ru": ("Язык", "Выберите языковую пару"),
+            }
+            for locale, (menu_label, section_title) in expected_locales.items():
+                with self.subTest(locale=locale):
+                    page = (root / locale / "index.html").read_text(encoding="utf-8")
+                    self.assertIn(f'<html lang="{locale}">', page)
+                    self.assertIn(f'<link rel="canonical" href="https://example.com/{locale}/">', page)
+                    self.assertIn(f'<h2>{section_title}</h2>', page)
+                    self.assertIn(f'<summary>{menu_label}</summary>', page)
+                    self.assertIn('href="../swedish-spanish/"', page)
+                    self.assertIn('href="../english-swedish/"', page)
+                    self.assertIn('href="../assets/site-', page)
+                    self.assertIn('src="../images/site/', page)
+                    self.assertIn(f'<link rel="alternate" hreflang="{locale}" href="https://example.com/{locale}/">', page)
+                    self.assertIn('<link rel="alternate" hreflang="x-default" href="https://example.com/">', page)
+                    self.assertIn(f"<loc>https://example.com/{locale}/</loc>", sitemap)
+                    self.assertEqual(page.count('rel="alternate" hreflang='), 7)
+                    self.assertNotIn("Free audio language courses", page)
+                    json_ld = json.loads(re.search(
+                        r'<script type="application/ld\+json">(.*?)</script>', page, re.S
+                    ).group(1))
+                    self.assertEqual(json_ld['inLanguage'], locale)
+
     def test_course_page_is_localized_with_listen_links_and_transcripts(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
